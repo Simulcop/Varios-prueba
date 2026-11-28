@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T11:07:59.763Z",
+  "updatedAt": "2026-11-28T19:00:49.844Z",
   "deals": [
     {
       "id": "reddit-t31xybf8x",
@@ -2905,108 +2905,6 @@
       "enrichedVia": "discogs",
       "bio": "Yo La Tengo is an American indie rock band formed in Hoboken, New Jersey in 1984. Since 1992, the lineup has consisted of Ira Kaplan (guitars, vocals), Georgia Hubley (drums, vocals), and James McNew (bass, vocals).",
       "bioUrl": "https://www.last.fm/music/Yo+La+Tengo",
-      "bioSource": "Last.fm"
-    },
-    {
-      "id": "reddit-t31xvew7v",
-      "source": "Amazon",
-      "createdAt": "2026-11-13T18:00:50.000Z",
-      "text": "[Amazon] Kylie Minogue - Kiss Me Once - $19.22",
-      "artist": "Kylie Minogue",
-      "title": "Kiss Me Once",
-      "label": "Parlophone",
-      "genres": [
-        "Pop"
-      ],
-      "price": 19.22,
-      "wasPrice": null,
-      "discountPct": null,
-      "lowest": false,
-      "amazonUrl": "https://www.amazon.com/Kiss-Me-Once-Kylie-Minogue/dp/B0GYH3K4DR",
-      "knownArtist": false,
-      "year": "2014",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/eb/0e/a2/eb0ea220-e3bc-4752-99df-d1a43812b66f/825646328062.jpg/400x400bb.jpg",
-      "enrichedVia": "discogs",
-      "bio": "Kylie Ann Minogue (born 28 May 1968) is an Australian singer, songwriter, and actress. Often referred to as the Princess of Pop, she has been recognized for her contributions to music and fashion. Her awards include two Grammy Awards, four Brit Awards, and eighteen ARIA Music Awards.",
-      "bioUrl": "https://www.last.fm/music/Kylie+Minogue",
-      "bioSource": "Last.fm"
-    },
-    {
-      "id": "reddit-t31xveh1j",
-      "source": "Amazon",
-      "createdAt": "2026-11-13T17:45:23.000Z",
-      "text": "[Amazon] Bob Weir - Ace - $20.53",
-      "artist": "Bob Weir",
-      "title": "Ace",
-      "label": "Warner Bros. Records",
-      "genres": [
-        "Rock",
-        "Folk Rock",
-        "Country Rock",
-        "Psychedelic Rock"
-      ],
-      "price": 20.53,
-      "wasPrice": null,
-      "discountPct": null,
-      "lowest": false,
-      "amazonUrl": "https://www.amazon.com/Ace-50th-Anniversary-Remaster-Weir/dp/B0BH58722J",
-      "knownArtist": false,
-      "year": "1972",
-      "cover": "https://i.discogs.com/VQxP4glxQXggj1e_UcFKQ2lrof_e5kakPz0RPLF1FdQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDM0/ODEtMTM0MTc2OTI3/NS01ODMyLmpwZWc.jpeg",
-      "enrichedVia": "discogs",
-      "bio": "Robert Hall Weir (October 16, 1947 – January 10, 2026) was an American musician and songwriter best known as a founding member of the Grateful Dead.",
-      "bioUrl": "https://www.last.fm/music/Bob+Weir",
-      "bioSource": "Last.fm"
-    },
-    {
-      "id": "reddit-t31xvawx0",
-      "source": "Amazon",
-      "createdAt": "2026-11-13T15:32:48.000Z",
-      "text": "[Amazon] Pretenders - Pretenders - $20.21",
-      "artist": "Pretenders",
-      "title": "Pretenders",
-      "label": "Sire",
-      "genres": [
-        "Rock",
-        "Alternative Rock",
-        "New Wave"
-      ],
-      "price": 20.21,
-      "wasPrice": null,
-      "discountPct": null,
-      "lowest": false,
-      "amazonUrl": "https://www.amazon.com/Pretenders-2018-Remaster/dp/B09H1FQ35F",
-      "knownArtist": false,
-      "year": "1980",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/c6/05/f6/mzi.soguthne.jpg/400x400bb.jpg",
-      "enrichedVia": "discogs",
-      "bio": "The Pretenders are a British rock band formed in March 1978. The original line-up consisted of Chrissie Hynde (lead vocals, rhythm guitar), James Honeyman-Scott (lead guitar, backing vocals, keyboards), Pete Farndon (bass guitar, backing vocals), and Martin Chambers (drums, backing vocals,…",
-      "bioUrl": "https://www.last.fm/music/The+Pretenders",
-      "bioSource": "Last.fm"
-    },
-    {
-      "id": "reddit-t31xva963",
-      "source": "Amazon",
-      "createdAt": "2026-11-13T15:06:19.000Z",
-      "text": "[Amazon] Jack Johnson - Meet The Moonlight - 180g - $13.15",
-      "artist": "Jack Johnson",
-      "title": "Meet The Moonlight - 180g",
-      "label": "Brushfire Records",
-      "genres": [
-        "Rock",
-        "Pop"
-      ],
-      "price": 13.15,
-      "wasPrice": null,
-      "discountPct": null,
-      "lowest": false,
-      "amazonUrl": "https://www.amazon.com/Meet-Moonlight-LP-Jack-Johnson/dp/B09XFH5M32",
-      "knownArtist": false,
-      "year": "2022",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/81/35/19/813519ad-5bc1-3e5d-4240-a598e6e4e37e/22UMGIM34814.rgb.jpg/400x400bb.jpg",
-      "enrichedVia": "discogs",
-      "bio": "Jack Hody Johnson (born May 18, 1975) is an American singer-songwriter whose music incorporates elements of pop, rock, acoustic, folk, and surf rock.",
-      "bioUrl": "https://www.last.fm/music/Jack+Johnson",
       "bioSource": "Last.fm"
     }
   ]
