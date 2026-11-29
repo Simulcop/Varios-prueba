@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T00:43:13.475Z",
+  "updatedAt": "2026-11-29T08:08:10.182Z",
   "deals": [
     {
       "id": "reddit-t31xybf8x",
@@ -2671,49 +2671,6 @@
       "bio": "Will Oldham (born 15 January 1970, Louisville, Kentucky) is an American singer-songwriter, actor, and musician. His music is often (perhaps inappropriately) placed under the genre of \"alt-country\".",
       "bioUrl": "https://www.last.fm/music/Bonnie+%27Prince%27+Billy",
       "bioSource": "Last.fm"
-    },
-    {
-      "id": "reddit-t31xvs6xe",
-      "source": "Amazon",
-      "createdAt": "2026-11-14T03:33:47.000Z",
-      "text": "[Amazon] Alice In Chains - Dirt (2xLP) @ $27.06",
-      "artist": "Alice In Chains",
-      "title": "Dirt (2xLP)",
-      "label": "Columbia",
-      "genres": [
-        "Rock",
-        "Alternative Metal",
-        "Alternative Rock",
-        "Hard Rock"
-      ],
-      "price": 27.06,
-      "wasPrice": null,
-      "discountPct": null,
-      "lowest": false,
-      "amazonUrl": "https://www.amazon.com/dp/B0B2KWVQWQ",
-      "knownArtist": false,
-      "year": "2009",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bd/d6/37/bdd6373e-dc26-e86e-1d31-9bb1f7656968/5099747485527.jpg/400x400bb.jpg",
-      "enrichedVia": "discogs",
-      "bio": "Alice in Chains is an American rock band formed in Seattle, Washington, in 1987. The band's lineup since 2006 has consisted of vocalist and guitarist Jerry Cantrell, vocalist and guitarist William DuVall, bassist Mike Inez, and drummer Sean Kinney.",
-      "bioUrl": "https://www.last.fm/music/Alice+in+Chains",
-      "bioSource": "Last.fm"
-    },
-    {
-      "id": "reddit-t31xvpwuj",
-      "source": "Amazon",
-      "createdAt": "2026-11-14T01:37:32.000Z",
-      "text": "[Amazon] Marina – Princess Of Power (Everybody Knows I'm Blue Vinyl) $21.08 Lowest",
-      "artist": null,
-      "title": "Marina – Princess Of Power (Everybody Knows I'm Blue Vinyl) $21.08 Lowest",
-      "label": null,
-      "genres": [],
-      "price": 21.08,
-      "wasPrice": null,
-      "discountPct": null,
-      "lowest": false,
-      "amazonUrl": "https://www.amazon.com/dp/B0F3D2BF6Z",
-      "knownArtist": false
     }
   ]
 }
