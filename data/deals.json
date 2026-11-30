@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:14:35.253Z",
+  "updatedAt": "2026-11-30T04:21:24.069Z",
   "deals": [
     {
       "id": "reddit-t31xybf8x",
@@ -2132,57 +2132,6 @@
       "enrichedVia": "discogs",
       "bio": "The Districts are a four-piece indie rock band from the small town of Lititz, Pennsylvania. The group formed in 2009 while members Rob Grote, Mark Larson, Connor Jacobus, and Braden Lawrence were all still in high school.",
       "bioUrl": "https://www.last.fm/music/The+Districts",
-      "bioSource": "Last.fm"
-    },
-    {
-      "id": "reddit-t31xwhkqk",
-      "source": "Walmart",
-      "createdAt": "2026-11-15T00:20:33.000Z",
-      "text": "[Walmart] The Jesus Lizard - Goat [Deluxe Edition] - $15.99",
-      "artist": "The Jesus Lizard",
-      "title": "Goat [Deluxe Edition]",
-      "label": "Touch And Go",
-      "genres": [
-        "Rock",
-        "Post-Hardcore",
-        "Noise Rock"
-      ],
-      "price": 15.99,
-      "wasPrice": null,
-      "discountPct": null,
-      "lowest": false,
-      "amazonUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02aGdVRJQze15NfCSsMS3s1RVgFiUvwRT5AinrfoKtkTsn866DeWBDGF7XCCNgAkisl&amp;id=61590716382047",
-      "knownArtist": false,
-      "year": "2009",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/74/e9/17/74e91740-c91b-ebff-4170-d48cca314ab8/cover.jpg/400x400bb.jpg",
-      "enrichedVia": "discogs",
-      "bio": "The Jesus Lizard is an American alternative rock band formed in 1987 in Austin, Texas by vocalist David Yow, guitarist Duane Denison and bassist David Wm. Sims.",
-      "bioUrl": "https://www.last.fm/music/The+Jesus+Lizard",
-      "bioSource": "Last.fm"
-    },
-    {
-      "id": "reddit-t31xwh3h9",
-      "source": "MillionsofRecords",
-      "createdAt": "2026-11-14T23:59:15.000Z",
-      "text": "[MillionsofRecords] Thelonious Monk - Brilliant Corners 180g mono - $11.99",
-      "artist": "Thelonious Monk",
-      "title": "Brilliant Corners 180g mono",
-      "label": "Craft Recordings",
-      "genres": [
-        "Jazz",
-        "Hard Bop"
-      ],
-      "price": 11.99,
-      "wasPrice": null,
-      "discountPct": null,
-      "lowest": false,
-      "amazonUrl": "https://www.millionsofrecords.com/itemdetails.aspx?id=298059",
-      "knownArtist": false,
-      "year": "2023",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/b1/c8/e4/mzi.oosyewvz.jpg/400x400bb.jpg",
-      "enrichedVia": "discogs",
-      "bio": "Thelonious Sphere Monk (Rocky Mount, North Carolina 10th October 1917 - Hartsdale, New York 17th February 1982) was a jazz pianist and composer.",
-      "bioUrl": "https://www.last.fm/music/Thelonious+Monk",
       "bioSource": "Last.fm"
     }
   ]
