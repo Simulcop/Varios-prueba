@@ -1,0 +1,346 @@
+Lookup 2026-12-08T13:39:35Z
+Query: Bill Evans Complete Village Vanguard Recordings 1961
+=== RESULTADOS (release) ===
+  6365219 | Bill Evans - The Complete Village Vanguard Recordings, 1961 | 2014 | US | Vinyl,LP,Compilation,Box Set,Reissue | RIV-36005-01
+  5144833 | Bill Evans - The Complete Village Vanguard Recordings, 1961 | 2005 | US | CD,Compilation,Remastered,Box Set,Reissue | 3RCD-4443-2
+  21684742 | Bill Evans - The Complete Village Vanguard Recordings, 1961 | null | US | CD,Compilation,Remastered,Repress,Box Set,Reissue | 3RCD-4443-2
+  8314407 | Bill Evans - Waltz For Debby [Complete] - The Complete Village Vanguard Recordings, 1961 | 2011 | Japan | CD,Compilation,Reissue | UCCO-4063-5
+  9855736 | Bill Evans - The Complete Village Vanguard Recordings, 1961 | 2002 | Japan | CD,Compilation,Box Set | VICJ 60951-3
+  4811879 | Bill Evans - The Complete Riverside Recordings | 1984 | US | Vinyl,LP,Box Set,Compilation,Limited Edition | R-018
+  3278871 | Bill Evans - The Complete Riverside Recordings | 1987 | US | CD,Compilation,Reissue,Remastered,Box Set | RCD-018-2
+  8147693 | Bill Evans - The Complete Riverside Recordings | 1985 | Japan | Vinyl,LP,Box Set,Compilation,Limited Edition | VIJ-5072~89
+  20996263 | Bill Evans - The Complete Riverside Recordings | null | US | CD,Compilation,Remastered,Box Set,Reissue | RCD-018-2
+  14554579 | Bill Evans - The Complete Riverside Recordings | 2005 | Japan | CD,Compilation,Reissue,Remastered,Box Set | VICJ-61291~61302
+  31371007 | Bill Evans, Scott LaFaro, Paul Motian - Complete Trio Recordings | 2023 | Spain | CD,Compilation,Stereo | 117027
+  25267993 | Bill Evans - The Complete Riverside Recordings | 1995 | Japan | CD,Compilation,Reissue,Remastered,Stereo,Mono,Box Set,Limited Edition | VICJ-40089~100
+  31774055 | Bill Evans - The Complete Riverside Recordings | 1987 | Japan | CD,Compilation,Reissue,Remastered,Stereo,Mono,Box Set,Limited Edition,Numbered | VDP-5084~95
+  4101026 | Bill Evans With Paul Chambers (3) / Philly Joe Jones* - On Green Dolphin Street | 1995 | US | CD,Album,Reissue,Remastered | MCD 9235-2
+  36895522 | Bill Evans - The Complete Riverside Recordings | 1987 | France | CD,Compilation,Reissue,Remastered,Box Set | 99918
+
+=== TRACKLISTS (primeros candidatos) ===
+
+--- release 6365219 ---
+  The Complete Village Vanguard Recordings, 1961 [2014] US  | formats: 4x Vinyl LP Compilation + 1x Box Set Reissue
+  label: Riverside Records RIV-36005-01
+    [] Afternoon Set 1
+    [A1] Spoken Introduction (0:42)
+    [A2] Gloria's Step (Take 1 - Interrupted) (5:41)
+    [A3] Alice In Wonderland (Take 1) (7:03)
+    [B1] My Foolish Heart (4:58)
+    [B2] All Of You (Take 1) (8:14)
+    [B3] Announcement And Intermission (1:43)
+    [] Afternoon Set 2
+    [C1] My Romance (Take 1) (7:09)
+    [C2] Some Other Time (4:57)
+    [C3] Solar (8:56)
+    [] Evening Set 1
+    [D1] Gloria's Step (Take 2) (6:09)
+    [D2] My Man's Gone Now (6:21)
+    [D3] All Of You (Take 2) (8:31)
+    [E1] Detour Ahead (Take 1) (7:17)
+    [] Evening Set 2
+    [E2] Discussing Repertoire (0:30)
+    [E3] Waltz For Debby (Take 1) (6:47)
+    [E4] Alice In Wonderland (Take 2) (8:31)
+    [F1] Porgy (I Loves You, Porgy) (6:10)
+    [F2] My Romance (Take 2) (7:26)
+    [F3] Milestones (6:32)
+    [] Evening Set 3
+    [G1] Detour Ahead (Take 2) (7:40)
+    [G2] Gloria's Step (Take 3) (7:00)
+    [G3] Waltz For Debby (Take 2) (6:58)
+    [H1] All Of You (Take 3) (8:17)
+    [H2] Jade Visions (Take 1) (4:12)
+    [H3] Jade Visions (Take 2) (4:04)
+    [H4] ... A Few Final Bars (1:16)
+
+--- release 5144833 ---
+  The Complete Village Vanguard Recordings, 1961 [2005] US  | formats: 3x CD Compilation Remastered + 1x Box Set Reissue
+  label: Riverside Records 3RCD-4443-2
+    [] Afternoon Set 1
+    [1-1] Spoken Introduction (0:42)
+    [1-2] Gloria's Step (Take 1 - Interrupted) (5:41)
+    [1-3] Alice In Wonderland (Take 1) (7:03)
+    [1-4] My Foolish Heart (4:58)
+    [1-5] All Of You (Take 1) (8:14)
+    [1-6] Announcement And Intermission (1:43)
+    [] Afternoon Set 2
+    [1-7] My Romance (Take 1) (7:09)
+    [1-8] Some Other Time (4:57)
+    [1-9] Solar (8:56)
+    [] Evening Set 1
+    [2-1] Gloria's Step (Take 2) (6:09)
+    [2-2] My Man's Gone Now (6:21)
+    [2-3] All Of You (Take 2) (8:31)
+    [2-4] Detour Ahead (Take 1) (7:17)
+    [] Evening Set 2
+    [2-5] Discussing Repertoire (0:30)
+    [2-6] Waltz For Debby (Take 1) (6:47)
+    [2-7] Alice In Wonderland (Take 2) (8:31)
+    [2-8] Porgy (I Loves You, Porgy) (6:10)
+    [2-9] My Romance (Take 2) (7:26)
+    [2-10] Milestones (6:32)
+    [] Evening Set 3
+    [3-1] Detour Ahead (Take 2) (7:40)
+    [3-2] Gloria's Step (Take 3) (7:00)
+    [3-3] Waltz For Debby (Take 2) (6:58)
+    [3-4] All Of You (Take 3) (8:17)
+    [3-5] Jade Visions (Take 1) (4:12)
+    [3-6] Jade Visions (Take 2) (4:04)
+    [3-7] ... A Few Final Bars (1:16)
+
+--- release 21684742 ---
+  The Complete Village Vanguard Recordings, 1961 [0] US  | formats: 3x CD Compilation Remastered Repress + 1x Box Set Reissue
+  label: Riverside Records 3RCD-4443-2
+    [] Afternoon Set 1
+    [1-1] Spoken Introduction (0:42)
+    [1-2] Gloria's Step (Take 1 - Interrupted) (5:41)
+    [1-3] Alice In Wonderland (Take 1) (7:03)
+    [1-4] My Foolish Heart (4:58)
+    [1-5] All Of You (Take 1) (8:14)
+    [1-6] Announcement And Intermission (1:43)
+    [] Afternoon Set 2
+    [1-7] My Romance (Take 1) (7:09)
+    [1-8] Some Other Time (4:57)
+    [1-9] Solar (8:56)
+    [] Evening Set 1
+    [2-1] Gloria's Step (Take 2) (6:09)
+    [2-2] My Man's Gone Now (6:21)
+    [2-3] All Of You (Take 2) (8:31)
+    [2-4] Detour Ahead (Take 1) (7:17)
+    [] Evening Set 2
+    [2-5] Discussing Repertoire (0:30)
+    [2-6] Waltz For Debby (Take 1) (6:47)
+    [2-7] Alice In Wonderland (Take 2) (8:31)
+    [2-8] Porgy (I Loves You, Porgy) (6:10)
+    [2-9] My Romance (Take 2) (7:26)
+    [2-10] Milestones (6:32)
+    [] Evening Set 3
+    [3-1] Detour Ahead (Take 2) (7:40)
+    [3-2] Gloria's Step (Take 3) (7:00)
+    [3-3] Waltz For Debby (Take 2) (6:58)
+    [3-4] All Of You (Take 3) (8:17)
+    [3-5] Jade Visions (Take 1) (4:12)
+    [3-6] Jade Visions (Take 2) (4:04)
+    [3-7] ... A Few Final Bars (1:16)
+
+--- release 8314407 ---
+  Waltz For Debby [Complete] - The Complete Village Vanguard Recordings, 1961 [2011] Japan  | formats: 3x CD Compilation Reissue
+  label: Riverside Records UCCO-4063-5
+    [] Afternoon Set 1
+    [1-1] Spoken Introduction (0:42)
+    [1-2] Gloria's Step (Take 1 - Interrupted) (5:41)
+    [1-3] Alice In Wonderland (Take 1) (7:03)
+    [1-4] My Foolish Heart (4:58)
+    [1-5] All Of You (Take 1) (8:14)
+    [1-6] Announcement And Intermission (1:43)
+    [] Afternoon Set 2
+    [1-7] My Romance (Take 1) (7:09)
+    [1-8] Some Other Time (4:57)
+    [1-9] Solar (8:56)
+    [] Evening Set 1
+    [2-1] Gloria's Step (Take 2) (6:09)
+    [2-2] My Man's Gone Now (6:21)
+    [2-3] All Of You (Take 2) (8:31)
+    [2-4] Detour Ahead (Take 1) (7:17)
+    [] Evening Set 2
+    [2-5] Discussing Repertoire (0:30)
+    [2-6] Waltz For Debby (Take 1) (6:47)
+    [2-7] Alice In Wonderland (Take 2) (8:31)
+    [2-8] Porgy (I Loves You, Porgy) (6:10)
+    [2-9] My Romance (Take 2) (7:26)
+    [2-10] Milestones (6:32)
+    [] Evening Set 3
+    [3-1] Detour Ahead (Take 2) (7:40)
+    [3-2] Gloria's Step (Take 3) (7:00)
+    [3-3] Waltz For Debby (Take 2) (6:58)
+    [3-4] All Of You (Take 3) (8:17)
+    [3-5] Jade Visions (Take 1) (4:12)
+    [3-6] Jade Visions (Take 2) (4:04)
+    [3-7] ... A Few Final Bars (1:16)
+
+--- release 9855736 ---
+  The Complete Village Vanguard Recordings, 1961 [2002] Japan  | formats: 3x CD Compilation + 1x Box Set 
+  label: Riverside Records VICJ 60951-3
+    [] Afternoon Set 1
+    [1-01] Spoken Introduction (0:42)
+    [1-02] Gloria's Step (take 1 - Interrupted) (5:41)
+    [1-03] Alice In Wonderland (take 1) (7:03)
+    [1-04] My Foolish Heart (4:58)
+    [1-05] All Of You (take 1) (8:14)
+    [1-06] Announcement And Intermission (1:43)
+    [] Afternoon Set 2
+    [1-07] My Romance (take 1) (7:09)
+    [1-08] Some Other Time (4:57)
+    [1-09] Solar (8:56)
+    [] Evening Set 1
+    [2-01] Gloria's Step (take 2) (6:09)
+    [2-02] My Man's Gone Now (6:21)
+    [2-03] All Of You (take 2) (8:31)
+    [2-04] Detour Ahead (take 1) (7:17)
+    [] Evening Set 2
+    [2-05] Discussing Repertoire (0:30)
+    [2-06] Waltz For Debbie (take 1) (6:47)
+    [2-07] Alice In Wonderland (take 2) (8:31)
+    [2-08] Porgy (I Loves You, Porgy) (6:10)
+    [2-09] My Romance (take 2) (7:26)
+    [2-10] Milestones (6:32)
+    [] Evening Set 3
+    [3-01] Detour Ahead (Take 2) (7:40)
+    [3-02] Gloria's Step (Take 3) (7:00)
+    [3-03] Waltz For Debby (Take 2) (6:58)
+    [3-04] All Of You (Take 3) (8:17)
+    [3-05] Jade Visions (Take 1) (4:12)
+    [3-06] Jade Visions (Take 2) (4:04)
+    [3-07] ... A Few Final Bars (1:16)
+
+--- release 4811879 ---
+  The Complete Riverside Recordings [1984] US  | formats: 18x Vinyl LP + 1x Box Set Compilation Limited Edition
+  label: Riverside Records R-018
+    [A1] I Love You (3:52)
+    [A2] Five (4:01)
+    [A3] Conception (4:43)
+    [A4] Easy Living (3:49)
+    [A5] Displacement (2:33)
+    [A6] Speak Low (5:06)
+    [B1] Our Delight (4:42)
+    [B2] No Cover, No Minimum [Take 1-Alternate] (8:09)
+    [B3] No Cover, No Minimum [Take 2-Originally Issued] (7:30)
+    [B4] I've Got It Bad (And That Ain't Good) (1:36)
+    [B5] Waltz For Debby (1:16)
+    [B6] My Romance (1:54)
+    [C1] Minority (5:18)
+    [C2] Young And Foolish (5:52)
+    [C3] Night And Day (7:32)
+    [C4] Oleo (4:07)
+    [D1] Tenderly (3:30)
+    [D2] What Is There To Say? (4:52)
+    [D3] Peace Piece (6:41)
+    [D4] Lucky To Be Me (3:36)
+    [D5] Some Other Time (6:07)
+    [D6] Epilogue (0:39)
+    [E1] You And The Night And The Music (7:20)
+    [E2] How Am I To Know? (6:18)
+    [E3] Woody'n You [Take 1] (4:25)
+    [E4] Woody'n You [Take 2] (4:10)
+    [F1] My Heart Stood Still (5:21)
+    [F2] Green Dolphin Street (8:09)
+    [F3] Peri's Scope (3:12)
+    [F4] Witchcraft (4:32)
+    [G1] Spring Is Here (5:04)
+    [G2] What Is This Thing Called Love? (4:34)
+    [G3] Come Rain Or Come Shine (3:19)
+    [G4] Blue In Green [Take 2-Previously Unissued] (4:24)
+    [G5] Blue In Green [Take 3-Originally Issued] (5:23)
+    [H1] Autumn Leaves [Mono] (5:22)
+    [H2] Autumn Leaves [Stereo] (5:56)
+    [H3] Some Day My Prince Will Come (4:52)
+    [H4] When I Fall In Love (4:54)
+    [I1] Elsa (5:08)
+    [I2] Sweet And Lovely (5:51)
+    [I3] Beautiful Love [Take 1-Previously Unissued] (6:03)
+    [I4] Beautiful Love [Take 2-Originally Issued] (5:04)
+    [J1] I Wish I Knew (4:39)
+    [J2] The Boy Next Door (5:06)
+    [J3] Haunted Heart (3:25)
+    [J4] Nardis (5:49)
+    [J5] How Deep Is The Ocean? (3:31)
+    [K1] Israel (6:09)
+    [K2] Who Cares? [Take 4-Previously Unissued] (5:53)
+    [K3] Who Cares? [Take 5-Originally Issued] (5:55)
+    [K4] Goodbye (6:14)
+    [L1] Nancy (With The Laughing Face) (4:05)
+    [L2] Toy (5:06)
+    [L3] Elsa (5:48)
+    [L4] Waltz For Debby (5:12)
+    [L5] Venice (2:52)
+    [M1] Know What I Mean? [Take 12-Alternate] (7:01)
+    [M2] Know What I Mean? [Take Re-7-Originally Issued] (4:52)
+    [M3] Alice In Wonderland [Take 1-Alternate] (6:59)
+    [M4] My Foolish Heart (4:53)
+    [N1] All Of You [Take 1-Previously Unissued] (8:07)
+    [N2] My Romance [Take 1-Originally Issued] (7:09)
+    [N3] Some Other Time (4:56)
+    [O1] Solar (8:52)
+    [O2] Gloria's Step [Take 2-Originally Issued] (6:09)
+    [O3] My Man's Gone Now (6:23)
+    [P1] All Of You [Take 2-Originally Issued] (8:16)
+    [P2] Detour Ahead [Take 1-Alternate] (7:13)
+    [P3] Waltz For Debby [Take 1-Alternate] (6:46)
+    [Q1] Alice In Wonderland [Take 2-Originally Issued] (8:33)
+    [Q2] Porgy [I Love You, Porgy] (5:57)
+    [Q3] My Romance [Take 2-Alternate] (7:12)
+    [R1] Milestones (6:29)
+    [R2] Detour Ahead [Take 2-Originally Issued] (7:38)
+    [R3] Gloria's Step [Take 3-Alternate] (6:54)
+    [S1] Waltz For Debby [Take 2-Originally Issued] (6:54)
+    [S2] All Of You [Take 3-Alternate] (8:04)
+    [S3] Jade Visions [Take 1-Alternate] (4:13)
+    [S4] Jade Visions [Take 2-Originally Issued] (3:43)
+    [S5] ... A Few Final Bars (0:24)
+    [T1] Danny Boy (10:37)
+    [T2] Like Someone In Love (6:25)
+    [T3] In Your Own Sweet Way (2:54)
+    [T4] Easy To Love (4:40)
+    [U1] How My Heart Sings (4:57)
+    [U2] Summertime (5:58)
+    [U3] If You Could See Me Now (4:28)
+    [U4] Walking Up (4:54)
+    [V1] Very Early (5:04)
+    [V2] Show-type Tune (4:22)
+    [V3] Re: Person I Knew (5:43)
+    [V4] 34 Skidoo (6:20)
+    [W1] Polkadots And Moonbeams (5:00)
+    [W2] I Should Care (4:54)
+    [W3] I Fall In Love To Easily (2:40)
+    [W4] Ev'rything I Love (4:12)
+    [W5] In Love In Vain (4:59)
+    [X1] Starway To The Stars (4:50)
+    [X2] In Your Own Street Way [Take 1-Originally Issued] (6:56)
+    [X3] In Your Own Street Way [Take 2-Previously Unissued] (5:52)
+    [X4] It Might As Well Be Spring (6:04)
+    [Y1] Wrap Your Troubles In Dreams (6:25)
+    [Y2] When You Wish Upon A Star (5:43)
+    [Y3] You Go To My Head (5:03)
+    [Y4] You And The Night And The Music (7:03)
+    [Z1] Interplay (8:13)
+    [Z2] I'll Never Smile Again [Take Re-6*-Previously Unissued] (6:35)
+    [Z3] I'll Never Smile Again [Take Re-7*-Originally Issued] (6:32)
+    [AA1] Loose Bloose [Take 3] (5:32)
+    [AA2] Loose Bloose [Take 4 And 2] (7:05)
+    [AA3] Fudgesickle Built For Four (4:29)
+    [AA4] Time Remembered (6:00)
+    [AB1] Funkarello (6:11)
+    [AB2] My Bells (5:22)
+    [AB3] There Came You (5:50)
+    [AB4] Fun Ride (5:15)
+    [AC1] What Kind Of Fool Am I? [Take 1-Previously Unissued] (6:13)
+    [] Medley: My Favorite Things / Easy To Love / Baubles, Bangles And Beads [Previously Unissued] (12:27)
+    [AC3] When I Fall In Love [Previously Unissued] (3:01)
+    [AD1] Medley: "Spartacus" Love Theme / Nardis [Previously Unissued] (8:37)
+    [AD2] Everything Happens To Me [Previously Unissued] (5:41)
+    [AD3] April In Paris [Previously Unissued] (5:51)
+    [AE1] All The Things You Are [Previously Unissued] (9:07)
+    [AE2] Santa Claus Is Coming To Town [Previously Unissued] (4:29)
+    [AE3] I Loves You, Porgy [Previously Unissued] (5:49)
+    [AF1] What Kind Of Fool Am I? [Previously Unissued] (6:48)
+    [AF2] Love Is Here To Stay [Previously Unissued] (3:59)
+    [AF3] Ornithology [Previously Unissued] (5:30)
+    [AF4] Medley: Autumn In New York / How About You? [Previously Unissued] (6:20)
+    [AG1] All The Things You Are [Previously Unissued] (8:48)
+    [AG2] Lover Man (5:05)
+    [AG3] Love Is Here To Stay (4:48)
+    [AG4] Stella By Starlight (4:59)
+    [AH1] 'Round Midnight (8:58)
+    [AH2] Who Cares? (5:22)
+    [AH3] The Boy Next Door (5:24)
+    [AH4] Isn't It Romantic? (4:39)
+    [AI1] What Is This Thing Called Love? (5:48)
+    [AI2] How About You? (4:04)
+    [AI3] Blues In F / Five (5:41)
+    [AI4] Everything Happens To Me (4:46)
+    [AI5] In A Sentimental Mood (4:23)
+    [AJ1] My Heart Stood Still (4:33)
+    [AJ2] Time Remembered (5:37)
+    [AJ3] Wonder Why (5:16)
+    [AJ4] Swedish Pastry (5:48)
