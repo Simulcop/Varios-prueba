@@ -1,0 +1,66 @@
+name: Discogs - lookup (busqueda + tracklist autenticado)
+
+# Lee una query (input del dispatch o data/lookup-query.txt), busca releases con
+# el token autenticado (Discogs cerro el acceso anonimo), trae el tracklist de
+# los primeros resultados y lo escribe en data/lookup-result.txt.
+
+on:
+  workflow_dispatch:
+    inputs:
+      query:
+        description: "Texto a buscar en Discogs"
+        required: false
+        default: ""
+  push:
+    paths:
+      - 'data/lookup-query.txt'
+
+permissions:
+  contents: write
+
+jobs:
+  lookup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar y traer tracklist
+        env:
+          DISCOGS_USER_TOKEN: ${{ secrets.DISCOGS_USER_TOKEN }}
+          DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
+          IN_QUERY: ${{ github.event.inputs.query }}
+        run: |
+          set +x
+          TOKEN="${DISCOGS_USER_TOKEN:-$DISCOGS_TOKEN}"
+          UA="JuanDeals/1.0 +lookup"
+          AUTH="Authorization: Discogs token=$TOKEN"
+          OUT=data/lookup-result.txt
+          if [ -z "$TOKEN" ]; then echo "No hay token"; exit 1; fi
+          Q="$IN_QUERY"
+          if [ -z "$Q" ] && [ -f data/lookup-query.txt ]; then
+            Q=$(grep -v '^#' data/lookup-query.txt | head -1)
+          fi
+          if [ -z "$Q" ]; then echo "No hay query"; exit 0; fi
+          echo "Lookup $(date -u +%FT%TZ)" > "$OUT"
+          echo "Query: $Q" >> "$OUT"
+          echo "=== RESULTADOS (release) ===" >> "$OUT"
+          QENC=$(printf '%s' "$Q" | jq -sRr @uri)
+          curl -sS -A "$UA" -H "$AUTH" "https://api.discogs.com/database/search?q=$QENC&type=release&per_page=15" -o search.json
+          jq -r '.results[]? | "  \(.id) | \(.title) | \(.year) | \(.country) | \(.format|join(",")) | \(.catno)"' search.json >> "$OUT"
+          echo "" >> "$OUT"
+          # tracklist de los primeros 3 resultados con mas de 1 disco (cajas)
+          echo "=== TRACKLISTS (primeros candidatos) ===" >> "$OUT"
+          for rid in $(jq -r '.results[0:6][]?.id' search.json); do
+            curl -sS -A "$UA" -H "$AUTH" "https://api.discogs.com/releases/$rid" -o rel.json
+            echo "" >> "$OUT"
+            echo "--- release $rid ---" >> "$OUT"
+            jq -r '"  \(.title) [\(.year)] \(.country)  | formats: " + ([.formats[]? | "\(.qty)x \(.name) \((.descriptions//[])|join(" "))"] | join(" + "))' rel.json >> "$OUT"
+            jq -r '.labels[]? | "  label: \(.name) \(.catno)"' rel.json >> "$OUT"
+            jq -r '.tracklist[]? | "    [\(.position)] \(.title)\(if .duration!="" then " ("+.duration+")" else "" end)"' rel.json >> "$OUT"
+            sleep 1
+          done
+          cat "$OUT"
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add "$OUT"
+          git commit -m "Discogs lookup: $Q [skip ci]" || echo "sin cambios"
+          git push origin HEAD:${GITHUB_REF_NAME} || echo "push fallo"
