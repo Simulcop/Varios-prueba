@@ -43,8 +43,26 @@ wishlists de canon faltante.
   Components – Loudspeakers" (2018–2026, primavera y otoño). Usar al buscar/comparar
   bocinas y equipo de audio. (Stereophile bloquea fetch; abrir en navegador.)
 
-## Flujo de cambios en la colección
-Los movimientos/altas/bajas se ejecutan por GitHub Actions que escriben a Discogs:
-- `data/folder-move.txt` → workflow "Discogs - organizar en carpeta".
-- `data/collection-import.txt` → altas. `data/collection-remove.txt` → bajas.
-Hacer `git pull --rebase` antes de push (los workflows commitean al remoto).
+## Discogs — acceso SOLO autenticado (dic 2026)
+⚠️ **Discogs cerró el acceso anónimo a su API** (las lecturas directas por `curl`
+sin token dan 401/429). **TODO va por GitHub Actions**, que usan el secret
+`DISCOGS_TOKEN` (sigue válido mientras los workflows corran OK).
+
+**Para ORGANIZAR la colección (altas/bajas/movimientos):**
+- `data/collection-import.txt` → altas (workflow `discogs-add`).
+- `data/collection-remove.txt` → bajas (workflow `discogs-remove`).
+- `data/folder-move.txt` → mover a carpeta (workflow `discogs-folder`, formato
+  `# FOLDER: <nombre>` + `release_id instance_id`).
+
+**Para LEER (buscar/ficha/tracklist), que antes hacía por curl:**
+- `data/lookup-query.txt` (una query por línea) → workflow `discogs-lookup`
+  busca + trae tracklist autenticado y lo escribe en `data/lookup-result.txt`.
+- `discogs-folder-dump` vuelca el contenido de carpetas.
+
+**Flujo:** escribir el archivo → commit → push (dispara el workflow) → esperar
+run `completed` → `git pull --rebase` para leer el resultado commiteado.
+Si una lectura da 401/429 por curl directo, NO reintentar así: usar el workflow.
+
+**Si los workflows empiezan a fallar:** el token caducó → regenerar Personal
+Access Token en discogs.com/Settings/Developers y actualizar el secret
+`DISCOGS_TOKEN` en GitHub (nunca pegar el token en el chat).
