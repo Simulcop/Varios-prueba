@@ -5,6 +5,9 @@ Al evaluar un vinilo se decide con **tres ejes**:
 1. **Edición** (Discogs): qué prensado exacto es.
 2. **Planta / mastering** (runout/deadwax, créditos): quién cortó y dónde se prensó.
 3. **DR** (dr.loudness-war.info): rango dinámico.
+   - **Fuente DR principal = `dr.loudness-war.info`** (lo que importa es la COBERTURA; es la más completa, ~170k).
+   - **dyradb.com** = solo respaldo por **barcode** cuando loudness-war no tenga el disco; su cobertura es pobre (le faltan clásicos como Kind of Blue / Waltz for Debby). No usar como principal.
+   - **lufs.to** = NO usar: mide LUFS (loudness percibido), no DR. Otra métrica, no comparable.
 
 ## Reglas permanentes
 - **Mostrar la ficha/detalles ANTES de agregar** y pedir un "sí" explícito.
