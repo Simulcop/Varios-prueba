@@ -1,39 +1,41 @@
-Lookup 2026-12-19T19:23:48Z
+Lookup 2026-12-19T19:34:11Z
 
-########## QUERY: id:25208113 ##########
+########## QUERY: id:31333132   # Pink Moon 2023 US repress (1745697) ##########
 
---- release 25208113 ---
-  In Utero [2022] US  | formats: 1x Vinyl LP Album Reissue Repress /180 Gram
-  label: Geffen Records 0720642453612
-  label: DGC 0720642453612
-  label: Sub Pop 0720642453612
-  empresa: Phonographic Copyright (p): Geffen Records, Inc.
-  empresa: Copyright (c): Geffen Records, Inc.
-  empresa: Record Company: MCA
-  empresa: Licensed To: Universal Music (UK) Ltd.
-  empresa: Mastered At: Gateway Mastering
-  empresa: Published By: Virgin Songs
-  empresa: Published By: The End Of Music
-  empresa: Lacquer Cut At: Universal M & L, Germany
-  id: [Barcode] (As printed) 7 20642 45361 2
-  id: [Barcode] (Scanned, UPC A) 720642453612
-  id: [Rights Society] BIEM/SABAM
-  id: [Rights Society] BMI
-  id: [Label Code] LC 07266
-  id: [Matrix / Runout] (Side A runout, stamped) A33 9124 536 S1 320
-  id: [Matrix / Runout] (Side B runout, stamped) A33 9124 536 S2 320
-  id: [Other] (Back-to-Black Hype Sticker Code) B2B_JT_STK
-  id: [Other] (Back-to-Black Hype Sticker Code (From another vinyl)) B2B_JT_VCHR
-  credito: Mastered By: Bob Ludwig
-    [A1] Serve The Servants (3:34)
-    [A2] Scentless Apprentice (3:47)
-    [A3] Heart-Shaped Box (4:39)
-    [A4] Rape Me (2:49)
-    [A5] Frances Farmer Will Have Her Revenge On Seattle (4:07)
-    [A6] Dumb (2:29)
-    [B1] Very Ape (1:55)
-    [B2] Milk It (3:52)
-    [B3] Pennyroyal Tea (3:36)
-    [B4] Radio Friendly Unit Shifter (4:49)
-    [B5] Tourette's (1:33)
-    [B6] All Apologies (3:50)
+--- release 3133313220231745697 ---
+  null [null] null  | formats: 
+
+########## QUERY: id:9442778    # Blue Lines 2016 remaster Bernie Grundman (5700960) ##########
+
+--- release 944277820165700960 ---
+  null [null] null  | formats: 
+
+########## QUERY: id:9153158    # Birth of the Cool 2016 US estandar (T762 Mono) ##########
+
+--- release 91531582016762 ---
+  null [null] null  | formats: 
+
+########## QUERY: id:37415985   # Birth of the Cool 2026 estandar (602478957826) ##########
+
+--- release 374159852026602478957826 ---
+  null [null] null  | formats: 
+
+########## QUERY: id:9123293    # Pastel Blues 2016 US (0600753605714) ##########
+
+--- release 912329320160600753605714 ---
+  null [null] null  | formats: 
+
+########## QUERY: id:29067574   # Guru 2023 US (B0038189-01) ##########
+
+--- release 290675742023003818901 ---
+  null [null] null  | formats: 
+
+########## QUERY: id:21533920   # Guru 2018 US (B0028048-01) ##########
+
+--- release 215339202018002804801 ---
+  null [null] null  | formats: 
+
+########## QUERY: id:27888876   # Guru 2016 US alt (B0024953-01) ##########
+
+--- release 278888762016002495301 ---
+  null [null] null  | formats: 
