@@ -1,14 +1,2 @@
-# Reediciones uDiscover a identificar (candidatos) + detalle de MIS copias usadas (id:)
-Nirvana In Utero LP
-Nick Drake Pink Moon LP
-Massive Attack Blue Lines LP
-Miles Davis Birth Of The Cool LP
-Nina Simone Pastel Blues LP
-Guru Jazzmatazz Volume 1 LP
-# --- Mis copias usadas (detalle con runout/barcode) ---
-id:1559511
-id:4457027
-id:3967751
-id:9740105
-id:26270399
-id:8888058
+# Detalle del prensado uDiscover In Utero (2022 US repress, $29.99)
+id:25208113
