@@ -1,2 +1,7 @@
-# Query para discogs-lookup
-Bill Evans Complete Village Vanguard Recordings 1961
+# Reediciones uDiscover a identificar (release exacto). Busca candidatos recientes.
+Nirvana In Utero LP
+Nick Drake Pink Moon LP
+Massive Attack Blue Lines LP
+Miles Davis Birth Of The Cool LP
+Nina Simone Pastel Blues LP
+Guru Jazzmatazz Volume 1 LP

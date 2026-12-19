@@ -27,14 +27,23 @@ jobs:
           OUT=data/folder-dump.txt
           if [ -z "$TOKEN" ]; then echo "No hay token"; exit 1; fi
           echo "Dump $(date -u +%FT%TZ)" > "$OUT"
-          for pair in "9636592:Audiofilos" "9638958:Audiofilos Jazz" "9641811:Audiofilos Electronica"; do
+          # 0 = Todos (coleccion completa); se incluye para localizar cualquier disco
+          for pair in "0:Todos" "9636592:Audiofilos" "9638958:Audiofilos Jazz" "9641811:Audiofilos Electronica"; do
             fid="${pair%%:*}"; fname="${pair#*:}"
             echo "=== CARPETA $fid ($fname) ===" >> "$OUT"
             pages=1; page=1
             while [ "$page" -le "$pages" ]; do
               curl -sS -A "$UA" -H "$AUTH" "https://api.discogs.com/users/$USER/collection/folders/$fid/releases?per_page=100&page=$page&sort=added" -o f.json
               pages=$(jq -r '.pagination.pages // 1' f.json)
-              jq -r '.releases[]? | "   \(.id)\t\(([.basic_information.artists[]?.name] | join(", ")))\t\(.basic_information.title)\t\(.basic_information.year)"' f.json >> "$OUT"
+              jq -r '.releases[]? | [
+                       (.id|tostring),
+                       ([.basic_information.artists[]?.name] | join(", ")),
+                       .basic_information.title,
+                       (.basic_information.year|tostring),
+                       ([.basic_information.labels[]? | "\(.name) [\(.catno)]"] | join("; ")),
+                       ([.basic_information.formats[]? | "\(.name) \((.descriptions // [])|join(","))\(if (.text//"")!="" then " /"+.text else "" end)"] | join(" + ")),
+                       ([.notes[]? | "f\(.field_id)=\(.value)"] | join(" | "))
+                     ] | @tsv' f.json >> "$OUT"
               page=$((page+1)); sleep 0.6
             done
             echo "" >> "$OUT"

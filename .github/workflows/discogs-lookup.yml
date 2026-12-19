@@ -35,29 +35,54 @@ jobs:
           AUTH="Authorization: Discogs token=$TOKEN"
           OUT=data/lookup-result.txt
           if [ -z "$TOKEN" ]; then echo "No hay token"; exit 1; fi
-          Q="$IN_QUERY"
-          if [ -z "$Q" ] && [ -f data/lookup-query.txt ]; then
-            Q=$(grep -v '^#' data/lookup-query.txt | head -1)
+          # Reune las queries: input del dispatch (una) y/o todas las lineas no-comentario del archivo
+          : > queries.txt
+          if [ -n "$IN_QUERY" ]; then printf '%s\n' "$IN_QUERY" >> queries.txt; fi
+          if [ -f data/lookup-query.txt ]; then
+            grep -v '^#' data/lookup-query.txt | grep -v '^[[:space:]]*$' >> queries.txt || true
           fi
-          if [ -z "$Q" ]; then echo "No hay query"; exit 0; fi
+          if [ ! -s queries.txt ]; then echo "No hay query"; exit 0; fi
           echo "Lookup $(date -u +%FT%TZ)" > "$OUT"
-          echo "Query: $Q" >> "$OUT"
-          echo "=== RESULTADOS (release) ===" >> "$OUT"
-          QENC=$(printf '%s' "$Q" | jq -sRr @uri)
-          curl -sS -A "$UA" -H "$AUTH" "https://api.discogs.com/database/search?q=$QENC&type=release&per_page=15" -o search.json
-          jq -r '.results[]? | "  \(.id) | \(.title) | \(.year) | \(.country) | \(.format|join(",")) | \(.catno)"' search.json >> "$OUT"
-          echo "" >> "$OUT"
-          # tracklist de los primeros 3 resultados con mas de 1 disco (cajas)
-          echo "=== TRACKLISTS (primeros candidatos) ===" >> "$OUT"
-          for rid in $(jq -r '.results[0:6][]?.id' search.json); do
+
+          # Imprime el detalle de un release (formats, labels, identifiers=barcode+runout, tracklist)
+          detalle() {
+            rid="$1"; tl="$2"
             curl -sS -A "$UA" -H "$AUTH" "https://api.discogs.com/releases/$rid" -o rel.json
             echo "" >> "$OUT"
             echo "--- release $rid ---" >> "$OUT"
-            jq -r '"  \(.title) [\(.year)] \(.country)  | formats: " + ([.formats[]? | "\(.qty)x \(.name) \((.descriptions//[])|join(" "))"] | join(" + "))' rel.json >> "$OUT"
+            jq -r '"  \(.title) [\(.year)] \(.country)  | formats: " + ([.formats[]? | "\(.qty)x \(.name) \((.descriptions//[])|join(" "))\(if (.text//"")!="" then " /"+.text else "" end)"] | join(" + "))' rel.json >> "$OUT"
             jq -r '.labels[]? | "  label: \(.name) \(.catno)"' rel.json >> "$OUT"
-            jq -r '.tracklist[]? | "    [\(.position)] \(.title)\(if .duration!="" then " ("+.duration+")" else "" end)"' rel.json >> "$OUT"
+            jq -r '.companies[]? | "  empresa: \(.entity_type_name): \(.name)"' rel.json >> "$OUT"
+            jq -r '.identifiers[]? | "  id: [\(.type)]\(if (.description//"")!="" then " ("+.description+")" else "" end) \(.value)"' rel.json >> "$OUT"
+            jq -r '([.extraartists[]? | select((.role|ascii_downcase) | test("master|lacquer|cut|lathe|press")) | "  credito: \(.role): \(.name)"] | .[])' rel.json >> "$OUT"
+            if [ "$tl" = "tl" ]; then
+              jq -r '.tracklist[]? | "    [\(.position)] \(.title)\(if (.duration//"")!="" then " ("+.duration+")" else "" end)"' rel.json >> "$OUT"
+            fi
             sleep 1
-          done
+          }
+
+          while IFS= read -r Q; do
+            [ -z "$Q" ] && continue
+            echo "" >> "$OUT"
+            echo "########## QUERY: $Q ##########" >> "$OUT"
+            case "$Q" in
+              id:*)
+                rid=$(printf '%s' "$Q" | sed 's/^id:[[:space:]]*//' | tr -dc '0-9')
+                [ -n "$rid" ] && detalle "$rid" tl
+                ;;
+              *)
+                QENC=$(printf '%s' "$Q" | jq -sRr @uri)
+                curl -sS -A "$UA" -H "$AUTH" "https://api.discogs.com/database/search?q=$QENC&type=release&per_page=15" -o search.json
+                echo "=== RESULTADOS ===" >> "$OUT"
+                jq -r '.results[]? | "  \(.id) | \(.title) | \(.year) | \(.country) | \(.format|join(",")) | \(.catno)"' search.json >> "$OUT"
+                echo "=== DETALLE (primeros 4 candidatos) ===" >> "$OUT"
+                for rid in $(jq -r '.results[0:4][]?.id' search.json); do
+                  detalle "$rid" no
+                done
+                ;;
+            esac
+            sleep 1
+          done < queries.txt
           cat "$OUT"
           git config user.name "github-actions"
           git config user.email "actions@github.com"
