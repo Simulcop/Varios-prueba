@@ -1,7 +1,2 @@
-# Precio por condicion de MIS 6 copias usadas (reediciones uDiscover)
-1559511    # Nirvana - In Utero (2008 EU, GZ, Bob Ludwig)
-4457027    # Nick Drake - Pink Moon (2013 Island/UMe)
-3967751    # Massive Attack - Blue Lines (Wild Bunch/Circa, Electrospective)
-9740105    # Miles Davis - Birth Of The Cool (2017 Jazz Images, PD)
-26270399   # Nina Simone - Pastel Blues (2016 "Verve" PHS 600-187)
-8888058    # Guru - Jazzmatazz Vol 1 (2016 Virgin/UMe)
+# Precio DJ Koze - Amygdala original 2013 (Pampa LP007, Optimal) - copia duplicada a entregar
+4397265    # DJ Koze - Amygdala (2013 DE, Pampa LP007, 2xLP+7", Optimal)
