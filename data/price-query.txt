@@ -1,2 +1,4 @@
-# Precio DJ Koze - Amygdala original 2013 (Pampa LP007, Optimal) - copia duplicada a entregar
-4397265    # DJ Koze - Amygdala (2013 DE, Pampa LP007, 2xLP+7", Optimal)
+# Comparar valor USADA (OOP) vs NUEVA (en catalogo): In Utero, Pink Moon, Blue Lines
+25208113   # In Utero NUEVA uDiscover 2022
+31333132   # Pink Moon NUEVA uDiscover 2023
+9442778    # Blue Lines NUEVA uDiscover 2016 (Grundman/Optimal)
