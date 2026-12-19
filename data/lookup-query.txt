@@ -1,9 +1,9 @@
-# Detalle de prensados uDiscover (planta/runout/master) para la comparacion
-id:31333132   # Pink Moon 2023 US repress (1745697)
-id:9442778    # Blue Lines 2016 remaster Bernie Grundman (5700960)
-id:9153158    # Birth of the Cool 2016 US estandar (T762 Mono)
-id:37415985   # Birth of the Cool 2026 estandar (602478957826)
-id:9123293    # Pastel Blues 2016 US (0600753605714)
-id:29067574   # Guru 2023 US (B0038189-01)
-id:21533920   # Guru 2018 US (B0028048-01)
-id:27888876   # Guru 2016 US alt (B0024953-01)
+# Detalle de prensados uDiscover (planta/runout/master)
+id:31333132
+id:9442778
+id:9153158
+id:37415985
+id:9123293
+id:29067574
+id:21533920
+id:27888876

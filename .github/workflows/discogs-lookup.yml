@@ -67,7 +67,7 @@ jobs:
             echo "########## QUERY: $Q ##########" >> "$OUT"
             case "$Q" in
               id:*)
-                rid=$(printf '%s' "$Q" | sed 's/^id:[[:space:]]*//' | tr -dc '0-9')
+                rid=$(printf '%s' "$Q" | sed 's/#.*//; s/^id:[[:space:]]*//' | tr -dc '0-9')
                 [ -n "$rid" ] && detalle "$rid" tl
                 ;;
               *)
