@@ -1,15 +1,43 @@
-Resultado precio por condicion - 2026-12-19T20:08:40Z
+Resultado precio por condicion - 2026-12-19T21:53:38Z
 ===================================================
-RELEASE 4397265
-  DJ Koze - Amygdala (2013, Germany)  [PAMPA LP007]
+RELEASE 25208113
+  Nirvana - In Utero (2022, US)  [0720642453612,0720642453612,0720642453612]
   --- Precio sugerido por condicion (USD) ---
-  Mint (M): 49.98 USD
-  Near Mint (NM or M-): 44.72 USD
-  Very Good Plus (VG+): 34.19 USD
-  Very Good (VG): 23.67 USD
-  Good Plus (G+): 13.15 USD
-  Good (G): 7.89 USD
-  Fair (F): 5.26 USD
-  Poor (P): 2.63 USD
+  Mint (M): 37.25 USD
+  Near Mint (NM or M-): 33.33 USD
+  Very Good Plus (VG+): 25.49 USD
+  Very Good (VG): 17.65 USD
+  Good Plus (G+): 9.8 USD
+  Good (G): 5.88 USD
+  Fair (F): 3.92 USD
+  Poor (P): 1.96 USD
   --- Mercado ahora ---
-  a la venta: 85  | mas barato (cualquier condicion): 15.96 USD
+  a la venta: 17  | mas barato (cualquier condicion): 19.23 USD
+===================================================
+RELEASE 31333132
+  Nick Drake - Pink Moon (2023, US)  [1745697,1745697]
+  --- Precio sugerido por condicion (USD) ---
+  Mint (M): 37.9 USD
+  Near Mint (NM or M-): 33.91 USD
+  Very Good Plus (VG+): 25.93 USD
+  Very Good (VG): 17.95 USD
+  Good Plus (G+): 9.97 USD
+  Good (G): 5.98 USD
+  Fair (F): 3.99 USD
+  Poor (P): 1.99 USD
+  --- Mercado ahora ---
+  a la venta: 27  | mas barato (cualquier condicion): 24.31 USD
+===================================================
+RELEASE 9442778
+  Massive Attack - Blue Lines (2016, Europe)  [5700960,5700960,5700960]
+  --- Precio sugerido por condicion (USD) ---
+  Mint (M): 40.68 USD
+  Near Mint (NM or M-): 36.4 USD
+  Very Good Plus (VG+): 27.83 USD
+  Very Good (VG): 19.27 USD
+  Good Plus (G+): 10.7 USD
+  Good (G): 6.42 USD
+  Fair (F): 4.28 USD
+  Poor (P): 2.14 USD
+  --- Mercado ahora ---
+  a la venta: 318  | mas barato (cualquier condicion): 22.93 USD
