@@ -1,346 +1,895 @@
-Lookup 2026-12-08T13:39:35Z
-Query: Bill Evans Complete Village Vanguard Recordings 1961
-=== RESULTADOS (release) ===
-  6365219 | Bill Evans - The Complete Village Vanguard Recordings, 1961 | 2014 | US | Vinyl,LP,Compilation,Box Set,Reissue | RIV-36005-01
-  5144833 | Bill Evans - The Complete Village Vanguard Recordings, 1961 | 2005 | US | CD,Compilation,Remastered,Box Set,Reissue | 3RCD-4443-2
-  21684742 | Bill Evans - The Complete Village Vanguard Recordings, 1961 | null | US | CD,Compilation,Remastered,Repress,Box Set,Reissue | 3RCD-4443-2
-  8314407 | Bill Evans - Waltz For Debby [Complete] - The Complete Village Vanguard Recordings, 1961 | 2011 | Japan | CD,Compilation,Reissue | UCCO-4063-5
-  9855736 | Bill Evans - The Complete Village Vanguard Recordings, 1961 | 2002 | Japan | CD,Compilation,Box Set | VICJ 60951-3
-  4811879 | Bill Evans - The Complete Riverside Recordings | 1984 | US | Vinyl,LP,Box Set,Compilation,Limited Edition | R-018
-  3278871 | Bill Evans - The Complete Riverside Recordings | 1987 | US | CD,Compilation,Reissue,Remastered,Box Set | RCD-018-2
-  8147693 | Bill Evans - The Complete Riverside Recordings | 1985 | Japan | Vinyl,LP,Box Set,Compilation,Limited Edition | VIJ-5072~89
-  20996263 | Bill Evans - The Complete Riverside Recordings | null | US | CD,Compilation,Remastered,Box Set,Reissue | RCD-018-2
-  14554579 | Bill Evans - The Complete Riverside Recordings | 2005 | Japan | CD,Compilation,Reissue,Remastered,Box Set | VICJ-61291~61302
-  31371007 | Bill Evans, Scott LaFaro, Paul Motian - Complete Trio Recordings | 2023 | Spain | CD,Compilation,Stereo | 117027
-  25267993 | Bill Evans - The Complete Riverside Recordings | 1995 | Japan | CD,Compilation,Reissue,Remastered,Stereo,Mono,Box Set,Limited Edition | VICJ-40089~100
-  31774055 | Bill Evans - The Complete Riverside Recordings | 1987 | Japan | CD,Compilation,Reissue,Remastered,Stereo,Mono,Box Set,Limited Edition,Numbered | VDP-5084~95
-  4101026 | Bill Evans With Paul Chambers (3) / Philly Joe Jones* - On Green Dolphin Street | 1995 | US | CD,Album,Reissue,Remastered | MCD 9235-2
-  36895522 | Bill Evans - The Complete Riverside Recordings | 1987 | France | CD,Compilation,Reissue,Remastered,Box Set | 99918
+Lookup 2026-12-19T19:21:05Z
 
-=== TRACKLISTS (primeros candidatos) ===
+########## QUERY: Nirvana In Utero LP ##########
+=== RESULTADOS ===
+  2313422 | Nirvana - In Utero | 1993 | Colombia | Vinyl,LP,Album | 02116107027
+  7545132 | Nirvana - In Utero | 2015 | Europe | Vinyl,LP,Album,Reissue,Repress | 0720642453612
+  7802791 | Nirvana - Nirvana | 2015 | US | Vinyl,LP,Compilation | B0023396-01
+  1073329 | Nirvana - In Utero | 1993 | US | Vinyl,LP,Album,Limited Edition,Special Edition | DGC-24607
+  22912757 | Nirvana - In Utero | 2015 | Europe | Vinyl,LP,Album,Reissue,Repress | 0720642453612
+  28714897 | Nirvana - In Utero | 2023 | Worldwide | Vinyl,LP,Album,Reissue,Remastered,Stereo,Vinyl,10",33 ⅓ RPM,Compilation,Remastered,All Media,Limited Edition | 5517820
+  1645681 | Nirvana - In Utero | 1993 | Europe | Vinyl,LP,Album | GEF 24536
+  465796 | Nirvana - In Utero | 1993 | Europe | Vinyl,LP,Album,Stereo | GEF 24536
+  7710040 | Nirvana - Nirvana | 2015 | Europe | Vinyl,LP,45 RPM,Compilation,Reissue | 0602547289483
+  580051 | Nirvana - In Utero | 1998 | UK | Vinyl,LP,Album,Limited Edition,Reissue | SVLP 0048
+  4940893 | Nirvana - In Utero | 2013 | USA & Canada | Vinyl,12",45 RPM,Album,Remastered,Vinyl,LP,All Media | B0018958-01
+  1156083 | Nirvana - Nirvana | 2002 | Europe | Vinyl,LP,Compilation,Remastered | 493 523-1
+  1559511 | Nirvana - In Utero | 2008 | Europe | Vinyl,LP,Album,Reissue,Remastered,Repress | 0720642453612
+  25208113 | Nirvana - In Utero | 2022 | US | Vinyl,LP,Album,Reissue,Repress | 0720642453612
+  28719673 | Nirvana - In Utero | 2023 | Worldwide | Box Set,Deluxe Edition,Stereo,Vinyl,LP,Album,Reissue,Remastered,Vinyl,LP,Remastered,Vinyl,LP,Vinyl,LP | 5517821
+=== DETALLE (primeros 4 candidatos) ===
 
---- release 6365219 ---
-  The Complete Village Vanguard Recordings, 1961 [2014] US  | formats: 4x Vinyl LP Compilation + 1x Box Set Reissue
-  label: Riverside Records RIV-36005-01
-    [] Afternoon Set 1
-    [A1] Spoken Introduction (0:42)
-    [A2] Gloria's Step (Take 1 - Interrupted) (5:41)
-    [A3] Alice In Wonderland (Take 1) (7:03)
-    [B1] My Foolish Heart (4:58)
-    [B2] All Of You (Take 1) (8:14)
-    [B3] Announcement And Intermission (1:43)
-    [] Afternoon Set 2
-    [C1] My Romance (Take 1) (7:09)
-    [C2] Some Other Time (4:57)
-    [C3] Solar (8:56)
-    [] Evening Set 1
-    [D1] Gloria's Step (Take 2) (6:09)
-    [D2] My Man's Gone Now (6:21)
-    [D3] All Of You (Take 2) (8:31)
-    [E1] Detour Ahead (Take 1) (7:17)
-    [] Evening Set 2
-    [E2] Discussing Repertoire (0:30)
-    [E3] Waltz For Debby (Take 1) (6:47)
-    [E4] Alice In Wonderland (Take 2) (8:31)
-    [F1] Porgy (I Loves You, Porgy) (6:10)
-    [F2] My Romance (Take 2) (7:26)
-    [F3] Milestones (6:32)
-    [] Evening Set 3
-    [G1] Detour Ahead (Take 2) (7:40)
-    [G2] Gloria's Step (Take 3) (7:00)
-    [G3] Waltz For Debby (Take 2) (6:58)
-    [H1] All Of You (Take 3) (8:17)
-    [H2] Jade Visions (Take 1) (4:12)
-    [H3] Jade Visions (Take 2) (4:04)
-    [H4] ... A Few Final Bars (1:16)
+--- release 2313422 ---
+  In Utero [1993] Colombia  | formats: 1x Vinyl LP Album
+  label: Geffen Records 02116107027
+  empresa: Phonographic Copyright (p): BMG Ariola De Colombia S.A.
+  id: [Barcode] 7 20642 46071 6
+  id: [Matrix / Runout] (Side A (Hand Etched)) B.M.G   NIRVANA  A  16.10.93  2030.D
+  id: [Matrix / Runout] (Side B (Hand Etched)) B.M.G   NIRVANA  B  16.10.93  2031.CO
+  credito: Mastered By: Bob Ludwig
 
---- release 5144833 ---
-  The Complete Village Vanguard Recordings, 1961 [2005] US  | formats: 3x CD Compilation Remastered + 1x Box Set Reissue
-  label: Riverside Records 3RCD-4443-2
-    [] Afternoon Set 1
-    [1-1] Spoken Introduction (0:42)
-    [1-2] Gloria's Step (Take 1 - Interrupted) (5:41)
-    [1-3] Alice In Wonderland (Take 1) (7:03)
-    [1-4] My Foolish Heart (4:58)
-    [1-5] All Of You (Take 1) (8:14)
-    [1-6] Announcement And Intermission (1:43)
-    [] Afternoon Set 2
-    [1-7] My Romance (Take 1) (7:09)
-    [1-8] Some Other Time (4:57)
-    [1-9] Solar (8:56)
-    [] Evening Set 1
-    [2-1] Gloria's Step (Take 2) (6:09)
-    [2-2] My Man's Gone Now (6:21)
-    [2-3] All Of You (Take 2) (8:31)
-    [2-4] Detour Ahead (Take 1) (7:17)
-    [] Evening Set 2
-    [2-5] Discussing Repertoire (0:30)
-    [2-6] Waltz For Debby (Take 1) (6:47)
-    [2-7] Alice In Wonderland (Take 2) (8:31)
-    [2-8] Porgy (I Loves You, Porgy) (6:10)
-    [2-9] My Romance (Take 2) (7:26)
-    [2-10] Milestones (6:32)
-    [] Evening Set 3
-    [3-1] Detour Ahead (Take 2) (7:40)
-    [3-2] Gloria's Step (Take 3) (7:00)
-    [3-3] Waltz For Debby (Take 2) (6:58)
-    [3-4] All Of You (Take 3) (8:17)
-    [3-5] Jade Visions (Take 1) (4:12)
-    [3-6] Jade Visions (Take 2) (4:04)
-    [3-7] ... A Few Final Bars (1:16)
+--- release 7545132 ---
+  In Utero [2015] Europe  | formats: 1x Vinyl LP Album Reissue Repress /180 Gram
+  label: Geffen Records 0720642453612
+  label: DGC 0720642453612
+  label: Sub Pop 0720642453612
+  empresa: Phonographic Copyright (p): Geffen Records, Inc.
+  empresa: Copyright (c): Geffen Records, Inc.
+  empresa: Record Company: MCA
+  empresa: Licensed To: Universal Music (UK) Ltd.
+  empresa: Mastered At: Gateway Mastering
+  empresa: Published By: Virgin Songs
+  empresa: Published By: The End Of Music
+  empresa: Lacquer Cut At: Universal M & L, Germany
+  id: [Barcode] (Text) 7 20642 45361 2
+  id: [Barcode] (Scanned, UPC A) 720642453612
+  id: [Rights Society] BIEM/SABAM
+  id: [Rights Society] BMI
+  id: [Label Code] LC 07266
+  id: [Other] (Back-to-Black Hype Sticker Code) B2B_JT_STK
+  id: [Matrix / Runout] (Runout side A) A33 9124 536 S1 320
+  id: [Matrix / Runout] (Runout side B) A33 9124 536 S2 320
+  credito: Mastered By: Bob Ludwig
 
---- release 21684742 ---
-  The Complete Village Vanguard Recordings, 1961 [0] US  | formats: 3x CD Compilation Remastered Repress + 1x Box Set Reissue
-  label: Riverside Records 3RCD-4443-2
-    [] Afternoon Set 1
-    [1-1] Spoken Introduction (0:42)
-    [1-2] Gloria's Step (Take 1 - Interrupted) (5:41)
-    [1-3] Alice In Wonderland (Take 1) (7:03)
-    [1-4] My Foolish Heart (4:58)
-    [1-5] All Of You (Take 1) (8:14)
-    [1-6] Announcement And Intermission (1:43)
-    [] Afternoon Set 2
-    [1-7] My Romance (Take 1) (7:09)
-    [1-8] Some Other Time (4:57)
-    [1-9] Solar (8:56)
-    [] Evening Set 1
-    [2-1] Gloria's Step (Take 2) (6:09)
-    [2-2] My Man's Gone Now (6:21)
-    [2-3] All Of You (Take 2) (8:31)
-    [2-4] Detour Ahead (Take 1) (7:17)
-    [] Evening Set 2
-    [2-5] Discussing Repertoire (0:30)
-    [2-6] Waltz For Debby (Take 1) (6:47)
-    [2-7] Alice In Wonderland (Take 2) (8:31)
-    [2-8] Porgy (I Loves You, Porgy) (6:10)
-    [2-9] My Romance (Take 2) (7:26)
-    [2-10] Milestones (6:32)
-    [] Evening Set 3
-    [3-1] Detour Ahead (Take 2) (7:40)
-    [3-2] Gloria's Step (Take 3) (7:00)
-    [3-3] Waltz For Debby (Take 2) (6:58)
-    [3-4] All Of You (Take 3) (8:17)
-    [3-5] Jade Visions (Take 1) (4:12)
-    [3-6] Jade Visions (Take 2) (4:04)
-    [3-7] ... A Few Final Bars (1:16)
+--- release 7802791 ---
+  Nirvana [2015] US  | formats: 1x Vinyl LP Compilation /150g
+  label: Geffen Records B0023396-01
+  label: Sub Pop B0023396-01
+  label: UMe B0023396-01
+  empresa: Phonographic Copyright (p): Geffen Records
+  empresa: Copyright (c): Geffen Records
+  empresa: Distributed By: Universal Music Distribution
+  empresa: Pressed By: Quality Record Pressings
+  empresa: Mastered At: Bernie Grundman Mastering
+  id: [Barcode] (Scanned) 602547378781
+  id: [Matrix / Runout] (Runout Side A [Etched]) B0023396-01-A CB
+  id: [Matrix / Runout] (Runout Side B [Etched]) B0023396-01-B CB
+  id: [Matrix / Runout] (Runout Both Sides [Stamped]) QRP
+  credito: Mastered By: Chris Bellman
 
---- release 8314407 ---
-  Waltz For Debby [Complete] - The Complete Village Vanguard Recordings, 1961 [2011] Japan  | formats: 3x CD Compilation Reissue
-  label: Riverside Records UCCO-4063-5
-    [] Afternoon Set 1
-    [1-1] Spoken Introduction (0:42)
-    [1-2] Gloria's Step (Take 1 - Interrupted) (5:41)
-    [1-3] Alice In Wonderland (Take 1) (7:03)
-    [1-4] My Foolish Heart (4:58)
-    [1-5] All Of You (Take 1) (8:14)
-    [1-6] Announcement And Intermission (1:43)
-    [] Afternoon Set 2
-    [1-7] My Romance (Take 1) (7:09)
-    [1-8] Some Other Time (4:57)
-    [1-9] Solar (8:56)
-    [] Evening Set 1
-    [2-1] Gloria's Step (Take 2) (6:09)
-    [2-2] My Man's Gone Now (6:21)
-    [2-3] All Of You (Take 2) (8:31)
-    [2-4] Detour Ahead (Take 1) (7:17)
-    [] Evening Set 2
-    [2-5] Discussing Repertoire (0:30)
-    [2-6] Waltz For Debby (Take 1) (6:47)
-    [2-7] Alice In Wonderland (Take 2) (8:31)
-    [2-8] Porgy (I Loves You, Porgy) (6:10)
-    [2-9] My Romance (Take 2) (7:26)
-    [2-10] Milestones (6:32)
-    [] Evening Set 3
-    [3-1] Detour Ahead (Take 2) (7:40)
-    [3-2] Gloria's Step (Take 3) (7:00)
-    [3-3] Waltz For Debby (Take 2) (6:58)
-    [3-4] All Of You (Take 3) (8:17)
-    [3-5] Jade Visions (Take 1) (4:12)
-    [3-6] Jade Visions (Take 2) (4:04)
-    [3-7] ... A Few Final Bars (1:16)
+--- release 1073329 ---
+  In Utero [1993] US  | formats: 1x Vinyl LP Album Limited Edition Special Edition /Clear
+  label: DGC DGC-24607
+  label: Sub Pop DGC-24607
+  empresa: Record Company: The David Geffen Company
+  empresa: Produced For: Sub Pop Records
+  empresa: Copyright (c): Geffen Records, Inc.
+  empresa: Copyright (c): The End Of Music
+  empresa: Copyright (c): Virgin Songs
+  empresa: Phonographic Copyright (p): Geffen Records, Inc.
+  empresa: Manufactured By: Uni Distribution Corp.
+  empresa: Distributed By: Uni Distribution Corp.
+  empresa: Published By: EMI Virgin Songs, Inc.
+  empresa: Published By: Virgin Songs
+  empresa: Published By: The End Of Music
+  empresa: Mastered At: Gateway Mastering
+  empresa: Lacquer Cut At: The Mastering Lab
+  empresa: Pressed By: Rainbo Records
+  empresa: Pressed By: Rainbo Records
+  id: [Barcode] (Text) 7 20642 46071 9
+  id: [Barcode] (Scanned) 720642460719
+  id: [Rights Society] BMI
+  id: [Matrix / Runout] (Side A runout, variant 1) S-28236-X DGC-24607-A-R2 TML-M
+  id: [Matrix / Runout] (Side B runout, variant 1) S-28237-X DGC-24607-B-R2 TML-M
+  id: [Matrix / Runout] (Side A runout, variant 2) DGC-24067-A-R1 S-28236 TML-X
+  id: [Matrix / Runout] (Side B runout, variant 2) S-28237 DGC-24607-B-R2 TML-M
+  id: [Matrix / Runout] (Side A runout, variant 3) S-28236-X DGC-24607-A-R2 TML-M 
+  id: [Matrix / Runout] (Side B runout, variant 3) S-28237 DGC-24607-B-R1 TML-X 
+  credito: Mastered By: Bob Ludwig
 
---- release 9855736 ---
-  The Complete Village Vanguard Recordings, 1961 [2002] Japan  | formats: 3x CD Compilation + 1x Box Set 
-  label: Riverside Records VICJ 60951-3
-    [] Afternoon Set 1
-    [1-01] Spoken Introduction (0:42)
-    [1-02] Gloria's Step (take 1 - Interrupted) (5:41)
-    [1-03] Alice In Wonderland (take 1) (7:03)
-    [1-04] My Foolish Heart (4:58)
-    [1-05] All Of You (take 1) (8:14)
-    [1-06] Announcement And Intermission (1:43)
-    [] Afternoon Set 2
-    [1-07] My Romance (take 1) (7:09)
-    [1-08] Some Other Time (4:57)
-    [1-09] Solar (8:56)
-    [] Evening Set 1
-    [2-01] Gloria's Step (take 2) (6:09)
-    [2-02] My Man's Gone Now (6:21)
-    [2-03] All Of You (take 2) (8:31)
-    [2-04] Detour Ahead (take 1) (7:17)
-    [] Evening Set 2
-    [2-05] Discussing Repertoire (0:30)
-    [2-06] Waltz For Debbie (take 1) (6:47)
-    [2-07] Alice In Wonderland (take 2) (8:31)
-    [2-08] Porgy (I Loves You, Porgy) (6:10)
-    [2-09] My Romance (take 2) (7:26)
-    [2-10] Milestones (6:32)
-    [] Evening Set 3
-    [3-01] Detour Ahead (Take 2) (7:40)
-    [3-02] Gloria's Step (Take 3) (7:00)
-    [3-03] Waltz For Debby (Take 2) (6:58)
-    [3-04] All Of You (Take 3) (8:17)
-    [3-05] Jade Visions (Take 1) (4:12)
-    [3-06] Jade Visions (Take 2) (4:04)
-    [3-07] ... A Few Final Bars (1:16)
+########## QUERY: Nick Drake Pink Moon LP ##########
+=== RESULTADOS ===
+  4330457 | Nick Drake - Pink Moon | 2013 | Europe | Vinyl,LP,Album,Reissue,Stereo | 006025 17456976
+  1356775 | Nick Drake - Pink Moon | 1972 | UK | Vinyl,LP,Album,Stereo | ILPS 9184
+  4457027 | Nick Drake - Pink Moon | 2013 | US | Vinyl,LP,Album,Reissue | 1745697
+  31333132 | Nick Drake - Pink Moon | 2023 | US | Vinyl,LP,Album,Reissue,Stereo | 1745697
+  1025525 | Nick Drake - Pink Moon | 2000 | Europe | Vinyl,LP,Album,Limited Edition,Reissue | SVLP 172
+  607088 | Nick Drake - Pink Moon | 1975 | UK | Vinyl,LP,Album,Reissue | ILPS 9184
+  3088630 | Nick Drake - Pink Moon | 1972 | US | Vinyl,LP,Album | SMAS-9318
+  1890448 | Nick Drake - Pink Moon | 2009 | UK & Europe | Vinyl,LP,Album,Reissue,Remastered,Stereo | 006025 17456976
+  4017288 | Nick Drake - Pink Moon | 2012 | Europe | Vinyl,LP,Album,Reissue,Remastered,Box Set | 0602537134335
+  6482587 | Nick Drake - Pink Moon | null | UK | Vinyl,LP,Album,Repress,Stereo | ILPS 9184
+  3684322 | Nick Drake - Pink Moon | 1978 | UK | Vinyl,LP,Album,Reissue | ILPS 9184
+  4314289 | Nick Drake - Pink Moon | 2008 | UK | Vinyl,LP,Album,Reissue,Unofficial Release | ILPS 9184
+  1994268 | Nick Drake - Pink Moon | null | UK | Vinyl,LP,Album,Reissue | ILPS 9184
+  3883651 | Nick Drake - Pink Moon | 2009 | UK | Vinyl,LP,Album,Limited Edition,Reissue | SVLP 172
+  12062521 | Nick Drake - Pink Moon | 1976 | UK | Vinyl,LP,Album,Reissue | ILPS 9184
+=== DETALLE (primeros 4 candidatos) ===
 
---- release 4811879 ---
-  The Complete Riverside Recordings [1984] US  | formats: 18x Vinyl LP + 1x Box Set Compilation Limited Edition
-  label: Riverside Records R-018
-    [A1] I Love You (3:52)
-    [A2] Five (4:01)
-    [A3] Conception (4:43)
-    [A4] Easy Living (3:49)
-    [A5] Displacement (2:33)
-    [A6] Speak Low (5:06)
-    [B1] Our Delight (4:42)
-    [B2] No Cover, No Minimum [Take 1-Alternate] (8:09)
-    [B3] No Cover, No Minimum [Take 2-Originally Issued] (7:30)
-    [B4] I've Got It Bad (And That Ain't Good) (1:36)
-    [B5] Waltz For Debby (1:16)
-    [B6] My Romance (1:54)
-    [C1] Minority (5:18)
-    [C2] Young And Foolish (5:52)
-    [C3] Night And Day (7:32)
-    [C4] Oleo (4:07)
-    [D1] Tenderly (3:30)
-    [D2] What Is There To Say? (4:52)
-    [D3] Peace Piece (6:41)
-    [D4] Lucky To Be Me (3:36)
-    [D5] Some Other Time (6:07)
-    [D6] Epilogue (0:39)
-    [E1] You And The Night And The Music (7:20)
-    [E2] How Am I To Know? (6:18)
-    [E3] Woody'n You [Take 1] (4:25)
-    [E4] Woody'n You [Take 2] (4:10)
-    [F1] My Heart Stood Still (5:21)
-    [F2] Green Dolphin Street (8:09)
-    [F3] Peri's Scope (3:12)
-    [F4] Witchcraft (4:32)
-    [G1] Spring Is Here (5:04)
-    [G2] What Is This Thing Called Love? (4:34)
-    [G3] Come Rain Or Come Shine (3:19)
-    [G4] Blue In Green [Take 2-Previously Unissued] (4:24)
-    [G5] Blue In Green [Take 3-Originally Issued] (5:23)
-    [H1] Autumn Leaves [Mono] (5:22)
-    [H2] Autumn Leaves [Stereo] (5:56)
-    [H3] Some Day My Prince Will Come (4:52)
-    [H4] When I Fall In Love (4:54)
-    [I1] Elsa (5:08)
-    [I2] Sweet And Lovely (5:51)
-    [I3] Beautiful Love [Take 1-Previously Unissued] (6:03)
-    [I4] Beautiful Love [Take 2-Originally Issued] (5:04)
-    [J1] I Wish I Knew (4:39)
-    [J2] The Boy Next Door (5:06)
-    [J3] Haunted Heart (3:25)
-    [J4] Nardis (5:49)
-    [J5] How Deep Is The Ocean? (3:31)
-    [K1] Israel (6:09)
-    [K2] Who Cares? [Take 4-Previously Unissued] (5:53)
-    [K3] Who Cares? [Take 5-Originally Issued] (5:55)
-    [K4] Goodbye (6:14)
-    [L1] Nancy (With The Laughing Face) (4:05)
-    [L2] Toy (5:06)
-    [L3] Elsa (5:48)
-    [L4] Waltz For Debby (5:12)
-    [L5] Venice (2:52)
-    [M1] Know What I Mean? [Take 12-Alternate] (7:01)
-    [M2] Know What I Mean? [Take Re-7-Originally Issued] (4:52)
-    [M3] Alice In Wonderland [Take 1-Alternate] (6:59)
-    [M4] My Foolish Heart (4:53)
-    [N1] All Of You [Take 1-Previously Unissued] (8:07)
-    [N2] My Romance [Take 1-Originally Issued] (7:09)
-    [N3] Some Other Time (4:56)
-    [O1] Solar (8:52)
-    [O2] Gloria's Step [Take 2-Originally Issued] (6:09)
-    [O3] My Man's Gone Now (6:23)
-    [P1] All Of You [Take 2-Originally Issued] (8:16)
-    [P2] Detour Ahead [Take 1-Alternate] (7:13)
-    [P3] Waltz For Debby [Take 1-Alternate] (6:46)
-    [Q1] Alice In Wonderland [Take 2-Originally Issued] (8:33)
-    [Q2] Porgy [I Love You, Porgy] (5:57)
-    [Q3] My Romance [Take 2-Alternate] (7:12)
-    [R1] Milestones (6:29)
-    [R2] Detour Ahead [Take 2-Originally Issued] (7:38)
-    [R3] Gloria's Step [Take 3-Alternate] (6:54)
-    [S1] Waltz For Debby [Take 2-Originally Issued] (6:54)
-    [S2] All Of You [Take 3-Alternate] (8:04)
-    [S3] Jade Visions [Take 1-Alternate] (4:13)
-    [S4] Jade Visions [Take 2-Originally Issued] (3:43)
-    [S5] ... A Few Final Bars (0:24)
-    [T1] Danny Boy (10:37)
-    [T2] Like Someone In Love (6:25)
-    [T3] In Your Own Sweet Way (2:54)
-    [T4] Easy To Love (4:40)
-    [U1] How My Heart Sings (4:57)
-    [U2] Summertime (5:58)
-    [U3] If You Could See Me Now (4:28)
-    [U4] Walking Up (4:54)
-    [V1] Very Early (5:04)
-    [V2] Show-type Tune (4:22)
-    [V3] Re: Person I Knew (5:43)
-    [V4] 34 Skidoo (6:20)
-    [W1] Polkadots And Moonbeams (5:00)
-    [W2] I Should Care (4:54)
-    [W3] I Fall In Love To Easily (2:40)
-    [W4] Ev'rything I Love (4:12)
-    [W5] In Love In Vain (4:59)
-    [X1] Starway To The Stars (4:50)
-    [X2] In Your Own Street Way [Take 1-Originally Issued] (6:56)
-    [X3] In Your Own Street Way [Take 2-Previously Unissued] (5:52)
-    [X4] It Might As Well Be Spring (6:04)
-    [Y1] Wrap Your Troubles In Dreams (6:25)
-    [Y2] When You Wish Upon A Star (5:43)
-    [Y3] You Go To My Head (5:03)
-    [Y4] You And The Night And The Music (7:03)
-    [Z1] Interplay (8:13)
-    [Z2] I'll Never Smile Again [Take Re-6*-Previously Unissued] (6:35)
-    [Z3] I'll Never Smile Again [Take Re-7*-Originally Issued] (6:32)
-    [AA1] Loose Bloose [Take 3] (5:32)
-    [AA2] Loose Bloose [Take 4 And 2] (7:05)
-    [AA3] Fudgesickle Built For Four (4:29)
-    [AA4] Time Remembered (6:00)
-    [AB1] Funkarello (6:11)
-    [AB2] My Bells (5:22)
-    [AB3] There Came You (5:50)
-    [AB4] Fun Ride (5:15)
-    [AC1] What Kind Of Fool Am I? [Take 1-Previously Unissued] (6:13)
-    [] Medley: My Favorite Things / Easy To Love / Baubles, Bangles And Beads [Previously Unissued] (12:27)
-    [AC3] When I Fall In Love [Previously Unissued] (3:01)
-    [AD1] Medley: "Spartacus" Love Theme / Nardis [Previously Unissued] (8:37)
-    [AD2] Everything Happens To Me [Previously Unissued] (5:41)
-    [AD3] April In Paris [Previously Unissued] (5:51)
-    [AE1] All The Things You Are [Previously Unissued] (9:07)
-    [AE2] Santa Claus Is Coming To Town [Previously Unissued] (4:29)
-    [AE3] I Loves You, Porgy [Previously Unissued] (5:49)
-    [AF1] What Kind Of Fool Am I? [Previously Unissued] (6:48)
-    [AF2] Love Is Here To Stay [Previously Unissued] (3:59)
-    [AF3] Ornithology [Previously Unissued] (5:30)
-    [AF4] Medley: Autumn In New York / How About You? [Previously Unissued] (6:20)
-    [AG1] All The Things You Are [Previously Unissued] (8:48)
-    [AG2] Lover Man (5:05)
-    [AG3] Love Is Here To Stay (4:48)
-    [AG4] Stella By Starlight (4:59)
-    [AH1] 'Round Midnight (8:58)
-    [AH2] Who Cares? (5:22)
-    [AH3] The Boy Next Door (5:24)
-    [AH4] Isn't It Romantic? (4:39)
-    [AI1] What Is This Thing Called Love? (5:48)
-    [AI2] How About You? (4:04)
-    [AI3] Blues In F / Five (5:41)
-    [AI4] Everything Happens To Me (4:46)
-    [AI5] In A Sentimental Mood (4:23)
-    [AJ1] My Heart Stood Still (4:33)
-    [AJ2] Time Remembered (5:37)
-    [AJ3] Wonder Why (5:16)
-    [AJ4] Swedish Pastry (5:48)
+--- release 4330457 ---
+  Pink Moon [2013] Europe  | formats: 1x Vinyl LP Album Reissue Stereo /180 Gram, Gatefold
+  label: Island Records 006025 17456976
+  label: Island Records 0602517456976
+  empresa: Record Company: Universal Music
+  empresa: Record Company: Island Records Ltd.
+  empresa: Phonographic Copyright (p): Island Records Ltd.
+  empresa: Copyright (c): Island Records Ltd.
+  empresa: Published By: Warlock Music Ltd.
+  empresa: Engineered At: Sound Techniques, London
+  empresa: Lacquer Cut At: Abbey Road Studios
+  empresa: Pressed By: Optimal Media GmbH
+  id: [Barcode] (Text) 6 02517 45697 6
+  id: [Barcode] (Scanned) 0602517456976
+  id: [Label Code] LC 00407
+  id: [Rights Society] BIEM/SDRM
+  id: [Matrix / Runout] (Runout A, etched, variant 1) BC86283-01 A2
+  id: [Matrix / Runout] (Runout B, etched, variant 1) BC86283-01 B2 i...i
+  id: [Matrix / Runout] (Runout A, etched, variant 2) BC86283-01 A3
+  id: [Matrix / Runout] (Runout B, etched, variant 2) BC86283-01 B2 i...i
+  id: [Matrix / Runout] (Runout A, etched, variant 3) BC86283-01 A3 ==4
+  id: [Matrix / Runout] (Runout B, etched, variant 3) BC86283-01 B3 i...i
+  id: [Matrix / Runout] (Runout A, etched, variant 4) BC86283-01 A3 2=1
+  id: [Matrix / Runout] (Runout B, etched, variant 4) BC86283-01 B3 i...i ST
+  id: [Matrix / Runout] (Runout A, etched, variant 5) BC86283-01 A3 T=4
+  id: [Matrix / Runout] (Runout B, etched, variant 5) BC86283-01 B3 i...i 2+
+  id: [Matrix / Runout] (Runout A, etched, variant 6) BC86283-01 A3 =Λh
+  id: [Matrix / Runout] (Runout B, etched, variant 6) BC86283-01 B3 i...i l-2
+  credito: Lacquer Cut By [Runout Etching i…i]: Sean Magee
+
+--- release 1356775 ---
+  Pink Moon [1972] UK  | formats: 1x Vinyl LP Album Stereo /Gatefold
+  label: Island Records ILPS 9184
+  empresa: Produced For: Witchseason Productions Ltd.
+  empresa: Engineered At: Sound Techniques, London
+  empresa: Pressed By: The Gramophone Co. Ltd.
+  empresa: Published By: Warlock Music Ltd.
+  empresa: Printed By: Tinsley Robor Group Ltd.
+  empresa: Made By: Tinsley Robor Group Ltd.
+  id: [Matrix / Runout] (A Side (stamped) Variant 1) ILPS 9184 A-1U G 1
+  id: [Matrix / Runout] (B Side (stamped) Variant 1) ILPS 9184 B-1U GA 2 1
+  id: [Matrix / Runout] (A Side (stamped) Variant 2) ILPS 9184 A-1U M 1
+  id: [Matrix / Runout] (B Side (stamped) Variant 2) ILPS 9184 B-1U P 1
+
+--- release 4457027 ---
+  Pink Moon [2013] US  | formats: 1x Vinyl LP Album Reissue /180 Gram, Gatefold
+  label: Island Records 1745697
+  label: UMe 1745697
+  empresa: Phonographic Copyright (p): Island Records Ltd.
+  empresa: Copyright (c): Island Records Ltd.
+  empresa: Engineered At: Sound Techniques, London
+  empresa: Mastered At: Optimal Media GmbH
+  empresa: Manufactured By: Universal Music Enterprises
+  empresa: Distributed By: Universal Music Distribution
+  empresa: Pressed By: United Record Pressing
+  id: [Barcode] (Printed) 6 02517 45697 6
+  id: [Barcode] (Scanned) 602517456976
+  id: [Matrix / Runout] (Side A runout) BC86283-01 A2 Ⓤ
+  id: [Matrix / Runout] (Side B runout) BC86283-01 B2 i...i Ⓤ
+  credito: Lacquer Cut By [Runout Etching i…i]: Sean Magee
+
+--- release 31333132 ---
+  Pink Moon [2023] US  | formats: 1x Vinyl LP Album Reissue Stereo /180 Gram, Gatefold
+  label: Island Records 1745697
+  label: UMe 1745697
+  id: [Barcode] (Scanned) 602517456976
+  id: [Barcode] (Printed) 6 02517 45697 6
+  id: [Matrix / Runout] (Side A runout) ND 00602517456976 A - K R - (1257255) 01010103
+  id: [Matrix / Runout] (Side B runout) ND 00602517456976 B - K R - (1257256) 01010203
+
+########## QUERY: Massive Attack Blue Lines LP ##########
+=== RESULTADOS ===
+  9442778 | Massive Attack - Blue Lines | 2016 | Europe | Vinyl,LP,Album,Reissue,Stereo | 5700960
+  65754 | Massive Attack - Blue Lines | 1991 | Europe | Vinyl,LP,Album | WBRLP 1
+  4841531 | Massive Attack - Blue Lines | 1991 | Italy | Vinyl,LP,Album | WBRLP 1
+  7481605 | Massive Attack - Blue Lines | 1991 | Europe | Vinyl,LP,Album | WBRLP 1
+  3967751 | Massive Attack - Blue Lines | null | UK | Vinyl,LP,Album,Reissue | WBRLP 1
+  13364188 | Massive Attack - Blue Lines | 1991 | UK | Vinyl,LP,Album,Stereo | WBRLP1
+  608713 | Massive* - Blue Lines | 1991 | Europe | Vinyl,LP,Album,Stereo | WBRLP 1
+  2891917 | Massive Attack - Blue Lines | 2010 | France | Vinyl,LP,Album,Reissue | WBRLP 1
+  6512013 | Massive* - Blue Lines | 1991 | UK | Vinyl,LP,Album,Limited Edition,Stereo | WBRLX 1
+  12482526 | Massive Attack - Blue Lines | 1991 | Europe | Vinyl,LP,Album,Stereo | WBRLP 1
+  14880615 | Massive* - Blue Lines | 1991 | UK | Vinyl,LP,Album | WBRLP 1
+  14601248 | Massive Attack - Blue Lines | 2019 | Ireland | Vinyl,LP,Album,Club Edition,Reissue | 5700960
+  14551049 | Massive Attack - Blue Lines | 1991 | UK | Vinyl,LP,Album,Stereo | WBRLP 1
+  22061038 | Massive Attack - Blue Lines | 1991 | Europe | Vinyl,LP,Album | WBRLP 1
+  2916122 | Massive* - Blue Lines | 1991 | Greece | Vinyl,LP,Album | VG 50550
+=== DETALLE (primeros 4 candidatos) ===
+
+--- release 9442778 ---
+  Blue Lines [2016] Europe  | formats: 1x Vinyl LP Album Reissue Stereo /180 gram
+  label: Wild Bunch Records 5700960
+  label: Virgin 5700960
+  label: Circa 5700960
+  empresa: Phonographic Copyright (p): Virgin Records Ltd.
+  empresa: Copyright (c): Virgin Records Ltd.
+  empresa: Recorded At: Coach House Studios
+  empresa: Recorded At: Eastcote Studios
+  empresa: Recorded At: Cherry Bear Studios
+  empresa: Recorded At: Abbey Road Studios
+  empresa: Recorded At: Hot Nights Studios, London
+  empresa: Distributed By: Virgin Records Ltd.
+  empresa: Mixed At: Matrix Studios
+  empresa: Mixed At: Konk Studios
+  empresa: Mixed At: The Roundhouse
+  empresa: Mixed At: Coach House Studios
+  empresa: Pressed By: Optimal Media GmbH
+  empresa: Manufactured By: Virgin Records Ltd.
+  empresa: Record Company: Universal International Music B.V.
+  id: [Barcode] (Printed) 6 02557 00960 6
+  id: [Barcode] (EAN-Code, Scanned) 0602557009606
+  id: [Label Code] LC 03098
+  id: [Matrix / Runout] (Label, side A) 5700960-A
+  id: [Matrix / Runout] (Label, side B) 5700960-B
+  id: [Matrix / Runout] (Runout, side A, variant 1) BG39595-01 A2 57009606
+  id: [Matrix / Runout] (Runout, side B, variant 1) BG39595-01 B1 57009606
+  id: [Matrix / Runout] (Runout, side A, variant 2) BG39595-01 A2 57009606 TI
+  id: [Matrix / Runout] (Runout, side B, variant 2) BG39595-01 B1 57009606 ∆I⨡
+  id: [Matrix / Runout] (Runout, side A, variant 3) BG39595-01 A2 57009606 S=+
+  id: [Matrix / Runout] (Runout, side B, variant 3) BG39595-01 B1 57009606 T=1
+  id: [Matrix / Runout] (Runout, side A, variant 4) BG39595-01 A2 57009606 S=V
+  id: [Matrix / Runout] (Runout, side B, variant 4) BG39595-01 B1 57009606 Λ=X
+  id: [Matrix / Runout] (Runout, side A, variant 5) BG39595-01 A2 57009606 ==ϸ
+  id: [Matrix / Runout] (Runout, side B, variant 5) BG39595-01 B1 Ϯ=^ 57009606
+  id: [Matrix / Runout] (Runout, side A, variant 6) BG39595-01 A1 ⑁v  57009606  
+  id: [Matrix / Runout] (Runout, side B, variant 6) BG39595-01 B1 sx  57009606  
+  id: [Matrix / Runout] (Runout, side A, variant 7) BG39595-01 A2 =4 57009606
+  id: [Matrix / Runout] (Runout, side B, variant 7) BG39595-01 B1 A2 57009606
+  id: [Matrix / Runout] (Runout, side A, variant 8) BG39595-01 A2 57009606 NI=
+  id: [Matrix / Runout] (Runout, side B, variant 8) BG39595-01 B1 57009606 TI2
+  id: [Matrix / Runout] (Runout, side A, variant 9) BG39595-01 A2 Λ=2 57009606
+  id: [Matrix / Runout] (Runout, side B, variant 9) BG39595-01 B1 X=Λ 57009606
+  id: [Matrix / Runout] (Runout, side A, variant 10) BG39595-01 A2 ⊥+߂‎ 57009606
+  id: [Matrix / Runout] (Runout, side B, variant 10) BG39595-01 B1 ΛΛS 57009606
+  credito: Executive-Producer: Booga Bear
+
+--- release 65754 ---
+  Blue Lines [1991] Europe  | formats: 1x Vinyl LP Album
+  label: Wild Bunch Records WBRLP 1
+  label: Circa WBRLP 1
+  empresa: Distributed By: Virgin Records Ltd.
+  empresa: Manufactured By: Virgin Records Ltd.
+  empresa: Phonographic Copyright (p): Circa Records Ltd.
+  empresa: Copyright (c): Circa Records Ltd.
+  empresa: Published By: Island Music Ltd.
+  empresa: Published By: Chippewa
+  empresa: Published By: Copyright Control
+  empresa: Published By: Carlin Music Corp.
+  empresa: Published By: EMI Songs Ltd.
+  empresa: Published By: Warner/Chappell
+  empresa: Published By: Warner/Chappell Music Ltd.
+  empresa: Published By: Virgin Music (Publishers) Ltd.
+  empresa: Recorded At: Coach House Studios
+  empresa: Recorded At: Eastcote Studios
+  empresa: Recorded At: Cherry Bear Studios
+  empresa: Recorded At: Abbey Road Studios
+  empresa: Recorded At: Hot Nights Studios, London
+  empresa: Mixed At: Matrix Studios
+  empresa: Mixed At: Konk Studios
+  empresa: Mixed At: Roundhouse Studios
+  empresa: Mixed At: Coach House Studios
+  empresa: Pressed By: EMI Records
+  id: [Barcode] (Text) 5 012983 111111
+  id: [Barcode] (String) 5012983111111
+  id: [Matrix / Runout] (Vinyl label: A-side) WBRLP 1-A
+  id: [Matrix / Runout] (Vinyl label: B-side) WBRLP 1-B
+  id: [Matrix / Runout] (Runout: A-side, variant 1) WBR LP 1 A-1U-1-2
+  id: [Matrix / Runout] (Runout: B-side, variant 1) WBR LP 1 B-1U-1-1-3
+  id: [Matrix / Runout] (Runout: A-side, variant 2) WBR LP 1 A-1U-1-1
+  id: [Matrix / Runout] (Runout: B-side, variant 2) WBR LP 1 B-1U-1-1
+  credito: Executive-Producer: Booga Bear
+
+--- release 4841531 ---
+  Blue Lines [1991] Italy  | formats: 1x Vinyl LP Album
+  label: Circa WBRLP 1
+  empresa: Phonographic Copyright (p): Circa
+  empresa: Copyright (c): Circa
+  empresa: Made By: Virgin Dischi S.R.L.
+  id: [Barcode] 5012983111111
+  id: [Rights Society] SIAE
+  id: [Other] (Cassette) WBRMC 1
+  id: [Other] (CD) WBRCD 1
+  id: [Matrix / Runout] (SIDE A) WBRLP - 1 - A - 21 - 3 - 91   1    MASSIVE
+  id: [Matrix / Runout] (SIDE B) WBRLP - 1 - B - 21 - 3 - 91   1    MASSIVE
+
+--- release 7481605 ---
+  Blue Lines [1991] Europe  | formats: 1x Vinyl LP Album
+  label: Wild Bunch Records WBRLP 1
+  label: Circa WBRLP 1
+  empresa: Record Company: Circa Records Ltd.
+  empresa: Distributed By: Virgin Records Ltd.
+  empresa: Manufactured By: Virgin Records Ltd.
+  empresa: Phonographic Copyright (p): Circa Records Ltd.
+  empresa: Copyright (c): Circa Records Ltd.
+  empresa: Published By: Island Music Ltd.
+  empresa: Published By: Chippewa
+  empresa: Published By: Copyright Control
+  empresa: Published By: Carlin Music Corp.
+  empresa: Published By: EMI Songs Ltd.
+  empresa: Published By: Warner/Chappell
+  empresa: Published By: Warner/Chappell Music Ltd.
+  empresa: Published By: Virgin Music (Publishers) Ltd.
+  empresa: Recorded At: Coach House Studios
+  empresa: Recorded At: Eastcote Studios
+  empresa: Recorded At: Cherry Bear Studios
+  empresa: Recorded At: Abbey Road Studios
+  empresa: Recorded At: Hot Nights Studios, London
+  empresa: Mixed At: Matrix Studios
+  empresa: Mixed At: Konk Studios
+  empresa: Mixed At: Roundhouse Studios
+  empresa: Mixed At: Coach House Studios
+  id: [Barcode] 5 012983 111111
+  id: [Barcode] 5012983111111
+  id: [Matrix / Runout] (Vinyl Label: A-Side) WBRLP 1-A
+  id: [Matrix / Runout] (Vinyl Label: B-Side) WBRLP 1-B
+  id: [Matrix / Runout] (Runout: A-Side) WBRLP 1 A-02-01-1
+  id: [Matrix / Runout] (Runout: B-Side) WBRLP 1 B-02-01-1
+  id: [Label Code] LC 3098
+  id: [Price Code] (F) PM 264
+  credito: Executive-Producer: Booga Bear
+
+########## QUERY: Miles Davis Birth Of The Cool LP ##########
+=== RESULTADOS ===
+  5456857 | Miles Davis - Birth Of The Cool | 1957 | US | Vinyl,LP,Album,Compilation,Mono | T-762
+  9293829 | Miles Davis - Birth Of The Cool | 2016 | Europe | Vinyl,LP,Compilation,Reissue,Mono | T762
+  13708439 | Miles Davis - The Complete Birth Of The Cool | 2019 | US | Vinyl,LP,Album,Compilation,Reissue,Remastered,Vinyl,LP,Reissue,All Media,Compilation,Reissue,Mono | T762
+  37415985 | Miles Davis - Birth Of The Cool | 2026 | Worldwide | Vinyl,LP,Album,Compilation,Reissue,Mono | 602478957826
+  9153158 | Miles Davis - Birth Of The Cool | 2016 | US | Vinyl,LP,Compilation,Reissue,Mono | T762
+  1063806 | Miles Davis - Birth Of The Cool | 2001 | US | CD,Compilation,Reissue,Remastered | 7243 5 30117 2 7
+  3403573 | Miles Davis - Birth Of The Cool | 2011 | Europe | Vinyl,LP,Album,Compilation,Reissue,Remastered | 9152237
+  468473 | Miles Davis - Birth Of The Cool | 1963 | US | Vinyl,LP,Album,Compilation,Reissue,Mono | T 1974
+  4609609 | Miles Davis - Birth Of The Cool | 1957 | US | Vinyl,LP,Album,Compilation,Mono | T-762
+  3784321 | Miles Davis - Birth Of The Cool | 2011 | France | Vinyl,LP,Album,Compilation,Reissue | T-762
+  1914400 | Miles Davis - Birth Of The Cool | 1958 | US | Vinyl,LP,Compilation,Mono | T-762
+  2300691 | Miles Davis - Birth Of The Cool | 2008 | Europe | Vinyl,LP,Album,Compilation,Reissue | JT 941 LP
+  12165730 | Miles Davis - Birth Of The Cool | 2018 | Europe | Vinyl,LP,Album,Compilation,Limited Edition,Reissue | 950627
+  13790381 | Miles Davis - The Complete Birth Of The Cool | 2019 | Europe | All Media,Compilation,Limited Edition,Remastered,Mono,Vinyl,LP,Compilation,Vinyl,LP,Reissue | T762
+  14920225 | Miles Davis - Music From And Inspired By Miles Davis: Birth Of The Cool | 2020 | Europe | Vinyl,LP,Album,Compilation | 19439723701
+=== DETALLE (primeros 4 candidatos) ===
+
+--- release 5456857 ---
+  Birth Of The Cool [1957] US  | formats: 1x Vinyl LP Album Compilation Mono /Scranton Pressing
+  label: Capitol Records T-762
+  empresa: Manufactured By: Capitol Records, Inc.
+  empresa: Pressed By: Capitol Records Pressing Plant, Scranton
+  id: [Pressing Plant ID] ⌂
+  id: [Matrix / Runout] (Side A label) (T1-762)
+  id: [Matrix / Runout] (Side B label) (T2-762)
+  id: [Matrix / Runout] (Side A runout, var. 1) T1-762- D2#2
+  id: [Matrix / Runout] (Side B runout, var. 1) T2-762-D1 
+  id: [Matrix / Runout] (Side A runout, var. 2) -T1-762-D1 'Anvil / Lathe' symbol
+  id: [Matrix / Runout] (Side B runout, var. 2) -T2-762-D1 'Anvil / Lathe' symbol
+  id: [Matrix / Runout] (Side A runout, var. 3) -T1-762- D2#2 'Anvil / Lathe' symbol
+  id: [Matrix / Runout] (Side B runout, var. 3) -T2-762-D1 'Anvil / Lathe' symbol
+
+--- release 9293829 ---
+  Birth Of The Cool [2016] Europe  | formats: 1x Vinyl LP Compilation Reissue Mono /180 Gram
+  label: Capitol Records T762
+  label: Universal Music Group International 00602547972972
+  empresa: Record Company: Universal International Music B.V.
+  empresa: Phonographic Copyright (p): Capitol Records, LLC
+  empresa: Copyright (c): Capitol Records, LLC
+  empresa: Pressed By: GZ Media
+  id: [Barcode] (Printed) 6 02547 97297 2
+  id: [Barcode] (Scanned) 602547972972
+  id: [Matrix / Runout] (Side A - stamped) 4797297-A 146506E1/A
+  id: [Matrix / Runout] (Side B - stamped) 4797297-B 146506E2/A
+  id: [Rights Society] BIEM / SDRM
+  id: [Label Code] LC 01846
+
+--- release 13708439 ---
+  The Complete Birth Of The Cool [2019] US  | formats: 1x Vinyl LP Album Compilation Reissue Remastered + 1x Vinyl LP Reissue + 1x All Media Compilation Reissue Mono
+  label: Capitol Records T762
+  label: UMe B0029468-01
+  label: Capitol Records B0029468-01
+  empresa: Record Company: Universal Music
+  empresa: Record Company: UMG Recordings, Inc.
+  empresa: Phonographic Copyright (p): UMG Recordings, Inc.
+  empresa: Copyright (c): UMG Recordings, Inc.
+  empresa: Mastered At: GZ Media
+  empresa: Manufactured By: Universal Music Enterprises
+  empresa: Distributed By: Universal Music Enterprises
+  empresa: Mastered At: Capitol Studios
+  empresa: Remastered At: Universal Mastering Studios
+  empresa: Remastered At: Universal Mastering Nashville
+  empresa: Recorded At: Royal Roost
+  empresa: Pressed By: Precision Record Pressing
+  id: [Barcode] (Scanned) 602577276408
+  id: [Barcode] (Text) 6 02577 27640 8
+  id: [Matrix / Runout] (Label A) T1-762
+  id: [Matrix / Runout] (Label B) T2-762
+  id: [Matrix / Runout] (Label C) T3-762L
+  id: [Matrix / Runout] (Label D) T4-762L
+  id: [Matrix / Runout] (Runout A, variant 1) 10-86063/B002946801-A KB 188018E1/A2 B0029468-01-A-RE1
+  id: [Matrix / Runout] (Runout B, variant 1) 10-86063/B002946801-B KB 188018E2/B B0029468-01-B-RE1
+  id: [Matrix / Runout] (Runout C, variant 1) 10-86063/B002946801-C KB 188018E3/A B0029468-01-C
+  id: [Matrix / Runout] (Runout D, variant 1) 10-86063/B002946801-D KB 188018E4/A B0029468-01-D
+  id: [Matrix / Runout] (Runout A, variant 2) 10-86063/B002946801-A KB 188018E1/A2 B0029468-01-A-RE2
+  id: [Matrix / Runout] (Runout B, variant 2) 10-86063/B002946801-B KB 188018E2/B B0029468-01-B-RE1
+  id: [Matrix / Runout] (Runout C, variant 2) 10-86063/B002946801-C KB 188018E3/A B0029468-01-C
+  id: [Matrix / Runout] (Runout D, variant 2) 10-86063/B002946801-D KB 188018E4/A B0029468-01-D
+  id: [Matrix / Runout] (Runout A, variant 3) 10-86063/B002946801-A 1034599 KB 188018E1/A2 B0029468-01-A RE2
+  id: [Matrix / Runout] (Runout B, variant 3) 10-86063/B002946801-B 1034601 KB 188018E2/B2 B0029468-01-B-RE1
+  id: [Matrix / Runout] (Runout C, variant 3) XXX 10-86063/B002946801-C KB 188018E3 1799844 B0029468-01-C
+  id: [Matrix / Runout] (Runout D, variant 3) 10-86063/B002946801-D KB 188018E4 B0029468-01-D 1631128
+  credito: Executive-Producer: Cheryl Davis
+  credito: Executive-Producer: Erin Davis
+  credito: Executive-Producer: Vincent Wilburn
+  credito: Lacquer Cut By: Kevin Bartley
+  credito: Mastered By: Robert Vosgien
+
+--- release 37415985 ---
+  Birth Of The Cool [2026] Worldwide  | formats: 1x Vinyl LP Album Compilation Reissue Mono /180 Gram, Gatefold
+  label: Capitol Records 602478957826
+  label: Capitol Records T762
+  label: Capitol Records T-762
+  empresa: Mastered At: Cohearent Audio
+  empresa: Lacquer Cut At: Cohearent Audio
+  empresa: Manufactured By: Record Technology Incorporated
+  empresa: Plated At: Record Technology Incorporated
+  empresa: Pressed By: Record Technology Incorporated
+  empresa: Printed By: Stoughton Printing Co.
+  empresa: Distributed By: Universal Music Enterprises
+  empresa: Record Company: UMG Recordings, Inc.
+  empresa: Recorded At: WOR Studios
+  empresa: Designed At: Meat And Potatoes, Inc.
+  id: [Barcode] (Text) 6 02478 95782 6
+  id: [Barcode] (Scanned, UPC-A) 602478957826
+  id: [Other] (Hype sticker) STDLTNPCUT
+  id: [Matrix / Runout] (Side A label) T1-762
+  id: [Matrix / Runout] (Side B label) T2-762
+  id: [Matrix / Runout] (Side A label, rim text) 602478957826-A
+  id: [Matrix / Runout] (Side B label, rim text) 602478957826-B
+  id: [Matrix / Runout] (Side A runout) 00602478957826-A KPG@CA 46922.1(3)...
+  id: [Matrix / Runout] (Side B runout) 00602478957826-B KPG@CA 46922.2(3)...
+  credito: Lacquer Cut By: Kevin Gray
+  credito: Mastered By [LP Mastering]: Kevin Gray
+
+########## QUERY: Nina Simone Pastel Blues LP ##########
+=== RESULTADOS ===
+  3651996 | Nina Simone - Pastel Blues | 2012 | Europe | Vinyl,LP,Album,Reissue | MOVLP543
+  16206941 | Nina Simone - Pastel Blues | 2020 | Worldwide | Vinyl,LP,Album,Reissue,Remastered,Stereo | B0032266-01
+  8803959 | Nina Simone - Pastel Blues | 2016 | Europe | Vinyl,LP,Album,Reissue,Stereo | 
+  2124431 | Nina Simone - Pastel Blues | 1965 | US | Vinyl,LP,Album,Stereo | PHS 600-187
+  2562085 | Nina Simone - Pastel Blues | 1965 | US | Vinyl,LP,Album,Mono | PHM 200-187
+  9123293 | Nina Simone - Pastel Blues | 2016 | US | Vinyl,LP,Album,Reissue,Stereo | 0600753605714
+  2945644 | Nina Simone - Pastel Blues | 1965 | Netherlands | Vinyl,LP,Album,Stereo | 852 073 BY
+  26270399 | Nina Simone - Pastel Blues | 2016 | Europe | Vinyl,LP,Album,Reissue,Stereo | PHS 600-187
+  2313165 | Nina Simone - Pastel Blues | 1965 | UK | Vinyl,LP,Album,Mono | BL 7683
+  7471714 | Nina Simone - Pastel Blues | 1965 | US | Vinyl,LP,Album,Promo,Mono | PHM 200-187
+  12215554 | Nina Simone - Pastel Blues | 1966 | US | Vinyl,LP,Album,Repress,Mono | PHM 200-187
+  1802848 | Nina Simone - Pastel Blues | 2006 | UK & Europe | CD,Album,Reissue,Remastered | 0602498887004
+  4985362 | Nina Simone - Pastel Blues | 1974 | Japan | Vinyl,LP,Album,Stereo,Reissue | BT-1318
+  8359916 | Nina Simone - Pastel Blues | 1966 | US | Vinyl,LP,Album,Repress,Stereo | PHS 600-187
+  8741521 | Nina Simone - Pastel Blues | 1965 | US | Vinyl,LP,Album,Promo,Stereo | PHS 600-187
+=== DETALLE (primeros 4 candidatos) ===
+
+--- release 3651996 ---
+  Pastel Blues [2012] Europe  | formats: 1x Vinyl LP Album Reissue
+  label: Music On Vinyl MOVLP543
+  label: Universal Music MOVLP543
+  label: Universal Music PHS 600-187
+  empresa: Phonographic Copyright (p): Universal Music B.V.
+  empresa: Copyright (c): Universal Music B.V.
+  empresa: Record Company: Universal Music B.V.
+  empresa: Manufactured By: Music On Vinyl B.V.
+  empresa: Distributed By: Music On Vinyl B.V.
+  empresa: Pressed By: Record Industry
+  id: [Barcode] 0 600753 369791
+  id: [Barcode] (Scanned) 600753369791
+  id: [Rights Society] BIEM/SDRM
+  id: [Matrix / Runout] (Side A) 92648 1A MOVLP 543
+  id: [Matrix / Runout] (Side B) 92648 1B MOVLP 543
+
+--- release 16206941 ---
+  Pastel Blues [2020] Worldwide  | formats: 1x Vinyl LP Album Reissue Remastered Stereo /180g, Gatefold
+  label: UMe B0032266-01
+  label: Verve Records B0032266-01
+  label: Verve Records PHS 600-187
+  label: Verve Records PHS-600-187
+  empresa: Record Company: Universal Music
+  empresa: Record Company: UMG Recordings, Inc.
+  empresa: Record Company: Acoustic Sounds Inc.
+  empresa: Manufactured By: Universal Music Enterprises
+  empresa: Distributed By: Universal Music Enterprises
+  empresa: Pressed By: Quality Record Pressings
+  empresa: Phonographic Copyright (p): The Verve Music Group
+  empresa: Copyright (c): UMG Recordings, Inc.
+  empresa: Mastered At: Sterling Sound
+  empresa: Lacquer Cut At: Sterling Sound
+  empresa: Printed By: Stoughton Printing Co.
+  empresa: Copyright (c): UMG Recordings, Inc.
+  empresa: Published By: Ninandy Music Co.
+  empresa: Published By: Pickwick Music Corp.
+  empresa: Published By: Rolls Royce Music Co.
+  empresa: Published By: Leeds Music
+  empresa: Published By: E.B. Marks Music Corp., Inc.
+  empresa: Published By: Unicorn Music Co.
+  empresa: Published By: Sam Fox Publishing Co., Inc.
+  id: [Rights Society] (A1, A5 to B2) BMI
+  id: [Rights Society] (A2 to A4, B3) ASCAP
+  id: [Barcode] (Text) 6 02507 19082 8
+  id: [Barcode] (Scanned, UPC-A) 602507190828
+  id: [Other] (On hype sticker) STDDACOUST
+  id: [Matrix / Runout] (A-side label) B0032266-01 A
+  id: [Matrix / Runout] (B-side label) B0032266-01 B
+  id: [Matrix / Runout] (Runout side A, variant 1) B0032266-01A RE1 RKS STERLING
+  id: [Matrix / Runout] (Runout side B, variant 1) B0032266-01B RE1 RKS STERLING
+  id: [Matrix / Runout] (Runout side A, variant 2) B0032266-01A RE1 #4 RKS STERLING
+  id: [Matrix / Runout] (Runout side B, variant 2) B0032266-01B RE1 RKS STERLING
+  credito: Lacquer Cut By: Ryan Smith (2)
+  credito: Mastered By [LP Mastering By]: Ryan Smith (2)
+
+--- release 8803959 ---
+  Pastel Blues [2016] Europe  | formats: 1x Vinyl LP Album Reissue Stereo /180g
+  label: Philips 0600753605714
+  label: Philips PHS 600-187
+  empresa: Record Company: UMG Recordings, Inc.
+  empresa: Phonographic Copyright (p): The Verve Music Group
+  empresa: Copyright (c): The Verve Music Group
+  empresa: Pressed By: Record Industry
+  empresa: Published By: Ninandy Music Co.
+  empresa: Published By: Pickwick Music Corp.
+  empresa: Published By: Rolls Royce Music Co.
+  empresa: Published By: Leeds Music
+  empresa: Published By: Edward B. Marks Music Corporation
+  empresa: Published By: Unicorn Music Co.
+  empresa: Published By: Sam Fox Publishing Co., Inc.
+  id: [Barcode] (Text, sticker) 6 00753 60571 4
+  id: [Barcode] (Scan 13 ean from sticker) 0600753605714
+  id: [Rights Society] (Tracks: A1, A5 to B2) BMI
+  id: [Rights Society] (Tracks: A2 to A4, B3) ASCAP
+  id: [Matrix / Runout] (Runout side A) 15776 1A 00600753605714
+  id: [Matrix / Runout] (Runout side B) 15776 2B 00600753605714
+
+--- release 2124431 ---
+  Pastel Blues [1965] US  | formats: 1x Vinyl LP Album Stereo /Richmond Records Pressing
+  label: Philips PHS 600-187
+  empresa: Record Company: Philips Records
+  empresa: Pressed By: Richmond Record Pressings, Inc.
+  id: [Pressing Plant ID] (Etched in runouts) RR
+  id: [Matrix / Runout] (Side A runout) PHS600187A-M1 RR
+  id: [Matrix / Runout] (Side B runout) PHS600187B-M1 RR
+
+########## QUERY: Guru Jazzmatazz Volume 1 LP ##########
+=== RESULTADOS ===
+  5726711 | Guru - Jazzmatazz (Volume 1) | 2014 | Europe | Vinyl,LP,Album,Reissue | MOVLP1111
+  39302 | Guru - Jazzmatazz (Volume 1) | 1993 | UK & Europe | Vinyl,LP,Album | 3 21998 1
+  8888058 | Guru - Jazzmatazz (Volume 1) | 2016 | US | Vinyl,LP,Album,Reissue,Stereo | B0024953-01
+  338291 | Guru - Jazzmatazz (Volume 1) | 1993 | US | Vinyl,LP,Album,Stereo | F1-21998
+  11642763 | Guru - Jazzmatazz (Volume 1) | 2018 | Europe | Vinyl,LP,Album,Limited Edition,Numbered,Reissue | MOVLP1111
+  27888876 | Guru - Jazzmatazz (Volume 1) | 2016 | US | Vinyl,LP,Album,Reissue | B0024953-01
+  12074371 | Guru - Jazzmatazz (Volume 1) | 2018 | Europe | Vinyl,LP,Album,Deluxe Edition,Reissue,Box Set | 00600753820254
+  29067574 | Guru - Jazzmatazz (Volume 1) | 2023 | US | Vinyl,LP,Album,Limited Edition,Reissue,Stereo | B0038189-01
+  21533920 | Guru - Jazzmatazz (Volume 1) | 2018 | US | Vinyl,LP,Album,Reissue | B0028048-01
+  9040464 | Guru - Jazzmatazz (Volume 1) | 2016 | US | Vinyl,LP,Album,Club Edition,Limited Edition,Numbered,Reissue | B0025187-01
+  5896111 | Guru - Jazzmatazz (Volume 1) | 2014 | UK & Europe | Vinyl,LP,Album,Reissue,Unofficial Release | 3 21998 1
+  31578064 | Guru - Jazzmatazz (Volume 1) | 2024 | Europe | Vinyl,LP,Album,Reissue | MOVLP111
+  11371146 | Guru - Jazzmatazz Volume 1 | 1993 | US | VHS,Album,Stereo | 7243 4 77760 3 7
+  33167133 | Guru - Jazzmatazz Volume II (The New Reality) | 2024 | Unknown | Vinyl,LP,Album,Reissue,Unofficial Release | F1 34290
+  20178526 | Guru - Jazzmatazz (Volume 1) | null | UK & Europe | Vinyl,LP,Album,Reissue | F1-21998
+=== DETALLE (primeros 4 candidatos) ===
+
+--- release 5726711 ---
+  Jazzmatazz (Volume 1) [2014] Europe  | formats: 1x Vinyl LP Album Reissue /180g
+  label: Cooltempo MOVLP1111
+  label: Chrysalis MOVLP1111
+  label: Music On Vinyl MOVLP1111
+  empresa: Phonographic Copyright (p): Chrysalis Records, Inc.
+  empresa: Copyright (c): Chrysalis Records, Inc.
+  empresa: Phonographic Copyright (p): Universal Music B.V.
+  empresa: Copyright (c): Universal Music B.V.
+  empresa: Licensed From: Polygram Special Markets
+  empresa: Licensed From: Sony Music Entertainment
+  empresa: Manufactured By: Music On Vinyl B.V.
+  empresa: Distributed By: Music On Vinyl B.V.
+  empresa: Produced For: Guru Productions Inc.
+  empresa: Published By: Ill Kid Music
+  empresa: Published By: Gifted Pearl Music
+  empresa: Published By: EMI April Music Inc.
+  empresa: Published By: My Dog Luna Music
+  empresa: Published By: LeoSong
+  empresa: Published By: Savette Music, Inc
+  empresa: Published By: Unichappell Music, Inc.
+  empresa: Recorded At: D&D Studios
+  empresa: Mixed At: D&D Studios
+  empresa: Mixed At: EMI Studios
+  empresa: Mixed At: Hollywood Sound Recorders
+  empresa: Mixed At: Studios Ferber
+  empresa: Mastered At: Masterdisk
+  empresa: Pressed By: Record Industry
+  id: [Barcode] (Text) 0 600753 486023
+  id: [Barcode] (Scanned) 0600753486023
+  id: [Rights Society] BIEM / SDRM / MCPS / BMI / ASCAP / PRS
+  id: [Rights Society] ASCAP
+  id: [Rights Society] PRS
+  id: [Rights Society] BMI
+  id: [Matrix / Runout] (Hand etched runout A-side, Var.1) 99123 2A MOVLP IIII
+  id: [Matrix / Runout] (Hand etched runout B-side, Var.1) 99123 2B MOVLP IIII
+  id: [Matrix / Runout] (Hand etched runout A-side, Var.2) 99123 3A MOVLP IIII
+  id: [Matrix / Runout] (Hand etched runout B-side, Var.2) 99123 3B MOVLP IIII
+  credito: Executive-Producer: Duff Marlowe
+  credito: Executive-Producer: Keith Elam
+  credito: Executive-Producer: Patrick Moxey
+  credito: Mastered By [Masterdisk In 1993]: Tony Dawsey
+
+--- release 39302 ---
+  Jazzmatazz (Volume 1) [1993] UK & Europe  | formats: 1x Vinyl LP Album
+  label: Chrysalis 3 21998 1
+  label: Chrysalis 3 21998 1 2
+  label: Cooltempo CTLP 34
+  empresa: Recorded At: D&D Studios
+  empresa: Mixed At: D&D Studios
+  empresa: Mixed At: EMI Studios
+  empresa: Mixed At: Hollywood Sound Recorders
+  empresa: Mixed At: Studios Ferber
+  empresa: Copyright (c): Chrysalis Records, Inc.
+  empresa: Phonographic Copyright (p): Chrysalis Records, Inc.
+  empresa: Mastered At: Masterdisk
+  empresa: Published By: Ill Kid Music
+  empresa: Pressed By: EMI Records
+  empresa: Published By: Savette Music, Inc
+  empresa: Published By: Unichappell Music, Inc.
+  empresa: Licensed From: Polygram Special Markets
+  empresa: Licensed From: Sony Music Entertainment
+  empresa: Produced For: Guru Productions Inc.
+  empresa: Published By: Gifted Pearl Music
+  empresa: Published By: EMI April Music Inc.
+  empresa: Published By: My Dog Luna Music
+  empresa: Published By: Leosong
+  id: [Barcode] (Text) 0 9463 21998 1 2
+  id: [Matrix / Runout] (Side A, stamped) 3219981 A-01-01-1 D
+  id: [Matrix / Runout] (Side B, stamped) 3219981 B-01-01-1 D
+  id: [Rights Society] BIEM/MCPS
+  id: [Rights Society] ASCAP
+  id: [Rights Society] BMI
+  id: [Rights Society] PRS
+  credito: Executive-Producer: Duff Marlowe
+  credito: Executive-Producer: Keith Elam
+  credito: Executive-Producer: Patrick Moxey
+  credito: Mastered By: Tony Dawsey
+
+--- release 8888058 ---
+  Jazzmatazz (Volume 1) [2016] US  | formats: 1x Vinyl LP Album Reissue Stereo
+  label: Virgin B0024953-01
+  empresa: Recorded At: D&D Studios
+  empresa: Mixed At: D&D Studios
+  empresa: Mixed At: EMI Studios, London
+  empresa: Mixed At: Hollywood Sound Recorders
+  empresa: Mixed At: Studios Ferber
+  empresa: Produced For: Guru Productions Inc.
+  empresa: Phonographic Copyright (p): Virgin Records
+  empresa: Copyright (c): Virgin Records
+  empresa: Distributed By: Universal Music Distribution
+  empresa: Record Company: Chrysalis
+  empresa: Record Company: UMe
+  empresa: Mastered At: Masterdisk
+  empresa: Mastered At: Record Technology Incorporated
+  id: [Barcode] 6 02547 88508 1
+  id: [Matrix / Runout] (Side A, etched) B0024953-01A 26065.1(3)...
+  id: [Matrix / Runout] (Side B, etched) B0024953-01B 26065.2(3)...
+  credito: Executive-Producer: Duff Marlowe
+  credito: Executive-Producer: Keith Elam
+  credito: Executive-Producer: Patrick Moxey
+  credito: Mastered By: Tony Dawsey
+
+--- release 338291 ---
+  Jazzmatazz (Volume 1) [1993] US  | formats: 1x Vinyl LP Album Stereo
+  label: Chrysalis F1-21998
+  label: Chrysalis 0946 3 21998 1 2
+  empresa: Phonographic Copyright (p): Chrysalis Records, Inc.
+  empresa: Copyright (c): Chrysalis Records, Inc.
+  empresa: Record Company: EMI Records Group North America
+  empresa: Manufactured By: Capitol Records, Inc.
+  empresa: Recorded At: D&D Studios
+  empresa: Mixed At: D&D Studios
+  empresa: Mixed At: EMI Studios, London
+  empresa: Mixed At: Hollywood Sound Recorders
+  empresa: Mixed At: Studios Ferber
+  empresa: Mastered At: Masterdisk
+  empresa: Produced For: Guru Productions Inc.
+  empresa: Published By: Ill Kid Music
+  empresa: Published By: Gifted Pearl Music
+  empresa: Published By: EMI April Music Inc.
+  empresa: Published By: My Dog Luna Music
+  empresa: Published By: Leosong
+  empresa: Pressed By: Specialty Records Corporation
+  id: [Barcode] (Text) 0 9463-21998-1 2
+  id: [Barcode] (String) 094632199812
+  id: [Matrix / Runout] (A-Side Label) F1-21998-A
+  id: [Matrix / Runout] (B-Side Label) F1-21998-B
+  id: [Matrix / Runout] (Side A runout etched) MASTERDISK TD F1-21998-A DMM SP1-1
+  id: [Matrix / Runout] (Side B runout etched) F1-21998-B DMM SP1-1
+  id: [Rights Society] ASCAP
+  id: [Rights Society] PRS
+  id: [Pressing Plant ID] (In runouts) SP
+  credito: Direct Metal Mastering By: Tony Dawsey
+  credito: Executive-Producer: Duff Marlowe
+  credito: Executive-Producer, Concept By [Concept Development]: Keith Elam
+  credito: Executive-Producer, Concept By [Concept Development]: Patrick Moxey
+  credito: Mastered By: Tony Dawsey
+
+########## QUERY: id:1559511 ##########
+
+--- release 1559511 ---
+  In Utero [2008] Europe  | formats: 1x Vinyl LP Album Reissue Remastered Repress /180g
+  label: Geffen Records 0720642453612
+  label: Geffen Records 00720642453612
+  empresa: Record Company: Universal Music
+  empresa: Phonographic Copyright (p): Geffen Records, Inc.
+  empresa: Copyright (c): Geffen Records, Inc.
+  empresa: Licensed To: Universal Music (UK) Ltd.
+  empresa: Published By: The End Of Music
+  empresa: Published By: EMI Virgin Music Ltd.
+  empresa: Mastered At: Gateway Mastering
+  empresa: Manufactured By: www.gzvinyl.com
+  empresa: Lacquer Cut At: Universal M & L, Germany
+  empresa: Pressed By: GZ Digital Media
+  id: [Barcode] (Text) 7 20642 45361 2
+  id: [Barcode] (Scanned, UPC A) 720642453612
+  id: [Label Code] LC 07266
+  id: [Rights Society] BIEM/SABAM
+  id: [Matrix / Runout] (Side A runout, stamped, variant 1) www.gzvinyl.com- 9124536- A A33 9124 536 S1 320 79076E1/A
+  id: [Matrix / Runout] (Side B runout, stamped, variant 1) A33 9124 536 S2 320 79076E2/A 9124536- B
+  id: [Matrix / Runout] (Side A runout, stamped, variant 2) www.gzvinyl.com- 9124536- A A33 9124 536 S1 320 79076E1/A
+  id: [Matrix / Runout] (Side B runout, stamped, variant 2) A33 9124 536 S2 320 79076E2/A1 9124536- B
+  credito: Mastered By: Bob Ludwig
+    [A1] Serve The Servants (3:34)
+    [A2] Scentless Apprentice (3:47)
+    [A3] Heart-Shaped Box (4:39)
+    [A4] Rape Me (2:49)
+    [A5] Frances Farmer Will Have Her Revenge On Seattle (4:07)
+    [A6] Dumb (2:29)
+    [B1] Very Ape (1:55)
+    [B2] Milk It (3:52)
+    [B3] Pennyroyal Tea (3:36)
+    [B4] Radio Friendly Unit Shifter (4:49)
+    [B5] Tourette's (1:33)
+    [B6] All Apologies (3:50)
+
+########## QUERY: id:4457027 ##########
+
+--- release 4457027 ---
+  Pink Moon [2013] US  | formats: 1x Vinyl LP Album Reissue /180 Gram, Gatefold
+  label: Island Records 1745697
+  label: UMe 1745697
+  empresa: Phonographic Copyright (p): Island Records Ltd.
+  empresa: Copyright (c): Island Records Ltd.
+  empresa: Engineered At: Sound Techniques, London
+  empresa: Mastered At: Optimal Media GmbH
+  empresa: Manufactured By: Universal Music Enterprises
+  empresa: Distributed By: Universal Music Distribution
+  empresa: Pressed By: United Record Pressing
+  id: [Barcode] (Printed) 6 02517 45697 6
+  id: [Barcode] (Scanned) 602517456976
+  id: [Matrix / Runout] (Side A runout) BC86283-01 A2 Ⓤ
+  id: [Matrix / Runout] (Side B runout) BC86283-01 B2 i...i Ⓤ
+  credito: Lacquer Cut By [Runout Etching i…i]: Sean Magee
+    [A1] Pink Moon
+    [A2] Place To Be
+    [A3] Road
+    [A4] Which Will
+    [A5] Horn
+    [A6] Things Behind The Sun
+    [B1] Know
+    [B2] Parasite
+    [B3] Free Ride
+    [B4] Harvest Breed
+    [B5] From The Morning
+
+########## QUERY: id:3967751 ##########
+
+--- release 3967751 ---
+  Blue Lines [0] UK  | formats: 1x Vinyl LP Album Reissue /Electrospective
+  label: Wild Bunch Records WBRLP 1
+  label: Circa WBRLP 1
+  empresa: Phonographic Copyright (p): Circa Records Ltd.
+  empresa: Copyright (c): Circa Records Ltd.
+  empresa: Distributed By: Virgin Records Ltd.
+  empresa: Manufactured By: Virgin Records Ltd.
+  id: [Barcode] 077778622819
+  id: [Price Code] (F) PM264
+  id: [Label Code] LC 3098
+  id: [Matrix / Runout] (Side A runout) WRLP 1 A-02-01 7862281 1A1
+  id: [Matrix / Runout] (Side B runout) WRLP 1 B-02-01 7862281 1B1
+    [A1] Safe From Harm (5:16)
+    [A2] One Love (4:48)
+    [A3] Blue Lines (4:21)
+    [A4] Be Thankful For What You've Got (4:09)
+    [A5] Five Man Army (6:04)
+    [B1] Unfinished Sympathy (5:08)
+    [B2] Daydreaming (4:14)
+    [B3] Lately (4:26)
+    [B4] Hymn Of The Big Wheel (6:36)
+
+########## QUERY: id:9740105 ##########
+
+--- release 9740105 ---
+  Birth Of The Cool [2017] Europe  | formats: 1x Vinyl LP Album Compilation Deluxe Edition Limited Edition Reissue /180g, Gatefold
+  label: Jazz Images 37043
+  empresa: Phonographic Copyright (p): Jazz Images
+  empresa: Copyright (c): Jazz Images
+  empresa: Pressed By: GZ Media
+  id: [Barcode] 8437016248249
+  id: [Matrix / Runout] (Side A) 147926E1/D
+  id: [Matrix / Runout] (Side B) 147926E2/C
+    [A1] Jeru (3:12)
+    [A2] Move (2:33)
+    [A3] Godchild (3:09)
+    [A4] Budo (2:33)
+    [A5] Venus De Milo (3:10)
+    [A6] Rouge (3:13)
+    [B1] Boplicity (3:00)
+    [B2] Israel (2:17)
+    [B3] Deception (2:46)
+    [B4] Rocker (3:05)
+    [B5] Moondreams (3:19)
+    [B6] Darn that Dream (3:24)
+
+########## QUERY: id:26270399 ##########
+
+--- release 26270399 ---
+  Pastel Blues [2016] Europe  | formats: 1x Vinyl LP Album Reissue Stereo /180g
+  label: Verve Records PHS 600-187
+  empresa: Phonographic Copyright (p): The Verve Music Group
+  empresa: Copyright (c): The Verve Music Group
+  empresa: Plated At: TAKT
+  id: [Barcode] (Sticker on shrink) 6 00753 60571 4
+  id: [Matrix / Runout] (Side A runout, etched) 010609403-A-2
+  id: [Matrix / Runout] (Side B runout, etched) 010609403-B-3
+    [A1] Be My Husband (3:19)
+    [A2] Nobody Knows You When You're Down And Out (2:35)
+    [A3] End Of The Line (2:51)
+    [A4] Trouble In Mind (2:37)
+    [A5] Tell Me More And More And Then Some (3:05)
+    [A6] Chilly Winds Don't Blow (3:59)
+    [B1] Ain't No Use (2:35)
+    [B2] Strange Fruit (3:26)
+    [B3] Sinnerman (10:15)
+
+########## QUERY: id:8888058 ##########
+
+--- release 8888058 ---
+  Jazzmatazz (Volume 1) [2016] US  | formats: 1x Vinyl LP Album Reissue Stereo
+  label: Virgin B0024953-01
+  empresa: Recorded At: D&D Studios
+  empresa: Mixed At: D&D Studios
+  empresa: Mixed At: EMI Studios, London
+  empresa: Mixed At: Hollywood Sound Recorders
+  empresa: Mixed At: Studios Ferber
+  empresa: Produced For: Guru Productions Inc.
+  empresa: Phonographic Copyright (p): Virgin Records
+  empresa: Copyright (c): Virgin Records
+  empresa: Distributed By: Universal Music Distribution
+  empresa: Record Company: Chrysalis
+  empresa: Record Company: UMe
+  empresa: Mastered At: Masterdisk
+  empresa: Mastered At: Record Technology Incorporated
+  id: [Barcode] 6 02547 88508 1
+  id: [Matrix / Runout] (Side A, etched) B0024953-01A 26065.1(3)...
+  id: [Matrix / Runout] (Side B, etched) B0024953-01B 26065.2(3)...
+  credito: Executive-Producer: Duff Marlowe
+  credito: Executive-Producer: Keith Elam
+  credito: Executive-Producer: Patrick Moxey
+  credito: Mastered By: Tony Dawsey
+    [A1] Introduction (1:20)
+    [A2] Loungin' (4:38)
+    [A3] When You're Near (4:02)
+    [A4] Transit Ride (3:58)
+    [A5] No Time To Play (4:54)
+    [A6] Down The Backstreets (4:47)
+    [B1] Respectful Dedications (0:54)
+    [B2] Take A Look (At Yourself) (3:59)
+    [B3] Trust Me (4:27)
+    [B4] Slicker Than Most (2:36)
+    [B5] Le Bien, Le Mal (3:21)
+    [B6] Sights In The City (5:10)
