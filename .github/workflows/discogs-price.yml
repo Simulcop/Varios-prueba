@@ -63,4 +63,9 @@ jobs:
           git config user.email "actions@github.com"
           git add "$OUT"
           git commit -m "Precio por condicion (resultado) [skip ci]" || echo "sin cambios"
-          git push origin HEAD:${GITHUB_REF_NAME} || echo "push fallo"
+          for i in 1 2 3 4 5; do
+            git push origin HEAD:${GITHUB_REF_NAME} && { echo "push ok"; break; }
+            echo "push rechazado, rebase e intento $i"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || git rebase --abort
+            sleep $((i*3))
+          done
