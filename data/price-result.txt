@@ -1,85 +1,15 @@
-Resultado precio por condicion - 2026-12-19T19:25:09Z
+Resultado precio por condicion - 2026-12-19T20:08:40Z
 ===================================================
-RELEASE 1559511
-  Nirvana - In Utero (2008, Europe)  [0720642453612,00720642453612]
+RELEASE 4397265
+  DJ Koze - Amygdala (2013, Germany)  [PAMPA LP007]
   --- Precio sugerido por condicion (USD) ---
-  Mint (M): 54.12 USD
-  Near Mint (NM or M-): 48.43 USD
-  Very Good Plus (VG+): 37.03 USD
-  Very Good (VG): 25.64 USD
-  Good Plus (G+): 14.24 USD
-  Good (G): 8.55 USD
-  Fair (F): 5.7 USD
-  Poor (P): 2.85 USD
+  Mint (M): 49.98 USD
+  Near Mint (NM or M-): 44.72 USD
+  Very Good Plus (VG+): 34.19 USD
+  Very Good (VG): 23.67 USD
+  Good Plus (G+): 13.15 USD
+  Good (G): 7.89 USD
+  Fair (F): 5.26 USD
+  Poor (P): 2.63 USD
   --- Mercado ahora ---
-  a la venta: 13  | mas barato (cualquier condicion): 32.05 USD
-===================================================
-RELEASE 4457027
-  Nick Drake - Pink Moon (2013, US)  [1745697,1745697]
-  --- Precio sugerido por condicion (USD) ---
-  Mint (M): 40.74 USD
-  Near Mint (NM or M-): 36.45 USD
-  Very Good Plus (VG+): 27.87 USD
-  Very Good (VG): 19.3 USD
-  Good Plus (G+): 10.72 USD
-  Good (G): 6.43 USD
-  Fair (F): 4.29 USD
-  Poor (P): 2.14 USD
-  --- Mercado ahora ---
-  a la venta: 30  | mas barato (cualquier condicion): 25.0 USD
-===================================================
-RELEASE 3967751
-  Massive Attack - Blue Lines (0, UK)  [WBRLP 1,WBRLP 1]
-  --- Precio sugerido por condicion (USD) ---
-  Mint (M): 77.02 USD
-  Near Mint (NM or M-): 68.91 USD
-  Very Good Plus (VG+): 52.7 USD
-  Very Good (VG): 36.48 USD
-  Good Plus (G+): 20.27 USD
-  Good (G): 12.16 USD
-  Fair (F): 8.11 USD
-  Poor (P): 4.05 USD
-  --- Mercado ahora ---
-  a la venta: 14  | mas barato (cualquier condicion): 31.9 USD
-===================================================
-RELEASE 9740105
-  Miles Davis - Birth Of The Cool (2017, Europe)  [37043]
-  --- Precio sugerido por condicion (USD) ---
-  Mint (M): 32.78 USD
-  Near Mint (NM or M-): 29.33 USD
-  Very Good Plus (VG+): 22.43 USD
-  Very Good (VG): 15.53 USD
-  Good Plus (G+): 8.63 USD
-  Good (G): 5.18 USD
-  Fair (F): 3.45 USD
-  Poor (P): 1.73 USD
-  --- Mercado ahora ---
-  a la venta: 43  | mas barato (cualquier condicion): 16.91 USD
-===================================================
-RELEASE 26270399
-  Nina Simone - Pastel Blues (2016, Europe)  [PHS 600-187]
-  --- Precio sugerido por condicion (USD) ---
-  Mint (M): 39.47 USD
-  Near Mint (NM or M-): 35.32 USD
-  Very Good Plus (VG+): 27.01 USD
-  Very Good (VG): 18.7 USD
-  Good Plus (G+): 10.39 USD
-  Good (G): 6.23 USD
-  Fair (F): 4.15 USD
-  Poor (P): 2.08 USD
-  --- Mercado ahora ---
-  a la venta: 24  | mas barato (cualquier condicion): 26.6 USD
-===================================================
-RELEASE 8888058
-  Guru - Jazzmatazz (Volume 1) (2016, US)  [B0024953-01]
-  --- Precio sugerido por condicion (USD) ---
-  Mint (M): 51.02 USD
-  Near Mint (NM or M-): 45.65 USD
-  Very Good Plus (VG+): 34.91 USD
-  Very Good (VG): 24.17 USD
-  Good Plus (G+): 13.43 USD
-  Good (G): 8.06 USD
-  Fair (F): 5.37 USD
-  Poor (P): 2.69 USD
-  --- Mercado ahora ---
-  a la venta: 34  | mas barato (cualquier condicion): 25.0 USD
+  a la venta: 85  | mas barato (cualquier condicion): 15.96 USD
