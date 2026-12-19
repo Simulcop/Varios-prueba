@@ -1,57 +1,85 @@
-Resultado precio por condicion - 2026-11-03T19:19:57Z
+Resultado precio por condicion - 2026-12-19T19:25:09Z
 ===================================================
-RELEASE 223419
-  Stevie Wonder - Innervisions (1973, US)  [T 326L]
+RELEASE 1559511
+  Nirvana - In Utero (2008, Europe)  [0720642453612,00720642453612]
   --- Precio sugerido por condicion (USD) ---
-  Mint (M): 102.82 USD
-  Near Mint (NM or M-): 92 USD
-  Very Good Plus (VG+): 70.35 USD
-  Very Good (VG): 48.71 USD
-  Good Plus (G+): 27.06 USD
-  Good (G): 16.24 USD
-  Fair (F): 10.82 USD
-  Poor (P): 5.41 USD
+  Mint (M): 54.12 USD
+  Near Mint (NM or M-): 48.43 USD
+  Very Good Plus (VG+): 37.03 USD
+  Very Good (VG): 25.64 USD
+  Good Plus (G+): 14.24 USD
+  Good (G): 8.55 USD
+  Fair (F): 5.7 USD
+  Poor (P): 2.85 USD
   --- Mercado ahora ---
-  a la venta: 79  | mas barato (cualquier condicion): 5.0 USD
+  a la venta: 13  | mas barato (cualquier condicion): 32.05 USD
 ===================================================
-RELEASE 194021
-  Prince And The Revolution - Purple Rain (1984, US)  [25110-1,1-25110,9 25110-1]
+RELEASE 4457027
+  Nick Drake - Pink Moon (2013, US)  [1745697,1745697]
   --- Precio sugerido por condicion (USD) ---
-  Mint (M): 237.45 USD
-  Near Mint (NM or M-): 212.46 USD
-  Very Good Plus (VG+): 162.47 USD
-  Very Good (VG): 112.48 USD
-  Good Plus (G+): 62.49 USD
-  Good (G): 37.49 USD
-  Fair (F): 25 USD
-  Poor (P): 12.5 USD
+  Mint (M): 40.74 USD
+  Near Mint (NM or M-): 36.45 USD
+  Very Good Plus (VG+): 27.87 USD
+  Very Good (VG): 19.3 USD
+  Good Plus (G+): 10.72 USD
+  Good (G): 6.43 USD
+  Fair (F): 4.29 USD
+  Poor (P): 2.14 USD
   --- Mercado ahora ---
-  a la venta: 128  | mas barato (cualquier condicion): 7.0 USD
+  a la venta: 30  | mas barato (cualquier condicion): 25.0 USD
 ===================================================
-RELEASE 7699636
-  Prince - 1999 (1982, US)  [9 23720-1 F,9 23720-1,1-23720]
+RELEASE 3967751
+  Massive Attack - Blue Lines (0, UK)  [WBRLP 1,WBRLP 1]
   --- Precio sugerido por condicion (USD) ---
-  Mint (M): 109.25 USD
-  Near Mint (NM or M-): 97.75 USD
-  Very Good Plus (VG+): 74.75 USD
-  Very Good (VG): 51.75 USD
-  Good Plus (G+): 28.75 USD
-  Good (G): 17.25 USD
-  Fair (F): 11.5 USD
-  Poor (P): 5.75 USD
+  Mint (M): 77.02 USD
+  Near Mint (NM or M-): 68.91 USD
+  Very Good Plus (VG+): 52.7 USD
+  Very Good (VG): 36.48 USD
+  Good Plus (G+): 20.27 USD
+  Good (G): 12.16 USD
+  Fair (F): 8.11 USD
+  Poor (P): 4.05 USD
   --- Mercado ahora ---
-  a la venta: 69  | mas barato (cualquier condicion): 12.0 USD
+  a la venta: 14  | mas barato (cualquier condicion): 31.9 USD
 ===================================================
-RELEASE 882554
-  Prince And The Revolution - Parade (1986, US)  [9 25395-1,1-25395]
+RELEASE 9740105
+  Miles Davis - Birth Of The Cool (2017, Europe)  [37043]
   --- Precio sugerido por condicion (USD) ---
-  Mint (M): 68.55 USD
-  Near Mint (NM or M-): 61.33 USD
-  Very Good Plus (VG+): 46.9 USD
-  Very Good (VG): 32.47 USD
-  Good Plus (G+): 18.04 USD
-  Good (G): 10.82 USD
-  Fair (F): 7.22 USD
-  Poor (P): 3.61 USD
+  Mint (M): 32.78 USD
+  Near Mint (NM or M-): 29.33 USD
+  Very Good Plus (VG+): 22.43 USD
+  Very Good (VG): 15.53 USD
+  Good Plus (G+): 8.63 USD
+  Good (G): 5.18 USD
+  Fair (F): 3.45 USD
+  Poor (P): 1.73 USD
   --- Mercado ahora ---
-  a la venta: 80  | mas barato (cualquier condicion): 5.0 USD
+  a la venta: 43  | mas barato (cualquier condicion): 16.91 USD
+===================================================
+RELEASE 26270399
+  Nina Simone - Pastel Blues (2016, Europe)  [PHS 600-187]
+  --- Precio sugerido por condicion (USD) ---
+  Mint (M): 39.47 USD
+  Near Mint (NM or M-): 35.32 USD
+  Very Good Plus (VG+): 27.01 USD
+  Very Good (VG): 18.7 USD
+  Good Plus (G+): 10.39 USD
+  Good (G): 6.23 USD
+  Fair (F): 4.15 USD
+  Poor (P): 2.08 USD
+  --- Mercado ahora ---
+  a la venta: 24  | mas barato (cualquier condicion): 26.6 USD
+===================================================
+RELEASE 8888058
+  Guru - Jazzmatazz (Volume 1) (2016, US)  [B0024953-01]
+  --- Precio sugerido por condicion (USD) ---
+  Mint (M): 51.02 USD
+  Near Mint (NM or M-): 45.65 USD
+  Very Good Plus (VG+): 34.91 USD
+  Very Good (VG): 24.17 USD
+  Good Plus (G+): 13.43 USD
+  Good (G): 8.06 USD
+  Fair (F): 5.37 USD
+  Poor (P): 2.69 USD
+  --- Mercado ahora ---
+  a la venta: 34  | mas barato (cualquier condicion): 25.0 USD
