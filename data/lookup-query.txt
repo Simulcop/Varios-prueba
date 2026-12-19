@@ -1,9 +1,2 @@
-# Detalle de prensados uDiscover (planta/runout/master)
-id:31333132
-id:9442778
-id:9153158
-id:37415985
-id:9123293
-id:29067574
-id:21533920
-id:27888876
+# Identificar prensado exacto DJ Koze - Amygdala (Pampa LP007, barcode 673799290718)
+DJ Koze Amygdala Pampa
