@@ -70,6 +70,13 @@ jobs:
                 rid=$(printf '%s' "$Q" | sed 's/#.*//; s/^id:[[:space:]]*//' | tr -dc '0-9')
                 [ -n "$rid" ] && detalle "$rid" tl
                 ;;
+              barcode:*)
+                bc=$(printf '%s' "$Q" | sed 's/#.*//; s/^barcode:[[:space:]]*//' | tr -dc '0-9')
+                curl -sS -A "$UA" -H "$AUTH" "https://api.discogs.com/database/search?barcode=$bc&type=release&per_page=50" -o search.json
+                echo "=== RELEASES CON BARCODE $bc ===" >> "$OUT"
+                echo "  (total: $(jq -r '.pagination.items // 0' search.json))" >> "$OUT"
+                jq -r '.results[]? | "  \(.id) | \(.title) | \(.year) | \(.country) | \(.format|join(",")) | \(.catno)"' search.json >> "$OUT"
+                ;;
               *)
                 QENC=$(printf '%s' "$Q" | jq -sRr @uri)
                 curl -sS -A "$UA" -H "$AUTH" "https://api.discogs.com/database/search?q=$QENC&type=release&per_page=15" -o search.json

@@ -1,2 +1,2 @@
-# Identificar prensado exacto DJ Koze - Amygdala (Pampa LP007, barcode 673799290718)
-DJ Koze Amygdala Pampa
+# Cuantas entradas Discogs llevan este barcode exacto (DJ Koze Amygdala)
+barcode:673799290718
