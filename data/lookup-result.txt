@@ -1,41 +1,269 @@
-Lookup 2026-12-19T19:34:11Z
+Lookup 2026-12-19T19:35:33Z
 
-########## QUERY: id:31333132   # Pink Moon 2023 US repress (1745697) ##########
+########## QUERY: id:31333132 ##########
 
---- release 3133313220231745697 ---
-  null [null] null  | formats: 
+--- release 31333132 ---
+  Pink Moon [2023] US  | formats: 1x Vinyl LP Album Reissue Stereo /180 Gram, Gatefold
+  label: Island Records 1745697
+  label: UMe 1745697
+  id: [Barcode] (Scanned) 602517456976
+  id: [Barcode] (Printed) 6 02517 45697 6
+  id: [Matrix / Runout] (Side A runout) ND 00602517456976 A - K R - (1257255) 01010103
+  id: [Matrix / Runout] (Side B runout) ND 00602517456976 B - K R - (1257256) 01010203
+    [A1] Pink Moon
+    [A2] Place To Be
+    [A3] Road
+    [A4] Which Will
+    [A5] Horn
+    [A6] Things Behind The Sun
+    [B1] Know
+    [B2] Parasite
+    [B3] Free Ride
+    [B4] Harvest Breed
+    [B5] From The Morning
 
-########## QUERY: id:9442778    # Blue Lines 2016 remaster Bernie Grundman (5700960) ##########
+########## QUERY: id:9442778 ##########
 
---- release 944277820165700960 ---
-  null [null] null  | formats: 
+--- release 9442778 ---
+  Blue Lines [2016] Europe  | formats: 1x Vinyl LP Album Reissue Stereo /180 gram
+  label: Wild Bunch Records 5700960
+  label: Virgin 5700960
+  label: Circa 5700960
+  empresa: Phonographic Copyright (p): Virgin Records Ltd.
+  empresa: Copyright (c): Virgin Records Ltd.
+  empresa: Recorded At: Coach House Studios
+  empresa: Recorded At: Eastcote Studios
+  empresa: Recorded At: Cherry Bear Studios
+  empresa: Recorded At: Abbey Road Studios
+  empresa: Recorded At: Hot Nights Studios, London
+  empresa: Distributed By: Virgin Records Ltd.
+  empresa: Mixed At: Matrix Studios
+  empresa: Mixed At: Konk Studios
+  empresa: Mixed At: The Roundhouse
+  empresa: Mixed At: Coach House Studios
+  empresa: Pressed By: Optimal Media GmbH
+  empresa: Manufactured By: Virgin Records Ltd.
+  empresa: Record Company: Universal International Music B.V.
+  id: [Barcode] (Printed) 6 02557 00960 6
+  id: [Barcode] (EAN-Code, Scanned) 0602557009606
+  id: [Label Code] LC 03098
+  id: [Matrix / Runout] (Label, side A) 5700960-A
+  id: [Matrix / Runout] (Label, side B) 5700960-B
+  id: [Matrix / Runout] (Runout, side A, variant 1) BG39595-01 A2 57009606
+  id: [Matrix / Runout] (Runout, side B, variant 1) BG39595-01 B1 57009606
+  id: [Matrix / Runout] (Runout, side A, variant 2) BG39595-01 A2 57009606 TI
+  id: [Matrix / Runout] (Runout, side B, variant 2) BG39595-01 B1 57009606 ∆I⨡
+  id: [Matrix / Runout] (Runout, side A, variant 3) BG39595-01 A2 57009606 S=+
+  id: [Matrix / Runout] (Runout, side B, variant 3) BG39595-01 B1 57009606 T=1
+  id: [Matrix / Runout] (Runout, side A, variant 4) BG39595-01 A2 57009606 S=V
+  id: [Matrix / Runout] (Runout, side B, variant 4) BG39595-01 B1 57009606 Λ=X
+  id: [Matrix / Runout] (Runout, side A, variant 5) BG39595-01 A2 57009606 ==ϸ
+  id: [Matrix / Runout] (Runout, side B, variant 5) BG39595-01 B1 Ϯ=^ 57009606
+  id: [Matrix / Runout] (Runout, side A, variant 6) BG39595-01 A1 ⑁v  57009606  
+  id: [Matrix / Runout] (Runout, side B, variant 6) BG39595-01 B1 sx  57009606  
+  id: [Matrix / Runout] (Runout, side A, variant 7) BG39595-01 A2 =4 57009606
+  id: [Matrix / Runout] (Runout, side B, variant 7) BG39595-01 B1 A2 57009606
+  id: [Matrix / Runout] (Runout, side A, variant 8) BG39595-01 A2 57009606 NI=
+  id: [Matrix / Runout] (Runout, side B, variant 8) BG39595-01 B1 57009606 TI2
+  id: [Matrix / Runout] (Runout, side A, variant 9) BG39595-01 A2 Λ=2 57009606
+  id: [Matrix / Runout] (Runout, side B, variant 9) BG39595-01 B1 X=Λ 57009606
+  id: [Matrix / Runout] (Runout, side A, variant 10) BG39595-01 A2 ⊥+߂‎ 57009606
+  id: [Matrix / Runout] (Runout, side B, variant 10) BG39595-01 B1 ΛΛS 57009606
+  credito: Executive-Producer: Booga Bear
+    [A1] Safe From Harm (5:16)
+    [A2] One Love (4:48)
+    [A3] Blue Lines (4:21)
+    [A4] Be Thankful For What You've Got (4:09)
+    [A5] Five Man Army (6:04)
+    [B1] Unfinished Sympathy (5:08)
+    [B2] Daydreaming (4:14)
+    [B3] Lately (4:26)
+    [B4] Hymn Of The Big Wheel (6:36)
 
-########## QUERY: id:9153158    # Birth of the Cool 2016 US estandar (T762 Mono) ##########
+########## QUERY: id:9153158 ##########
 
---- release 91531582016762 ---
-  null [null] null  | formats: 
+--- release 9153158 ---
+  Birth Of The Cool [2016] US  | formats: 1x Vinyl LP Compilation Reissue Mono
+  label: Capitol Records T762
+  label: UMe B0025235-01
+  empresa: Phonographic Copyright (p): Capitol Records, LLC
+  empresa: Copyright (c): Capitol Records, LLC
+  empresa: Distributed By: Universal Music Distribution
+  empresa: Pressed By: Rainbo Records
+  empresa: Pressed By: Rainbo Records
+  id: [Barcode] (Scanned) 602547972972
+  id: [Barcode] (Printed) 6 02547 97297 2
+  id: [Matrix / Runout] (Side A, etched) B0025235-01-A G-1 RM S-97981
+  id: [Matrix / Runout] (Side B, etched) B0025235-01-B G-1 RM S-97982
+  credito: Lacquer Cut By: Ron McMaster
+    [A1] Move
+    [A2] Jeru
+    [A3] Moon Dreams
+    [A4] Venus De Milo
+    [A5] Budo
+    [A6] Deception
+    [B1] Godchild
+    [B2] Boplicity
+    [B3] Rocker
+    [B4] Israel
+    [B5] Rouge
 
-########## QUERY: id:37415985   # Birth of the Cool 2026 estandar (602478957826) ##########
+########## QUERY: id:37415985 ##########
 
---- release 374159852026602478957826 ---
-  null [null] null  | formats: 
+--- release 37415985 ---
+  Birth Of The Cool [2026] Worldwide  | formats: 1x Vinyl LP Album Compilation Reissue Mono /180 Gram, Gatefold
+  label: Capitol Records 602478957826
+  label: Capitol Records T762
+  label: Capitol Records T-762
+  empresa: Mastered At: Cohearent Audio
+  empresa: Lacquer Cut At: Cohearent Audio
+  empresa: Manufactured By: Record Technology Incorporated
+  empresa: Plated At: Record Technology Incorporated
+  empresa: Pressed By: Record Technology Incorporated
+  empresa: Printed By: Stoughton Printing Co.
+  empresa: Distributed By: Universal Music Enterprises
+  empresa: Record Company: UMG Recordings, Inc.
+  empresa: Recorded At: WOR Studios
+  empresa: Designed At: Meat And Potatoes, Inc.
+  id: [Barcode] (Text) 6 02478 95782 6
+  id: [Barcode] (Scanned, UPC-A) 602478957826
+  id: [Other] (Hype sticker) STDLTNPCUT
+  id: [Matrix / Runout] (Side A label) T1-762
+  id: [Matrix / Runout] (Side B label) T2-762
+  id: [Matrix / Runout] (Side A label, rim text) 602478957826-A
+  id: [Matrix / Runout] (Side B label, rim text) 602478957826-B
+  id: [Matrix / Runout] (Side A runout) 00602478957826-A KPG@CA 46922.1(3)...
+  id: [Matrix / Runout] (Side B runout) 00602478957826-B KPG@CA 46922.2(3)...
+  credito: Lacquer Cut By: Kevin Gray
+  credito: Mastered By [LP Mastering]: Kevin Gray
+    [A1] Move
+    [A2] Jeru
+    [A3] Moon Dreams
+    [A4] Venus De Milo
+    [A5] Budo
+    [A6] Deception
+    [B1] Godchild
+    [B2] Boplicity
+    [B3] Rocker
+    [B4] Israel
+    [B5] Rouge
 
-########## QUERY: id:9123293    # Pastel Blues 2016 US (0600753605714) ##########
+########## QUERY: id:9123293 ##########
 
---- release 912329320160600753605714 ---
-  null [null] null  | formats: 
+--- release 9123293 ---
+  Pastel Blues [2016] US  | formats: 1x Vinyl LP Album Reissue Stereo
+  label: Philips 0600753605714
+  label: Philips PHS 600-187
+  empresa: Record Company: Philips Records
+  empresa: Record Company: Mercury Record Productions, Inc.
+  empresa: Phonographic Copyright (p): The Verve Music Group
+  empresa: Copyright (c): The Verve Music Group
+  empresa: Record Company: UMG Recordings, Inc.
+  empresa: Published By: Edward B. Marks Music Corporation
+  empresa: Published By: Leeds Music
+  empresa: Published By: Ninandy Music Co.
+  empresa: Published By: Pickwick Music Corp.
+  empresa: Published By: Rolls Royce Music Co.
+  empresa: Published By: Sam Fox Publishing Co., Inc.
+  empresa: Published By: Unicorn Music Co.
+  empresa: Pressed By: Record Industry
+  id: [Barcode] (Stickered) 600753605714
+  id: [Matrix / Runout] (A-side runout, stamped) 15776 1A 00600753605714
+  id: [Matrix / Runout] (B-side runout, stamped) 15776 2B 00600753605714
+  id: [Rights Society] ASCAP
+  id: [Rights Society] BMI
+    [A1] Be My Husband (3:19)
+    [A2] Nobody Knows You When You're Down And Out (2:35)
+    [A3] End Of The Line (2:51)
+    [A4] Trouble In Mind (2:37)
+    [A5] Tell Me More And More And Then Some (3:05)
+    [A6] Chilly Winds Don't Blow (3:59)
+    [B1] Ain't No Use (2:55)
+    [B2] Strange Fruit (3:26)
+    [B3] Sinnerman (10:15)
 
-########## QUERY: id:29067574   # Guru 2023 US (B0038189-01) ##########
+########## QUERY: id:29067574 ##########
 
---- release 290675742023003818901 ---
-  null [null] null  | formats: 
+--- release 29067574 ---
+  Jazzmatazz (Volume 1) [2023] US  | formats: 2x Vinyl LP Album Limited Edition Reissue Stereo /Blue Transparent [Cobalt Blue]
+  label: Virgin B0038189-01
+  label: Chrysalis B0038189-01
+  label: UMe B0038189-01
+  empresa: Phonographic Copyright (p): Capitol Records, LLC
+  empresa: Copyright (c): Capitol Records, LLC
+  empresa: Distributed By: Universal Music Enterprises
+  empresa: Produced For: Guru Productions Inc.
+  empresa: Recorded At: D&D Studios
+  empresa: Mixed At: D&D Studios
+  empresa: Mixed At: EMI Studios
+  empresa: Mixed At: Hollywood Sound Recorders
+  empresa: Mixed At: Studios Ferber
+  empresa: Mastered At: Masterdisk
+  empresa: Pressed By: GZ Media
+  id: [Barcode] (Text) 6 02455 86237 2
+  id: [Matrix / Runout] (Side A) B0038189-01-A 1674193 AA 267787E1 6/26/23 B0038189-01-A
+  id: [Matrix / Runout] (Side B) B0038189-01-B AA 6/26/23 1674190 267787E2 B0038189-01-B
+  id: [Matrix / Runout] (Side C) B0038189-01-C AA 1674186 6/26/23 267787E3 B0038189-01-C
+  id: [Matrix / Runout] (Side D) B0038189-01-D -D AA 6/26/23 1674182 267787E4 B0038189-01-D
+  credito: Lacquer Cut By: Arnie Acosta
+  credito: Mastered By: Tony Dawsey
+    [A1] Introduction (1:20)
+    [A2] Loungin' (4:38)
+    [A3] When You're Near (4:02)
+    [B1] Transit Ride (3:58)
+    [B2] No Time To Play (4:54)
+    [B3] Down The Backstreets (4:47)
+    [C1] Respectful Dedications (0:54)
+    [C2] Take A Look (At Yourself) (3:59)
+    [C3] Trust Me (4:27)
+    [D1] Slicker Than Most (2:36)
+    [D2] Le Bien, Le Mal (3:21)
+    [D3] Sights In The City (5:10)
 
-########## QUERY: id:21533920   # Guru 2018 US (B0028048-01) ##########
+########## QUERY: id:21533920 ##########
 
---- release 215339202018002804801 ---
-  null [null] null  | formats: 
+--- release 21533920 ---
+  Jazzmatazz (Volume 1) [2018] US  | formats: 1x Vinyl LP Album Reissue
+  label: Virgin B0028048-01
+  label: Chrysalis B0028048-01
+  label: UMe B0028048-01
+  id: [Barcode] (Text) 6 02547 88508 1 
+  id: [Matrix / Runout] (Side A (Etched)) B002495301-A 26065.1(3)...
+  id: [Matrix / Runout] (Side B (Etched)) B002495301-B 26065.2(3)...
+    [A1] Introduction (1:20)
+    [A2] Loungin' (4:38)
+    [A3] When You're Near (4:02)
+    [A4] Transit Ride (3:58)
+    [A5] No Time To Play (4:54)
+    [A6] Down The Backstreets (4:47)
+    [B1] Respectful Dedications (0:54)
+    [B2] Take A Look (At Yourself) (3:59)
+    [B3] Trust Me (4:27)
+    [B4] Slicker Than Most (2:36)
+    [B5] Le Bien, Le Mal (3:21)
+    [B6] Sights In The City (5:10)
 
-########## QUERY: id:27888876   # Guru 2016 US alt (B0024953-01) ##########
+########## QUERY: id:27888876 ##########
 
---- release 278888762016002495301 ---
-  null [null] null  | formats: 
+--- release 27888876 ---
+  Jazzmatazz (Volume 1) [2016] US  | formats: 1x Vinyl LP Album Reissue
+  label: Virgin B0024953-01
+  label: Chrysalis B0024953-01
+  label: UMe B0024953-01
+  id: [Barcode] (Text) 6 02547 88508 1 
+  id: [Matrix / Runout] (Variant 1, Side A) 10-99470 / B002495301 - A   261091E1/A
+  id: [Matrix / Runout] (Variant 1, Side B) 10-99470 / B002495301 - B   261091E2/A
+  id: [Matrix / Runout] (Variant 2, Side A) 10-99470 / B002495301 - A 261091E1/E 02344724
+  id: [Matrix / Runout] (Variant 2, Side B) 10-99470 / B002495301 - B 261091E2/D 02343259
+    [A1] Introduction (1:20)
+    [A2] Loungin' (4:38)
+    [A3] When You're Near (4:02)
+    [A4] Transit Ride (3:58)
+    [A5] No Time To Play (4:54)
+    [A6] Down The Backstreets (4:47)
+    [B1] Respectful Dedications (0:54)
+    [B2] Take A Look (At Yourself) (3:59)
+    [B3] Trust Me (4:27)
+    [B4] Slicker Than Most (2:36)
+    [B5] Le Bien, Le Mal (3:21)
+    [B6] Sights In The City (5:10)
