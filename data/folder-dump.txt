@@ -1,119 +1,1126 @@
-Dump 2026-11-22T19:57:15Z
+Dump 2026-12-19T19:18:26Z
+=== CARPETA 0 (Todos) ===
+394397	INXS	Kick	1987	Atlantic [81796-1]; Atlantic [7 81796-1]	Vinyl LP,Album,Stereo /SP - Specialty Pressing, Gatefold	
+468054	The Rolling Stones	Tattoo You	1981	Rolling Stones Records [COC 16052]	Vinyl LP,Album,Stereo /SP - Specialty Pressing	
+8323262	Sufjan Stevens	Illinois (Special 10th Anniversary Blue Marvel Edition)	2016	Asthmatic Kitty Records [AKR 014]	Vinyl LP /White (Cape White) + Vinyl LP /Blue (Antimatter Blue) + Vinyl 12",33 ⅓ RPM,Shape /Red + All Media Album,Limited Edition	
+6549215	Sufjan Stevens	Carrie & Lowell	2015	Asthmatic Kitty Records [AKR099]	Vinyl LP,Album	
+649042	Sufjan Stevens	Illinois	2006	Asthmatic Kitty Records [AKR 014]; Sounds Familyre [none]	Vinyl LP,Album,Reissue	
+1359927	Fleet Foxes	Fleet Foxes	2008	Sub Pop [SP 777]; Sub Pop [SP 781]	Vinyl LP,Album + Vinyl 12",33 ⅓ RPM,EP + All Media Stereo /Gatefold	
+810592	M. Ward	Post-War	2006	Merge Records [MRG280]	Vinyl LP,Album	
+1063665	Animal Collective	Strawberry Jam	2007	Domino [WIGLP199]	Vinyl LP,Album,Limited Edition	
+1603752	Animal Collective	Merriweather Post Pavilion	2009	Domino [WIGLP216]	Vinyl LP,Album,Deluxe Edition /180 gram, Gatefold	
+3408976	Grizzly Bear	Veckatimest	2009	Warp Records [WARPLP182]	Vinyl LP,Album	
+1732071	Bill Callahan	Sometimes I Wish We Were An Eagle	2009	Drag City [DC385]	Vinyl LP,Album	
+1103234	Jens Lekman	Night Falls Over Kortedala	2007	Secretly Canadian [SC 160]	Vinyl LP,Album	
+3799385	Dirty Projectors	Swing Lo Magellan	2012	Domino [DNO0312]	Vinyl LP,Album /Tip-On Embossed Sleeve	
+1361007	Bon Iver	For Emma, Forever Ago	2008	Jagjaguwar [JAG115]	Vinyl LP,Album	
+2251397	The Tallest Man On Earth	The Wild Hunt	2010	Dead Oceans [DOC040]	Vinyl LP,Album	
+1304278	Jim O'Rourke	Insignificance	2001	Drag City [DC202]	Vinyl LP,Album	
+2465101	No Age	Everything In Between	2010	Sub Pop [SPLP 892]	Vinyl LP,Album	
+1259328	Beach House	Devotion	2008	Carpark Records [Carpark 42]	Vinyl LP,Album	
+2111843	Beach House	Teen Dream	2010	Sub Pop [SP 845]; Sub Pop [SP845]	Vinyl LP,Album + DVD DVD-Video,Multichannel,NTSC	
+4448476	Kurt Vile	Wakin On A Pretty Daze	2013	Matador [OLE-998-1]	Vinyl LP,Album	
+5507165	The War On Drugs	Lost In The Dream	2014	Secretly Canadian [SC310]	Vinyl LP,Album,Stereo	
+3052756	The War On Drugs	Slave Ambient	2011	Secretly Canadian [SC190]	Vinyl 12",45 RPM,Album	
+6379117	Tame Impala	Innerspeaker	2011	Modular Recordings [MODVL128]	Vinyl LP,Album,Reissue	
+1032674	Spoon	Ga Ga Ga Ga Ga	2007	Merge Records [MRG295]	Vinyl LP,Album	
+1806684	Phoenix	Wolfgang Amadeus Phoenix	2009	Glassnote (2) [GLS-0105-01]; Loyauté [GLS-0105-01]	Vinyl LP,Album	
+2872175	The Antlers	Burst Apart	2011	Frenchkiss Records [FKR048-1]	Vinyl LP,Album	
+2673671	Destroyer (4)	Kaputt	2011	Merge Records [MRG369]	Vinyl LP,Album /Gatefold	
+4089671	Jack White (2)	Blunderbuss	2012	Third Man Records [TMR-139]	Vinyl LP,Album,Limited Edition /Inverted Lightning Bolt (Blue w/ Black Bolt)	
+4557616	Vampire Weekend	Modern Vampires Of The City	2013	XL Recordings [XLLP556]	Vinyl LP,Album,Limited Edition /White, 180 gram	
+2851639	Tune-Yards	w h o k i l l	2011	4AD [CAD3106]	Vinyl LP,Album	
+4789230	Yo La Tengo	Ohm	2013	Matador [OLE 1043-1]	Vinyl 12",45 RPM,Single,Limited Edition	
+5041370	Arcade Fire	Reflektor	2013	Merge Records [MRG485A]; Sonovox Records [MRG485A]	Vinyl LP,Album /180 Gram	
+2093841	Arcade Fire	Funeral	2009	Merge Records [MRG255]	Vinyl LP,Album,Repress /180 Gram	
+1450555	Radiohead	Kid A	2008	Capitol Records [5284821-A/B]; Capitol Records [5284831-C/D]	Vinyl 10",33 ⅓ RPM,Album,Limited Edition,Reissue /140 gram	
+1187003	Radiohead	In Rainbows	2008	TBD Records [TBD0001]; RED Distribution [88088-21623-1]	Vinyl LP,Album	
+1751970	Wilco	Yankee Hotel Foxtrot	2011	Nonesuch [79669-1]	Vinyl LP,Album,Reissue,Repress,Stereo /180 Gram + CD Album,Enhanced,Reissue,Stereo	
+2879	Daft Punk	Discovery	2001	Virgin [V2940]; Virgin [8496061]; Virgin [7243 8496061 2]	Vinyl LP,Album,Stereo	
+2031246	The Flaming Lips	Embryonic	2009	Warner Bros. Records [520857-1]; Warner Bros. Records [520857-2]	Vinyl LP /Blue + Vinyl LP /Yellow + CD  + All Media Album	
+3275061	Amy Winehouse	Lioness: Hidden Treasures	2011	Universal Republic Records [B0016395-01]; Lioness Records [B0016395-01]	Vinyl LP,Album /Gatefold, 180g	
+5610342	Haim (2)	Forever	2014	Columbia [88843 04476 1]	Vinyl 12",45 RPM,EP,Record Store Day,Limited Edition,Reissue	
+1520753	Max Tundra	Parallax Error Beheads You	2008	Domino [WIGLP168]	Vinyl LP,Album	
+472821	LCD Soundsystem	LCD Soundsystem	2005	DFA [dfa 2138]	Vinyl LP,Album /Gatefold	
+2169646	Hot Chip	One Life Stand	2010	Astralwerks [5099960814210]; Astralwerks [ASW 08142]	Vinyl LP,Album	
+2735856	PJ Harvey	Let England Shake	2011	Vagrant Records [VR652]	Vinyl LP,Album	
+4491450	Stephen Malkmus And Friends	Can's Ege Bamyasi	2013	Matador [OLE 1030-1]; Week-End (2) [OLE 1030-1]	Vinyl LP,Album,Record Store Day,Limited Edition /Green	
+3803373	Major Lazer	Get Free	2012	Downtown Music [DWT70342]	Vinyl 12",33 ⅓ RPM	
+3908906	Aphex Twin	Richard D. James Album	2012	1972 [if13]	Vinyl LP,Album,Reissue	
+1526063	TV On The Radio	Return To Cookie Mountain	2008	Original Recordings Group [ORG 002]; Interscope Records [none]; Touch And Go [none]	Vinyl LP,Album /Gatefold Sleeve	
+407740	LCD Soundsystem	Daft Punk Is Playing At My House	2005	DFA [dfaemi 2143]; EMI [7243 8 70691 6 9]	Vinyl 12",45 RPM,Single	
+1139757	M.I.A. (2)	Arular	2005	Interscope Records [B0004844-01]	Vinyl LP,Album /Gatefold	
+2440818	Gorillaz	Plastic Beach	2010	Parlophone [5099962616614]; Parlophone [626 1661]	Vinyl LP,Album /180g	
+2253877	Flying Lotus	Cosmogramma	2010	Warp Records [WARPLP195]	Vinyl LP,Album /Gatefold	
+6095128	Aphex Twin	Syro	2014	Warp Records [WARPLP247]	Vinyl 12",33 ⅓ RPM,Album	
+4494020	Caribou	Start Breaking My Heart	2013	Leaf [BAY 16VC]	Vinyl LP,Album /Sky Blue + CD Album + All Media Record Store Day,Limited Edition,Reissue	
+7866738	Nick Cave & The Bad Seeds	Abattoir Blues / The Lyre Of Orpheus	2015	Mute [LPSEEDS13]; Mute [BMG15044V]	Vinyl LP,Album,Reissue /180 Gram 	
+7492658	Chvrches	Every Open Eye	2015	Glassnote (2) [GLS-0181-01]; Goodbye Records (2) [GLS-0181-01]	Vinyl LP,Album /White, 180 Gram	
+2959170	Sbtrkt	SBTRKT	2011	Young Turks [YTLP060]	Vinyl LP,Album	
+655290	Sonic Youth	Goo	2005	Goofin' Records [GOO-07]	Vinyl LP,Album,Reissue,Remastered + Vinyl LP,Remastered + Box Set 	
+2515634	Jane's Addiction	Ritual De Lo Habitual	1990	Warner Bros. Records [9 26223-1]; Warner Bros. Records [1-26223]	Vinyl LP,Album /Censored Version	
+7880416	Gustavo Cerati	Amor Amarillo	2015	Sony Music [888751012318]	Vinyl 12",45 RPM,Album,Reissue /Yellow	
+1899480	Pixies	Bossanova	2008	4AD [CAD 0010]	Vinyl LP,Album,Reissue /180 gram	
+1931961	The Breeders	Last Splash	2009	Plain Recordings [plain140]	Vinyl LP,Album,Reissue /180 Gram	
+1898760	The Flaming Lips	The Soft Bulletin	2009	Warner Bros. Records [518653-1]; Warner Bros. Records [PRO-CD-518619]	Vinyl LP,Album,Reissue,Stereo /180 g, Gatefold + CD Promo	
+7855910	Portishead	Portishead	0	Go! Beat [314-539 189-1]	Vinyl LP,Album,Reissue	
+4054041	Various	Reservoir Dogs (Original Motion Picture Soundtrack)	2012	Geffen Records [B0017431-01]; UMe [B0017431-01]	Vinyl LP,Compilation,Limited Edition,Reissue /Blonde	
+2454366	Various	Issue #19	1995	Powerhouse Records [PH 019]	Vinyl 12",33 ⅓ RPM,Compilation	
+2577503	The White Stripes	The White Stripes	2010	Third Man Records [TMR042]; Third Man Records [TMR 042]	Vinyl LP,Album,Reissue,Remastered	
+7577955	Jeff Buckley	Grace	2010	Columbia [88697779831]; Legacy [88697779831]	Vinyl LP,Album,Reissue /180 Grams	
+1627979	Minor Threat	Out Of Step	2008	Dischord Records [DISCHORD 10]; Dischord Records [DIS10V]	Vinyl 12",45 RPM,EP,Reissue,Remastered /Recut	
+3735951	Yo La Tengo	Electr-O-Pura	2012	Matador [OLE 132-0]	Vinyl LP,Album,Reissue	
+3043031	Yo La Tengo	Painful	2011	Matador [OLE 069-1]; Matador [OLE-069-0]	Vinyl LP,Album,Reissue /120 Gram	
+6158352	Belle & Sebastian	If You're Feeling Sinister	2014	Matador [OLE-296-8]	Vinyl LP,Album,Reissue /180 Gram  	
+9076739	Pavement	Crooked Rain Crooked Rain	2010	Matador [OLE 079-0]; Matador [OLE 079-1]	Vinyl LP,Album,Reissue	
+1242536	Dinosaur Jr.	Where You Been	2006	Sire [77631]; Warner Bros. Records [77631]; Blanco Y Negro [77631]	Vinyl LP,Album,Reissue,Remastered,Stereo /180 gram	
+1217932	Neutral Milk Hotel	In The Aeroplane Over The Sea	2005	Domino [REWIGLP21]	Vinyl LP,Album,Reissue /180 Gram, RTI Pressing	
+1845456	The Smashing Pumpkins	Siamese Dream	1993	Caroline Records [CAROL 1740 1]; Virgin [0170 4 61740 1 5]	Vinyl LP,Album /Gatefold	
+1559511	Nirvana	In Utero	2008	Geffen Records [0720642453612]; Geffen Records [00720642453612]	Vinyl LP,Album,Reissue,Remastered,Repress /180g	
+163850	Blondie	Atomic	1995	Chrysalis [VV 58340]	Vinyl 12",33 ⅓ RPM	
+3198011	Technotronic	Pump Up The Jam	1990	Philips [656218-1]	Vinyl LP,Album	
+3967751	Massive Attack	Blue Lines	0	Wild Bunch Records [WBRLP 1]; Circa [WBRLP 1]	Vinyl LP,Album,Reissue /Electrospective	
+65332	Neneh Cherry	Buddy X	1992	Virgin [Y-12665]	Vinyl 12",33 ⅓ RPM	
+51180	Soul II Soul	Back To Life (Club Mix)	1989	Virgin [0-96537]; Virgin [96537-0]	Vinyl 12",33 ⅓ RPM,Stereo	
+163907	Black Mamba	Vicious	1984	Garage Records [ITG 201]	Vinyl 12",45 RPM,Stereo	
+1736223	Osibisa	Pata Pata / Jumbo	1980	Pye Records [600 182-213]	Vinyl 12",Maxi-Single,45 RPM	
+918341	La Toya Jackson	Bet'Cha Gonna Need My Lovin'	1983	LARC Records [LR-81505]	Vinyl 12",33 ⅓ RPM	
+1009714	U2	Where The Streets Have No Name	1987	Island Records [0-96740]	Vinyl 12",45 RPM /Specialty Pressing	
+1668303	Laid Back	...Keep Smiling (Sigue Sonriendo)	1984	Mercury [818 257-1]	Vinyl LP,Album	
+355382	Talking Heads	True Stories	1986	Sire [1-25512]; Sire [9 25512-1]	Vinyl LP,Album /Specialty Pressing	
+10326031	Broken Social Scene	You Forgot It In People	2017	Arts & Crafts [A&C001]	Vinyl LP,Album,Reissue /GZ Media Pressing	
+7500994	Destroyer (4)	Destroyer's Rubies	2012	Merge Records [MRG268]	Vinyl LP,Reissue,Remastered /Gatefold	
+532412	Double	Blue	1986	A&M Records [SP-5133]; A&M Records [SP 5133]	Vinyl LP,Album,Stereo /Indianapolis Pressing	
+3616436	Talk Talk	The Colour Of Spring	2012	EMI [EMCX 3506]	Vinyl LP,Album,Reissue,Stereo /180g + DVD DVD-Video,NTSC,Album,Reissue,Stereo	
+1163915	Joy Division	Closer	2007	Rhino Records (2) [RHI1 73394]; Factory [FACT XXV]; Factory [FACT.25]; London Records [RHI1 73394]	Vinyl LP,Album,Reissue,Remastered /Black Labels, 180gram	
+3848466	Various	Fac. Dance 02, 12" Mixes & Rarities 1980-1987	2012	Strut [STRUT098LP]	Vinyl LP,Compilation	
+1031388	Paul Simon	Graceland	1986	Warner Bros. Records [9 25447-1]; Warner Bros. Records [1-25447]	Vinyl LP,Album,Stereo /Specialty Pressing, Embossed Sleeve, White Barcode	
+3004371	Nine Inch Nails	Pretty Hate Machine	2011	UMe [B0015767-01]	Vinyl LP,Album,Reissue	
+2287032	The Jesus And Mary Chain	Darklands	2010	Plain Recordings [plain147]; Rainbo Records [S-70903]	Vinyl LP,Album,Reissue /180-gram	
+2277881	The Jesus And Mary Chain	Psychocandy	2004	Reprise Records [R1 78059]; Blanco Y Negro [R1 78059]	Vinyl LP,Album,Reissue /180g	
+5174921	My Bloody Valentine	Isn't Anything	2013	Creation Records (2) [RTD/CRE 16-95]; Rough Trade (2) [RTD/CRE 16-95]	Vinyl LP,Album,Unofficial Release	
+5281102	Joe Jackson	Night And Day	1982	A&M Records [SP-4906]	Vinyl LP,Album,Club Edition /Gatefold	
+170719	Talking Heads	Speaking In Tongues	1983	Sire [1-23883]; Sire [9 23883-1]	Vinyl LP,Album /Winchester	
+382015	The Smashing Pumpkins	The Aeroplane Flies High	1996	Virgin [7243 8 38564 2 8]	CD Single,Stereo + Box Set Compilation	
+703298	King Crimson	The ProjeKcts	1999	Discipline Global Mobile [DGM9913]	Box Set  + CD Album,Enhanced + CD Album + CD Album + CD Album	
+4851138	Thelonious Monk	The Complete London Collection	0	Black Lion Records [BLCD 7601-2]	CD Compilation + Box Set 	
+8741384	Led Zeppelin	The Complete Studio Recordings	1993	Atlantic [7 82526-2]; Atlantic [82526-2]	CD Album,Reissue,Remastered /Specialty  + Box Set Compilation	
+2100999	Genesis	Archive 1967-75	1998	Atlantic [82858-2]	CD Album + CD Compilation	
+395608	The Doors	The Doors Box Set	1997	Elektra [7559-62123-2]	CD Compilation + Box Set 	
+7552553	King Crimson	The Great Deceiver (Live 1973 - 1974)	1992	Discipline Records (3) [KC DIS1]; Discipline Records (3) [CAROL 1597-2]; Virgin [0777 7 86543 2 2]; Virgin [0170 4 61597 2 2]	CD  + Box Set 	
+733902	Eumir Deodato	Night Cruiser	1980	Warner Bros. Records [BSK 3467]	Vinyl LP,Album /Winchester Pressing	
+4316092	The Stone Roses	The Stone Roses	0	Silvertone Records (2) [ORE LP 502]	Vinyl LP,Album,Unofficial Release /Dark Orange Marble Vinyl	
+2449546	Pixies	Doolittle	2004	4AD [CAD 905]	Vinyl LP,Album,Reissue /180 gram	
+796047	Bruce Springsteen	Cover Me	1984	Columbia [44-05087]; Columbia [44 05087]	Vinyl 12",33 ⅓ RPM,Stereo /Pitman Pressing	
+1709195	Bruce Springsteen	Tunnel Of Love	1987	Columbia [OC 40999]; Columbia [C 40999]	Vinyl LP,Album,Stereo /Carrollton Pressing	
+1404347	The Art Of Noise, Tom Jones	Kiss	1988	China Records [871 039-1]; Polydor [871 039-1]	Vinyl 12",33 ⅓ RPM,Single	
+114433	Flash & The Pan	Midnight Man (Extended Remix Version)	1985	Epic [EPCA 12-4847]; Epic [A 12-4847]	Vinyl 12",45 RPM,Maxi-Single,Stereo	
+598313	The Police	Don't Stand So Close To Me '86	1986	A&M Records [SP-12207]	Vinyl 12",45 RPM	
+171708	Skinny Puppy	Testure	1989	Capitol Records [V-15439]; Capitol Records [V 15439]	Vinyl 12",Single,45 RPM /Red Clear	
+3275081	New Order	Technique	2009	London Records [R1 25845]; Rhino Records (2) [R1 25845]	Vinyl LP,Album,Reissue /180 g	
+6668402	New Order	True Faith / 1963	1987	Qwest Records [0 - 20733]; Qwest Records [9 20733-0]	Vinyl 12",33 ⅓ RPM /Specialty Pressing	
+191215	New Order	Blue Monday 1988	1988	Qwest Records [0-20869]; Qwest Records [9 20869-0]	Vinyl 12",33 ⅓ RPM,Maxi-Single /Specialty Pressing	
+121190	New Order	Bizarre Love Triangle	1986	Qwest Records [0-20546]; Qwest Records [9 20546-0]	Vinyl 12",33 ⅓ RPM,Single /Allied Pressing	
+74593	The Human League	I Need Your Loving	1986	A&M Records [SP-12213]; Virgin [SP-12213]	Vinyl 12",45 RPM,Single,Stereo /RCA Pressing	
+6403677	The Human League	Fascination!	1983	A&M Records [SP-12501]	Vinyl LP,Mini-Album,Stereo /R - Indianapolis Pressing	
+8257342	Robert Palmer	Pride	1983	Island Records [90065-1]; Island Records [7 90065-1]	Vinyl LP,Album /Specialty Pressing 	
+797903	My Life With The Thrill Kill Kult	Sex On Wheelz	1992	Interscope Records [0-96163]	Vinyl 12",33 ⅓ RPM	
+49295	Yazoo	Don't Go - Re-Mixes	1982	Sire [0-29886]; Mute [0-29886]; Sire [9 29886-0 A]; Mute [9 29886-0 A]	Vinyl 12",45 RPM,Single,Partially Mixed,Repress /Specialty Pressing	
+528255	Tears For Fears	Shout (Extended Version)	1984	Mercury [880 294-1]; Mercury [880 294-1 Q]	Vinyl 12",45 RPM,Maxi-Single,Stereo /Incl. UK Single-Version On Front	
+199067	Malcolm McLaren	Madam Butterfly	1984	Island Records [0-96915]	Vinyl 12",45 RPM,Single,Stereo /Specialty Pressing	
+5067972	Tears For Fears	Sowing The Seeds Of Love	1989	Fontana [874 711-1]	Vinyl 12",33 ⅓ RPM,Single	
+24399	Depeche Mode	Policy Of Truth	1990	Sire [0-21534]; Sire [9 21534-0]; Reprise Records [0-21534]; Reprise Records [9 21534-0]; Mute [0-21534]; Mute [9 21534-0]	Vinyl 12",33 ⅓ RPM,Maxi-Single	
+596219	Depeche Mode	Walking In My Shoes	1993	Sire [0-40852]; Reprise Records [0-40852]; Sire [9 40852-0]; Reprise Records [9 40852-0]	Vinyl 12",33 ⅓ RPM,Single	
+1289302	Depeche Mode	Violator	2007	Mute [DMLP7]; Mute [STUMM64]; Mute [0094635843316]	Vinyl LP,Album,Limited Edition,Reissue,Remastered /Gatefold	
+1116623	The B-52's	Roam	1989	Reprise Records [0-21441]; Reprise Records [9 21441-0]	Vinyl 12",33 ⅓ RPM,Maxi-Single	
+1901262	The Smiths	Strangeways, Here We Come	2009	Rhino Records (2) [R1 520966]; Rhino Vinyl [R1 520966]	Vinyl LP,Album,Reissue /180 Gram	
+517915	Peter Gabriel	So	1986	Geffen Records [GHS 24088]	Vinyl LP,Album /Specialty Pressing	
+6058375	Kate Bush	Hounds Of Love	2014	Audio Fidelity (3) [AFZLP 087]	Vinyl LP,Album,Limited Edition,Reissue,Remastered /Purple Marbled, 180g	
+499732	Devo	Q: Are We Not Men? A: We Are Devo!	1978	Warner Bros. Records [BSK 3239]	Vinyl LP,Album /Los Angeles Pressing	
+2566791	Devo	New Traditionalists	2009	Warner Bros. Records [523961-1]	Vinyl LP,Album,Reissue /Clear	
+463486	Ian Dury And The Blockheads	Reasons To Be Cheerful, Pt. 3	1979	Stiff-Epic [48-50779]	Vinyl 12",33 ⅓ RPM,Single,Stereo	
+4497444	Orange Juice (3)	Rip It Up	2013	Domino [REWIGLP50]	Vinyl LP,Album,Record Store Day,Limited Edition,Reissue	
+1570908	R.E.M.	Document	2008	I.R.S. Records [IRS-42059]; Capitol Records [IRS-42059]	Vinyl LP,Album,Limited Edition,Reissue /180 Gram	
+864009	Wire	Pink Flag	2006	4 Men With Beards [4M508]	Vinyl LP,Album,Reissue,Stereo	
+829054	Television	Marquee Moon	2003	4 Men With Beards [4M501]	Vinyl LP,Album,Reissue /180g , gatefold cover	
+2580199	Blondie	Parallel Lines	1978	Chrysalis [CHR 1192]	Vinyl LP,Album /Terre Haute Pressing	
+1526528	The Clash	London Calling	2004	Epic [E2 63885]	Vinyl LP,Album,Reissue /No Printed Inner Sleeves	
+9882390	Elvis Costello	My Aim Is True	1978	Columbia [JC 35037]	Vinyl LP,Album,Repress,Stereo /Pitman Press	
+1101077	Elvis Costello & The Attractions	Armed Forces	1979	Columbia [JC 35709]; Columbia [35709]	Vinyl LP,Album,Stereo /Pitman Pressing	
+7428767	Creedence Clearwater Revival	Willy And The Poor Boys	0	Liberty [L-304018]; Codiscos [L-304018]	Vinyl LP,Album	
+2280580	Queen	A Night At The Opera	1975	EMI [11715]	Vinyl LP,Album	
+2237319	The Jimi Hendrix Experience	Axis: Bold As Love	2010	Experience Hendrix [88697 62396 1]; Legacy [88697 62396 1]	Vinyl LP,Album,Reissue,Remastered,Stereo /180 Gram	
+1653896	B.B. King	20 Greatest Hits	0	MP Records (4) [33003]	Vinyl LP,Compilation	
+617486	Supertramp	Breakfast In America	1979	A&M Records [SP-3708]	Vinyl LP,Album /Terre Haute Pressing	
+1361058	David Bowie	ChangesOneBowie	1976	RCA Victor [APL1-1732]	Vinyl LP,Compilation,Stereo /Indianapolis Press	
+59734	David Bowie	Low	1977	RCA Victor [CPL1-2030]; RCA [CPL1-2030]	Vinyl LP,Album,Stereo /Indianapolis Pressing	
+3642251	David Bowie	The Rise And Fall Of Ziggy Stardust And The Spiders From Mars	2012	EMI [DBZSX 40]; EMI [5099946361417]	Vinyl LP,Album,Remastered,Stereo + DVD DVD-Video,Multichannel,NTSC,Album,Remastered,Stereo + All Media Reissue /Gatefold	
+7733183	David Bowie	Heroes	2015	RCA (2) [NL-13857]	Vinyl LP,Album,Limited Edition,Reissue,Unofficial Release /Yellow	
+560346	David Bowie, Mick Jagger	Dancing In The Street	1985	EMI America [V-19200]	Vinyl 12",45 RPM,Single	
+916488	David Bowie	Blue Jean	1984	EMI America [V-7838-1/2]	Vinyl 12",33 ⅓ RPM,Single,Stereo	
+1620330	Roxy Music	For Your Pleasure	1997	Virgin [7243 8 42804 1 3]	Vinyl LP,Album,Reissue /180g	
+605669	Aretha Franklin	Jumpin' Jack Flash	1986	Arista [AD1-9529]	Vinyl 12",Maxi-Single,33 ⅓ RPM	
+3500641	Rush	Fly By Night	1985	Mercury [822 542-1 M-1]	Vinyl LP,Album,Reissue	
+4753808	Crosby, Stills, Nash & Young	Déjà Vu	1977	Atlantic [SD 19118]	Vinyl LP,Album,Reissue,Stereo /SP - Faux Leather Textured Gatefold	
+2304285	The Rolling Stones	Emotional Rescue	1980	EMI [11782]	Vinyl LP,Album	
+2303672	The Rolling Stones	Black And Blue	1976	Rolling Stones Records [WEA 10590]	Vinyl LP,Album	
+4114922	The Rolling Stones	Sticky Fingers	1979	Rolling Stones Records [CUN 59100]; Rolling Stones Records [OC 064-63 152]	Vinyl LP,Album,Reissue /"ACE" Zipper cover	
+2264882	The Rolling Stones	Flowers	1967	Decca [SKL 4888]; Decca [SKL.4888]	Vinyl LP,Compilation,Stereo	
+881623	Pink Floyd	The Final Cut	1983	Columbia [QC 38243]	Vinyl LP,Album,Stereo /Pitman Pressing, Gatefold, No Customatrix "0"	
+4457027	Nick Drake	Pink Moon	2013	Island Records [1745697]; UMe [1745697]	Vinyl LP,Album,Reissue /180 Gram, Gatefold	
+4710090	Fleetwood Mac	Rumours	0	Warner Bros. Records [WEA-10622]	Vinyl LP,Album	
+7637835	Fleetwood Mac	Tusk	1979	Warner Bros. Records [2HS 3350]	Vinyl LP,Album,Stereo /Los Angeles Pressing	f1=Very Good Plus (VG+) | f2=Near Mint (NM or M-)
+1477862	The Who	Who's Next	1980	MCA Records [MCA-3024]	Vinyl LP,Album,Reissue	
+2575995	Rod Stewart	Downtown Train (Selections From The Storyteller Anthology)	1990	Warner Bros. Records [1-26158]	Vinyl LP,Compilation	
+1159835	Jim O'Rourke	Eureka	1999	Drag City [dc162]	Vinyl LP,Album	
+1197462	Smog	Knock Knock	1999	Drag City [DC161]	Vinyl LP,Album	
+825378	Smog	A River Ain't Too Much To Love	2005	Drag City [DC292]	Vinyl LP,Album	
+1333396	Bruce Springsteen	Born To Run	1979	Columbia [JC 33795]	Vinyl LP,Album,Reissue,Repress,Stereo /Gatefold, Terre Haute Pressing	
+3470499	The Cars	The Cars	1984	Elektra [6E-135]	Vinyl LP,Album,Reissue /SP - Specialty Pressing, No Barcode	
+743546	Sparks	Indiscreet	1975	Island Records [ILPS 9345]	Vinyl LP,Album /Gatefold	
+1368918	Osibisa	Heads	1972	MCA Records [MDKS 8007]; MCA Records [MAPS 6259]	Vinyl LP,Album,Stereo /Gatefold	
+2296748	Elvis Presley	That's The Way It Is	1970	RCA Victor [05(0131)01077]	Vinyl LP,Album	
+1241863	Neil Diamond	Gold Diamond	1972	London Records [ZGM 132]	Vinyl LP,Compilation /Unboxed NCB	
+5877403	Neil Diamond	You Don't Bring Me Flowers	1978	Columbia [FC 35625]	Vinyl LP,Album,Stereo /Terre Haute Pressing	
+2023132	Neil Diamond	Hot August Night	0	MCA Records [MCA2-10013]	Vinyl LP,Album,Reissue	
+4658861	Dick Dale	King Of The Surf Guitar	2012	RockBeat Records [ROC-LP-3145]	Vinyl LP,Compilation,Reissue	
+936904	Yes	Yesterdays	1975	Atlantic [K 50048]	Vinyl LP,Compilation,Stereo	
+2302285	Yes	Close To The Edge	1982	Atlantic [50012]	Vinyl LP,Album,Reissue	
+2516193	Yes	The Yes Album	2003	Rhino Records (2) [R1 73788]; Atlantic [R1 73788]	Vinyl LP,Album,Reissue,Remastered,Stereo /180 Gram	
+9317178	Janis Joplin	Pearl	1971	CBS [14208]	Vinyl LP,Album	
+3047347	The Velvet Underground	Loaded	2000	Cotillion [SD 9034]	Vinyl LP,Album,Reissue	
+1605767	AC/DC	High Voltage	2003	Epic [E 80201]; Albert Productions [E 80201]	Vinyl LP,Album,Reissue,Remastered,Stereo /180 gram	
+1389126	Cat Stevens	Greatest Hits	1975	Island Records [ILPS 9310]	Vinyl LP,Compilation	
+9042742	Simon & Garfunkel	Simon And Garfunkel's Greatest Hits Vol.II	1972	CBS [14507]	Vinyl LP,Compilation,Reissue	
+7472077	Elton John	Goodbye Yellow Brick Road	1980	MCA Records [MCA2-10003]	Vinyl LP,Album,Reissue /Trifold	
+4393730	Elton John	Tumbleweed Connection	1970	DJM Records (2) [DJLPS 410]; DJM Records (2) [DJLPS.410]	Vinyl LP,Album,Misprint	
+2296841	Jethro Tull	Heavy Horses	1978	Chrysalis [6307622]	Vinyl LP,Album	
+4583272	Genesis	Selling England By The Pound	1977	Charisma [63 69 944]	Vinyl LP,Album,Reissue	
+6561230	Bob Dylan	Hard Rain	1976	CBS [14993]	Vinyl LP,Album	
+1178741	Bob Dylan	Pat Garrett & Billy The Kid	1973	CBS [S 69042]; CBS [69042]; CBS [KC 32460]	Vinyl LP,Album,Stereo	
+6575528	Bob Dylan	Bob Dylan's Greatest Hits	1967	CBS [none]	Vinyl LP,Compilation,Mono	
+6561260	Bob Dylan	Desire	1976	CBS [14568]	Vinyl LP,Album	
+7591908	Bob Dylan	Blood On The Tracks	1975	Columbia [PC 33235]	Vinyl LP,Album,Reissue,Repress /Mural, Santa Maria Pressing	
+9500986	Bob Dylan	Bob Dylan's Greatest Hits Volume II	0	Columbia [PG 31120]	Vinyl LP,Compilation,Reissue,Stereo /Carrollton Press	
+3796450	Bob Dylan	Self Portrait	1970	Columbia [C2X 30050]	Vinyl LP,Album /Textured Gatefold	
+3755799	Bob Dylan	The Times They Are A-Changin'	1980	Columbia [JC 8905]	Vinyl LP,Album,Reissue	
+1105864	Donovan	Donovan's Greatest Hits	1969	Epic [BXN 26439]	Vinyl LP,Compilation,Stereo /Terre Haute Press, Gatefold	
+369038	The Velvet Underground	Peel Slowly And See	1995	Polydor [31452 7887-2]; Chronicles [31452 7887-2]	CD Mono + CD Album,Reissue,Remastered,Stereo,Mono + CD Album,Reissue,Remastered,Stereo,Mono + CD Album,Reissue,Remastered,Stereo + CD Album,Reissue,Remastered,Stereo + Box Set Compilation,Deluxe Edition	
+9669403	The Beach Boys	Endless Summer	1974	Capitol Records [SVBB-11307]	Vinyl LP,Compilation /Los Angeles Pressing, Wally Traugott	
+2904132	The Beach Boys	Spirit Of America	1975	Capitol Records [VMP 1007]; Capitol Records [0C 054 ○ 81992]	Vinyl LP,Compilation	
+1879189	The Beach Boys	Lady Lynda	1979	Caribou Records [S CRB 7427]	Vinyl 7",45 RPM,Single,Stereo	
+4350264	Various	The Greatest Hits From England Vol. 2	1967	Parrot [PAS 71017]	Vinyl LP,Compilation,Stereo	
+5075429	Ten Years After	Goin' Home!	1977	Chrysalis [6307 549]	Vinyl LP,Compilation,Reissue	
+4892538	The Yardbirds	Five Live Yardbirds	0	Charly Records [CR 30173]	Vinyl LP,Album,Reissue,Mono	
+2320215	John Lennon	Imagine	1971	Odeon [11147]	Vinyl LP,Album	
+2295705	John Lennon & Yoko Ono	Double Fantasy	1980	Geffen Records [23(1831)00229]	Vinyl LP,Album	
+4050596	John Lennon	Rock 'N' Roll	1975	Apple Records [8153]	Vinyl LP,Album	
+1427316	Wings (2)	Wings At The Speed Of Sound	1976	MPL (2) [PAS 10010]; MPL (2) [OC 064 o 97581]	Vinyl LP,Album,Stereo /'Clipped Corners' Inner Sleeve	
+9475351	Wings (2)	Wings Greatest	1978	MPL (2) [PCTC 256]; MPL (2) [0C 066-61 963]	Vinyl LP,Compilation,Stereo	
+1840842	Wings (2)	Venus And Mars	1975	Capitol Records [1C 062-96 623]; MPL (2) [1C 062-96 623]	Vinyl LP,Album /Gatefold	
+6311489	Ringo Starr	Ringo	1973	Apple Records [SWAL 3413]; Apple Records [SWAL-3413]	Vinyl LP,Album,Repress,Stereo /Jacksonville Pressing, 2nd Jacket, Gatefold	
+4263288	The Beatles	The Beatles' Second Album	0	Odeon [T-100345]	Vinyl LP,Album	
+4535087	The Beatles	Meet The Beatles! - Las Escobas Que Cantan	1973	Odeon [11418]; Apple Records [11418]	Vinyl LP,Album,Reissue	
+3506218	The Beatles	Help!	1965	Odeon [T-100391]; Codiscos Mundial [T-100391]	Vinyl LP,Album,Mono	
+7240608	The Beatles	Por Favor, Yo = Please Please Me	0	Odeon [6095]	Vinyl LP,Album,Stereo	
+4998609	The Beatles	Rarities	1980	EMI [11722]	Vinyl LP,Compilation	
+4341894	The Beatles	Sgt. Pepper's Lonely Hearts Club Band	0	EMI [11612]	Vinyl LP,Album,Reissue /Gatefold Sleeve	
+2279089	The Beatles	1962-1966	1973	Apple Records [E2S2]	Vinyl LP,Album,Compilation	
+4971625	The Beatles	1967-1970	1973	Apple Records [E-2S3]	Vinyl LP,Compilation	
+4184455	Leonard Cohen	Songs Of Love And Hate	0	CBS [69004]; CBS [S 69004]	Vinyl LP,Album,Reissue	
+1958251	Leonard Cohen	Songs From A Room	1972	Columbia [CS 9767]	Vinyl LP,Album,Reissue	
+1913713	Leonard Cohen	Songs Of Leonard Cohen	1968	CBS [SBPG 63241]; CBS [63241]; CBS [CS 9533]	Vinyl LP,Album,Stereo	
+5426800	Chuck Berry	Back In The USA	0	Time Wind [F 50009]	Vinyl LP,Compilation	
+2982276	Bobby Darin	Twist With Bobby Darin	1961	ATCO Records [33-138]	Vinyl LP,Album,Mono	
+1801002	Brenda Lee	Brenda Lee	1960	Decca [DL 74039]	Vinyl LP,Album,Stereo /Gloversville Press	
+4908173	Bill Callahan	Dream River	2013	Drag City [DC553]	Vinyl LP,Album	
+2273282	Bob Marley & The Wailers	Confrontation	1983	Tuff Gong [18(0831)00235]	Vinyl LP,Album /Gatefold Sleeve	
+8656753	Bob Marley & The Wailers	Legend - The Best Of Bob Marley And The Wailers	1990	Island Records [818994-1]	Vinyl LP,Compilation	
+3488445	Jimmy Cliff	The Power And The Glory	1983	Columbia [FC 38986]	Vinyl LP,Album,Stereo /Pitman Pressing	
+4874215	Musical Youth	Different Style!	1984	MCA Records [MCA-5454]	Vinyl LP,Album,Stereo /Gloversville Pressing	
+366562	Musical Youth	Pass The Dutchie (Special 12" Club Version)	1982	MCA Records [YOUT 1]; MCA Records [YOU(T) 1]	Vinyl 12",45 RPM	
+521508	Harry Belafonte	Calypso	1956	RCA Victor [LPM-1248]	Vinyl LP,Album,Mono /Hollywood Pressing	
+3336208	Byron Lee And The Dragonaires	Disco Reggae	1975	Dynamic Sounds [DY 3357]	Vinyl LP,Album	
+3025951	Byron Lee And The Dragonaires	De Music Hot Mama	1988	Dynamic Sounds [DY 3459]	Vinyl LP,Album	
+2478994	James Brown	'Live' At The Apollo	2008	Polydor [422 843 479-1]	Vinyl LP,Album,Remastered,Reissue /180g	
+882554	Prince And The Revolution	Parade	1986	Paisley Park [9 25395-1]; Paisley Park [1-25395]	Vinyl LP,Album /Allied Record Company Pressing, Gatefold	
+194021	Prince And The Revolution	Purple Rain	1984	Warner Bros. Records [25110-1]; Warner Bros. Records [1-25110]; Warner Bros. Records [9 25110-1]	Vinyl LP,Album,Stereo /Allied Pressing	
+561484	Morris Day	The Oak Tree	1985	Warner Bros. Records [0-20379]; Warner Bros. Records [9 20379-0]	Vinyl 12",Maxi-Single,45 RPM /Allied pressing	
+632323	The Time	What Time Is It?	1982	Warner Bros. Records [9 23701-1]; Warner Bros. Records [1-23701]	Vinyl LP,Album /Allied Pressing	
+1344447	Prince	Thieves In The Temple (12" Remixes)	1990	Paisley Park [9 21598-0]; Warner Bros. Records [0-21598]	Vinyl 12",33 ⅓ RPM,Maxi-Single,Stereo /Specialty Pressing	
+133247	Prince	U Got The Look	1987	Paisley Park [9 20727-0]; Paisley Park [0-20727]	Vinyl 12",45 RPM,Maxi-Single /Specialty Records Corporation Pressing	
+199308	Prince And The Revolution	Anotherloverholenyohead	1986	Paisley Park [9 20516-0 A]; Paisley Park [0-20516]	Vinyl 12",45 RPM,Single /Allied Record Company Pressing	
+557611	Prince And The Revolution	Mountains (Extended Version)	1986	Paisley Park [0-20465]; Paisley Park [9 20465-0 A]	Vinyl 12",45 RPM /Allied Record Company Pressing	
+1688095	Prince	Sign "O" The Times	1987	Paisley Park [9 20648-0 A]; Paisley Park [0-20648]	Vinyl 12",45 RPM,Maxi-Single /Red Text, SRC Pressing	
+40702	The Time	Jungle Love	1984	Warner Bros. Records [920 254-0]	Vinyl 12",45 RPM,Maxi-Single,Stereo	
+8417314	The Replacements	Let It Be	2016	Twin/Tone Records [081227954710]; Twin/Tone Records [R1 773761]	Vinyl LP,Album,Reissue,Stereo	
+2236929	Modest Mouse	The Moon & Antarctica	2010	Epic [88697 66156 1]; Legacy [88697 66156 1]	Vinyl LP,Album,Remastered,Special Edition,Stereo /180 Gram	
+8771646	Sonic Youth	Rather Ripped	2016	Geffen Records [B0023740-01]; UMe [B0023740-01]	Vinyl LP,Album,Reissue,Remastered	
+10472406	Dënver	Sangre Cita	2017	Plaza Independencia Música [PIVN 510585]	Vinyl LP,Album,Stereo	
+2706157	The Stooges	Fun House	2010	Elektra [EKS-74071]; Rhino Records (2) [R1 74071]	Vinyl LP,Album,Reissue /180 Gram, Gatefold	
+10048617	New York Dolls	New York Dolls	2017	Mercury [B0026031-01]; UMe [B0026031-01]	Vinyl LP,Album,Reissue	
+7456309	Yo La Tengo	I Can Hear The Heart Beating As One	2015	Matador [OLE-222-0]	Vinyl LP,Album,Reissue	
+3162746	Guided By Voices	Alien Lanes	2011	Matador [ole 123-0]	Vinyl LP,Album,Reissue /120 gram	
+9814507	Bing And Ruth	No Home Of The Mind	2017	4AD [73706-1]	Vinyl LP,Album	
+2460386	Deerhunter	Halcyon Digest	2010	4AD [CAD 3X38]	Vinyl LP,Album /White, Early fadeout (Desire Lines)	
+8922885	Yo La Tengo	And Then Nothing Turned Itself Inside-Out	2015	Matador [OLE-371-0]; Matador [OLE 371-0]	Vinyl LP,Album,Reissue	
+11242541	Thom Yorke	Tomorrow's Modern Boxes	2017	XL Recordings [XLLP866]	Vinyl LP,Album,Reissue,Repress /White, 180g	
+5964177	FKA Twigs	LP1	2014	Young Turks [YTLP118]	Vinyl LP,Album /Deep Pressing Ring	
+11593901	Vampire Weekend	Contra	2015	XL Recordings [XL LP 429]	Vinyl LP,Album,Reissue	
+11811590	Chavela Vargas	El Corrido Revolucionario	1981	Orfeon [LP 12 1156]	Vinyl LP,Album	
+7825625	Lola Beltrán	Así Es Mi Linda Tierra Mexicana	1978	Peerless [AP -36]	Vinyl LP,Album	
+9696607	Jamie xx	Gosh	2016	Young Turks [YT 139]	Vinyl 12",Single Sided,White Label	
+865409	The Cars	Hello Again	1984	Elektra [0-66929]	Vinyl 12",Single	
+552658	Brotherhood Creed	Helluva	1992	Gasoline Alley [GAS12 54349]	Vinyl 12",Single,33 ⅓ RPM	
+8626089	Louie Ramirez	Louie Ramirez Y Sus Amigos	1978	Cotique [LPS 88995]	Vinyl LP,Album	
+10271735	Bonnie Tyler	Faster Than The Speed Of Night	1983	Columbia [FC 38710]	Vinyl LP,Album	
+647349	The Jacksons	Victory	1984	Epic [QE 38946]	Vinyl LP,Album /Carrollton, GA Pressing, Gatefold	
+7131091	The Fall	This Nation's Saving Grace	2015	Beggars Banquet [BBQLP 2134]	Vinyl LP,Album,Reissue,Remastered	
+1028344	Cyndi Lauper	True Colors	1986	Portrait [OR 40313]; Portrait [R 40313]; Portrait [40313]	Vinyl LP,Album /Pitman Pressing	
+1598425	Bon Jovi	New Jersey	1988	Mercury [836 345-1]	Vinyl LP,Album /16, Electrosound Pressing	
+5304551	Bon Jovi	Slippery When Wet	1986	Mercury [422-830 264-1 M-1]	Vinyl LP,Album,Stereo /53 - Hauppauge Pressing, Red Inner Sleeve	
+3626480	Black Flag	Nervous Breakdown	2010	SST Records [SST 001]	Vinyl 7",45 RPM,EP,Repress /V15	
+1936906	Ramones	I Wanna Be Your Boyfriend	2009	Sire [SAA 734]; Sire [SAA-734]	Vinyl 7",45 RPM,Single,Limited Edition,Reissue	
+413538	The Specials	Rat Race / Rude Buoys Outa Jail	1980	Two-Tone Records [CHS TT 11]	Vinyl 7",45 RPM,Single /Silver Injection Label 	
+712884	The Clash	Rock The Casbah	1982	Epic [34-03245]	Vinyl 7",45 RPM,Single,Styrene,Stereo /Pitman Pressing	
+3555793	T. Rex	Electric Warrior	2012	Reprise Records [R7 530711]; Rhino Records (2) [R7 530711]	Vinyl 7",45 RPM,Album,Reissue + Box Set Record Store Day,Limited Edition	
+3973216	Madness	One Step Beyond...	1979	Stiff Records [640177]; Stiff Records [640 177]	Vinyl 7",45 RPM,Single /Yellow Label	
+1204746	Blondie	Call Me	1980	Chrysalis [CHS 2414]	Vinyl 7",45 RPM,Single,Styrene,Stereo /Pitman Pressing, Debbie Sleeve	
+2926537	A Tribe Called Quest	Midnight Marauders	0	Jive [01241-41490-1]	Vinyl LP,Album,Reissue,Repress	
+361722	Black Sheep	The Choice Is Yours	1991	Mercury [866 087-1]	Vinyl 12",33 ⅓ RPM,Single,Stereo	
+441333	Jay-Z	The Blueprint	2001	Roc-A-Fella Records [314 586 396-1]	Vinyl LP,Album,Stereo /United Record Pressing, Gatefold	
+2358428	Big Boi	Sir Lucious Left Foot: The Son Of Chico Dusty	2010	Def Jam Recordings [B0014504-01]	Vinyl LP,Album /White	
+4191561	Beastie Boys	Ill Communication	2009	Capitol Records [509996 94232 15]; Grand Royal [509996 94232 15]	Vinyl LP,Album,Reissue,Remastered /180 Gram	
+2895444	Beastie Boys	Hotsaucecommitteeparttwo	2011	Capitol Records [509996 88043 1 2]; Oscilloscope Laboratories [509996 88043 1 2]; Brooklyn Dust Music [509996 88043 1 2]	Vinyl LP,Album /180 Gram + Vinyl 7",45 RPM,Single + All Media  /White	
+5894589	Digable Planets	Blowout Comb	2013	Modern Classics Recordings [MCR 905]; Pendulum Records [MCR 905]; Light In The Attic [MCR 905]	Vinyl LP,Album,Limited Edition,Reissue	
+149591	Gregg Diamond	Gregg Diamond's Star Cruiser	1978	Marlin [MARLIN 2217]	Vinyl LP,Album	
+3187848	Roni Griffith	Roni Griffith	1982	Vanguard [L.P 2B8013]	Vinyl LP,Album	
+585208	LL Cool J	Walking With A Panther	1989	Def Jam Recordings [C 45172]; Columbia [C 45172]	Vinyl LP,Album,Stereo	
+1244247	Vampire Weekend	Vampire Weekend	2008	XL Recordings [XLLP318]	Vinyl LP,Album	
+1058518	Janet Jackson	Control	1987	A&M Records [SP-3905]; A&M Records [SP 3905]	Vinyl LP,Album,Reissue,Stereo /B - Electrosound Pressing	
+1490485	Deerhunter	Nothing Ever Happened	2008	4AD [AD 2823]; Kranky [Krank 126]	Vinyl 7",45 RPM,Single	
+1089327	Tina Turner	Private Dancer	1984	Capitol Records [ST-12330]	Vinyl LP,Album,Stereo /Winchester Pressing	
+2970001	The Jackson 5	Maybe Tomorrow	1982	Motown [M5-228V1]	Vinyl LP,Album,Repress	
+2117498	Tease	Tease	1983	RCA Victor [AFL1-4597]; RCA [AFL1-4597]	Vinyl LP,Album	
+6758416	Radiohead	The Bends	1995	Parlophone [7243 8 29626 2 5]; Parlophone [CDPCS 7372]; Parlophone [8 29626 2]	CD Album	
+6795056	St Germain	Tourist	0	Blue Note [7243 5 26201 2 8]	CD Album,Repress	
+3471845	Miles Davis	E.S.P.	1991	Columbia [CK 46863]; Legacy [CK 46863]	CD Album,Reissue,Remastered	
+2475852	Pink Floyd	Meddle	1994	EMI Music Canada [E2 7243 8 29749 2 5]; EMI Music Canada [7243 8 29749 2 5]	CD Album,Reissue,Remastered	
+1380932	Jethro Tull	This Was	0	Chrysalis [CDP 32 1041 2]; Chrysalis [CDP32 1041-2]	CD Album,Reissue	
+379255	David Gilmour	David Gilmour	0	Columbia [CK 35388]	CD Album,Reissue,Repress /Pitman	
+8012430	Domenico Scarlatti, Trevor Pinnock	Sonatas	1987	Archiv Produktion [419 632-2]	CD Album,Stereo	
+8926766	Gabriel Fauré	Deux Quatuors Pour Piano, Violon, Alto Et Violoncelle	0	Erato [ECD 71564]	CD Album,Reissue,Remastered	
+2545894	Tokyo String Quartet, Claude Debussy, Maurice Ravel, Richard Stoltzman, Heidi Lehwalder, James Galway	Impressions	1995	RCA Victor Red Seal [09026-62552-2]; BMG Classics [09026-62552-2]	CD Album	
+8829008	R.E.M.	Lifes Rich Pageant	2016	I.R.S. Records [B0024823-01]; UMe [B0024823-01]	Vinyl LP,Album,Reissue	
+173600	Talk Talk	It's My Life	1990	Parlophone [R6254]; Parlophone [R 6254]	Vinyl 7",45 RPM,Single,Reissue /Silver Injection Labels	
+8668192	Pulp	Different Class	2016	Island Records [4785288]; Island Records [00602547852885]	Vinyl LP,Album,Reissue	
+11458139	Joe Tex	I Gotcha	1972	Mercury [6338093]	Vinyl LP,Album	
+102481	Björk	Post	1995	One Little Indian [TPLP51CD]	CD Album	
+1645370	Pink Floyd	Atom Heart Mother	1994	EMI United Kingdom [7243 8 31246 2 6]; EMI United Kingdom [CDEMD 1072]	CD Album,Reissue,Remastered	
+8673738	Blur	13	0	Food [4991 292]; Food [7243 4 99129 2 2]	CD Album,Reissue	
+6150139	Gong	Camembert Electrique	1995	Spalax Music [14826]	CD Album,Reissue /Digipak	
+1485281	Bob Dylan	The Freewheelin' Bob Dylan	0	Columbia [CK 8786]	CD Album,Reissue	
+722600	Soda Stereo	Comfort Y Música Para Volar	1996	BMG Argentina [74321 41491-2]; Ariola [74321 41491-2]	CD Album,Enhanced	
+832670	Freestyle Fellowship	Innercity Griots	1993	4th & Broadway [PRLP 050-1]	Vinyl LP,Album,Limited Edition,Promo	
+2024491	Thelonious Monk	Standards	1989	Columbia [CK 45148]	CD Compilation,Remastered	
+1313361	The Mothers	Weasels Ripped My Flesh	1995	Rykodisc [RCD 10510]	CD Album,Remastered	
+1095968	Frank Zappa	Zappa In New York	0	Rykodisc [RCD 10524/25]	CD Album,Reissue /Deluxe	
+1133493	Miles Davis, John Coltrane	Miles & Coltrane	0	Columbia [CK 44052]	CD Compilation,Reissue,Remastered,Repress /DADC	
+3306937	The Manhattan Project	The Manhattan Project	1990	Blue Note [CDP 79 4204 2]	CD Album	
+1488417	Tokyo String Quartet, Toru Takemitsu, Samuel Barber, Benjamin Britten	A Way A Lone	0	RCA Victor Red Seal [09026 61387 2]; BMG Classics [09026 61387 2]	CD Album	
+628631	Pink Floyd	Wish You Were Here	1997	Columbia [CK 68522]; Columbia [68522]	CD Album,Reissue,Remastered	
+7684642	The Magnetic Fields	69 Love Songs	2015	Merge Records [MRG 169]	Vinyl 10",Album,Limited Edition,Remastered	
+6172209	Belle & Sebastian	The Life Pursuit	2014	Matador [OLE 687-8]	Vinyl LP,Album,Reissue	
+1271942	Silver Jews	Bright Flight	2001	Drag City [DC215]	Vinyl LP,Album	
+5006908	Boards Of Canada	Music Has The Right To Children	2013	Warp Records [warplp55r]; Skam [skalp 1]	Vinyl LP,Album,Reissue,Repress	
+3263265	Guided By Voices	Doughnut For A Snowman	2011	Fire Records [BLAZE45188]; Guided By Voices Inc. [BLAZE45188]	Vinyl 7",45 RPM,Single	
+245880	Brass Construction	Walkin' The Line	1983	Capitol Records [12CL 292]	Vinyl 12",45 RPM,Single	
+1867507	Go-Go's	Our Lips Are Sealed	1981	I.R.S. Records [IR-9901]	Vinyl 7",Single,Promo,Stereo,Mono	
+10669060	Burning Flames	Dig	1992	Island Records [510057-1]	Vinyl LP,Album	
+1540185	Wild Cherry	Only The Wild Survive	1979	Epic [JE 35760]; Sweet City (4) [JE 35760]	Vinyl LP,Album	
+2296789	The Alan Parsons Project	I Robot	1977	Arista [18(0931)00125]	Vinyl LP,Album	
+1213041	The Walkers	(Whatever Happened To) The Party Groove	1983	London Records [810 272-1 DJ]	Vinyl Promo,12"	
+6084515	The Gap Band	Gap Band IV	1982	Total Experience Records [TE-1-3001]	Vinyl LP,Album	
+1305376	Paradise Express	Paradise Express	1978	Fantasy [F-9574]	Vinyl LP,Album /Pitman Pressing	
+2291703	Paul Jabara	The Third Album	1979	Casablanca [NBLP 7163 DJ]	Vinyl LP,Album,Promo	
+2147873	Ce Ce Peniston	Finally	1992	A&M Records [395 381-1]	Vinyl LP,Album	
+6348109	Cymbals Eat Guitars	Why There Are Mountains	2014	Barsuk Records [BARK149LP]	Vinyl LP,Reissue	
+48472	Extra T's	E. T. Boogie	1982	Sunnyview [SUN 404]	Vinyl 12",33 ⅓ RPM,Single	
+1506262	Harry Belafonte	Calypso	1956	His Master's Voice [7EG 8211]	Vinyl 7",45 RPM,EP	
+2541223	Billie Holiday	Lady Day, Volume One	1988	MCA Records [MCD-31321]; MCA Records [MCAD-31321]	CD Compilation	
+4353432	Django Reinhardt	Quintette Du Hot Club De France	0	Rockin' Chair [none]	CD Compilation	
+6983376	Betty Carter, Ray Bryant	Meet Betty Carter And Ray Bryant	0	Columbia [CK 64936]	CD Compilation,Reissue	
+3541777	Wynton Marsalis Septet	Blue Interlude	1992	Columbia [471635 2]; Columbia [COL 471635 2]	CD Album	
+3220239	Dinah Washington	The Fats Waller Songbook	1985	EmArcy [818 930-2]	CD Album,Reissue	
+11703638	Cocteau Twins	Head Over Heels	2018	4AD [CAD 3709]	Vinyl LP,Album,Reissue,Remastered /180g	
+9296899	The Lester Young-Teddy Wilson Quartet	Pres And Teddy	0	Verve Records [831 270-2]	CD Album,Reissue,Remastered	
+894650	Milton Nascimento, Lo Borges	Clube Da Esquina	1994	Hemisphere [7243 8 32259 2 7]; EMI [CDEMC 3702]	CD Album,Reissue,Remastered	
+6586966	Sade	Diamond Life	1984	Epic [19398]	Vinyl LP,Album	
+1053689	Sade	Never As Good As The First Time	1986	Portrait [37-05846]	Vinyl 7",45 RPM,Single,Styrene /Pitman Pressing	
+332243	Sade	Paradise	1988	Epic [49 07823]; Epic [49-07823]	Vinyl 12",33 ⅓ RPM,Single,Stereo /Carrollton Pressing	
+634799	Salt 'N' Pepa	Shake Your Thang / Spinderella's Not A Fella (But A Girl DJ)	1988	Next Plateau Records Inc. [NP 50077]; Next Plateau Records Inc. [NP50077]	Vinyl 12",33 ⅓ RPM	
+53544	Whodini	Funky Beat	1986	Jive [JD1-9462]	Vinyl 12",33 ⅓ RPM,Partially Mixed,Stereo	
+2351359	Gong	Angel's Egg (Radio Gnome Invisible Part II)	0	Caroline Blue Plate [CAROL 1662-2]	CD Album,Reissue /EMI MFG	
+819453	The Pretenders	Brass In Pocket	1979	Real Records (2) [2C 008 63468]; Real Records (2) [2C 008-63.468]	Vinyl 7",45 RPM,Single	
+103403	Madonna	Dress You Up	1985	Sire [0-20369]; Sire [9 20369-0 A]	Vinyl 12",45 RPM,Maxi-Single /No Label Rim Text	
+402935	Madonna	True Blue	1986	Sire [0-20533]; Sire [9 20533-0 A]	Vinyl 12",45 RPM,Maxi-Single /SRC Pressing	
+7762793	Madonna	Papa Don't Preach	1986	Sire [0-20492]	Vinyl 12",45 RPM,Maxi-Single /Allied Pressing	
+5508966	Madonna	La Isla Bonita	1987	Sire [0-20633]; Sire [9 20633-0 A]	Vinyl 12",45 RPM,Maxi-Single	
+4526050	Madonna	You Can Dance	1988	Warner Bros. Records [23(1031)00035]	Vinyl LP,Compilation	
+658022	Madonna	Live To Tell	1986	Sire [0-20461]; Sire [9 20461-0 A]	Vinyl 12",45 RPM,Maxi-Single /SRC pressing	
+485851	Madonna	Who's That Girl (Original Motion Picture Soundtrack)	1987	Sire [1-25611]; Sire [9 25611-1]	Vinyl LP,Album /SRC Pressing	
+230329	Madonna	Like A Prayer	1989	Sire [0-21170]; Sire [9 21170-0]	Vinyl 12",33 ⅓ RPM,Maxi-Single /Specialty Pressing	
+5702775	Madonna	Like A Prayer	1989	Warner Bros. Records [23(1031)00073]	Vinyl LP,Album	
+5854025	Madonna	I'm Breathless (Music From And Inspired By The Film Dick Tracy)	1990	Sire [23(1031)00114]; Warner Bros. Records [23(1031)00114]	Vinyl LP,Album	
+5425235	Alfred Schnittke, 1999 AFCM Ensemble	Piano Quintet • String Trio	2000	Naxos [8.554728]	CD Stereo /Sonopress, Germany	
+688375	Johannes Brahms, Hans Werner Henze, Guarneri Quartet, Peter Serkin	Piano Quintets • Klavierquintette	1999	Philips Classics [446 710-2]	CD 	
+6087326	Frans Brüggen, Wolfgang Amadeus Mozart	Symphonies Nos. 40, KV 550 & 41, KV 551	1992	Philips [434 149-2]	CD Compilation	
+8927101	Ludwig van Beethoven, Maurizio Pollini, Wiener Philharmoniker, Karl Böhm, Eugen Jochum, Claudio Abbado	5 Klavierkonzerte · Chorfantasie = Piano Concertos · Choral Fantasy = Concertos Pour Piano · Fantaisie Pour Chœurs	1988	Deutsche Grammophon [419 793-2]	CD Compilation,Reissue,Stereo /PDO Germany	
+7498270	Krzysztof Penderecki, Jean-Pierre Rampal	Penderecki Gala	1995	Sony Classical [SK 66284]	CD Album,Stereo	
+1584182	Stereolab	Peng!	2008	Too Pure [PURE LP 11]	Vinyl LP,Album,Reissue	
+9127152	Radiohead	A Moon Shaped Pool	2016	XL Recordings [LLLPLLPLP01]	Vinyl LP,Album /180g + CD Album + All Media Special Edition	
+6589854	Sigur Rós	Ágætis Byrjun	2015	XL Recordings [XLLP610]; XL Recordings [XLCD610]; Krúnk [XLLP610]	Vinyl LP,Album,Reissue /180g + CD Album,Reissue	
+4455753	The Postal Service	Give Up	2013	Sub Pop [SP 1045]	Vinyl LP,Album,Reissue,Remastered + Vinyl LP,Compilation + All Media Deluxe Edition /10th Anniversary Edition	
+12483680	Spiritualized	And Nothing Hurt	2018	Fat Possum Records [FP1675-1]	Vinyl LP,Album	
+5876465	Cocteau Twins	Heaven Or Las Vegas	2014	4AD [Cad 3420]	Vinyl LP,Album,Reissue,Remastered /180 Gram	
+2256866	High Places	High Places Vs Mankind	2010	Thrill Jockey [THRILL 238]	Vinyl LP,Album	
+9061556	Pavement	Slanted And Enchanted	2015	Matador [OLE-038-0]	Vinyl LP,Album,Reissue /GZ Media, 120 Gram	
+807408	Bonnie "Prince" Billy	The Letting Go	2006	Drag City [dc420]	Vinyl LP,Album	
+1337955	The Mountain Goats	The Sunset Tree	2008	4AD [CAD 2508]	Vinyl LP,Album,Reissue	
+9013256	Nirvana	Bleach	2016	Sub Pop [SP 834]	Vinyl LP,Album,Deluxe Edition,Reissue,Remastered /180g, Gatefold	
+11913132	Liz Phair	Exile In Guyville	2018	Matador [OLE 1114-1]	Vinyl LP,Album,Reissue,Remastered	
+3550049	Antonio Vivaldi, Christophe Coin, The Academy Of Ancient Music, Christopher Hogwood	3 Cello Concertos & Sonatas	1991	L'Oiseau-Lyre [433 052-2]	CD Album	
+6690439	Béla Bartók, Norbert Moret, Anne-Sophie Mutter, Seiji Ozawa, Boston Symphony Orchestra	Violinkonzert No. 2 / En Rêve	1991	Deutsche Grammophon [431 626-2]	CD Album	
+3514431	Wolfgang Amadeus Mozart, Jenö Jandó	Piano Sonatas, Vol. 5	1991	Naxos [8.550449]	CD Album	
+11423746	El Mató a un Policía Motorizado	La Síntesis O'Konor	2017	LAPTRA [LD 1 012]	Vinyl LP,Album	
+6640044	El Mató a un Policía Motorizado	Mujeres Bellas Y Fuertes	2013	LAPTRA [L1 007]	Vinyl 7" /Fucsia	
+1959054	Billy Joel	Piano Man	1980	Columbia [PC 32544]	Vinyl LP,Album,Repress	
+7226709	Gabriel Fauré, Shlomo Mintz, Yefim Bronfman	Violin Sonatas = Violinsonaten	1987	Deutsche Grammophon [423 065-2]	CD Album	
+730516	Roger Waters	Amused To Death	1992	Columbia [CK 47127]	CD Album,Stereo	
+770157	Roger Waters	The Wall (Live In Berlin)	0	Mercury [846 611-2]	CD Album,Reissue	
+3209074	Ron Geesin, Roger Waters	Music From The Body	0	Harvest [0 77779 25482 8]; Harvest [CDP 7 92548 2]; Harvest [CZ178]	CD Album,Reissue,Stereo	
+1481254	Nodzzz	Nodzzz	2008	What's Your Rupture? [0608]	Vinyl 12",45 RPM,Album	
+2823771	Sonny And The Sunsets	Hit After Hit	2011	Fat Possum Records [FP1240-1]	Vinyl LP	
+8600167	Cornelius	Fantasma	2016	Lefse Records [LEFSE077-3]	Vinyl LP,Album,Limited Edition,Reissue,Remastered /Transparent Orange	
+3605435	Spiritualized	Sweet Heart, Sweet Light	2012	Fat Possum Records [FP1263-1]	Vinyl LP,Album,Limited Edition /White	
+6054114	Life Without Buildings	Any Other City	2014	What's Your Rupture? [WYR 70214]; What's Your Rupture? [?0214]	Vinyl LP,Album,Reissue	
+6237894	Modest Mouse	The Lonesome Crowded West	2014	Glacial Pace [GPLP009]	Vinyl LP,Album,Reissue /180g	
+8193018	Al Green	Let's Stay Together	2015	Fat Possum Records [FPH1137-1]; Hi Records [FPH1137-1]	Vinyl LP,Album,Reissue	
+9101896	Royal Headache	Royal Headache	2016	What's Your Rupture? [WYR?0212]	Vinyl LP,Album,Repress	
+3657694	EL-P	Cancer 4 Cure	2012	Fat Possum Records [FP1270-1]	Vinyl LP,Album	
+6477438	Pink Floyd	The Dark Side Of The Moon	1994	EMI United Kingdom [CDEMD 1064]; EMI United Kingdom [7243 8 29752 2 9]	CD Album,Reissue,Remastered	
+372794	Pink Floyd	The Wall	1997	Columbia [C2K 68519]	CD Album,Deluxe Edition,Reissue,Remastered	
+525917	Pink Floyd	Animals	1997	Columbia [CK 68521]	CD Album,Reissue,Remastered	
+926991	Various	Zabriskie Point (Original Motion Picture Soundtrack)	1997	TCM Turner Classic Movies Music [R2 72462]; Rhino Movie Music [R2 72462]	CD Reissue,Remastered + CD Remastered	
+2590254	Pink Floyd	Relics	1995	EMI United Kingdom [7243 8 35603 2 5]; EMI United Kingdom [CDEMD1082]	CD Compilation,Reissue,Remastered /EMI Swindon	
+9963377	Pink Floyd	A Saucerful Of Secrets	1994	Capitol Records [CDP 0777 7 46383 2 6]	CD Album,Remastered,Reissue	
+525934	Pink Floyd	The Piper At The Gates Of Dawn	1994	Capitol Records [CDP 0777 7 46384 2 5]	CD Album,Reissue,Remastered	
+787052	Pink Floyd	Ummagumma	1994	Capitol Records [CDP 0777 7 46404 2 8]	CD Album,Reissue,Remastered	
+2528053	Pink Floyd	The Division Bell	1994	Columbia [CK 64200]; Columbia [64200]	CD Album,Stereo	
+5089158	Pink Floyd	The Final Cut	1997	Columbia [CK 68517]	CD Album,Reissue,Remastered	
+528264	Galaxie 500	Copenhagen	1997	Rykodisc [RCD 10373]	CD Album	
+5180317	Pyotr Ilyich Tchaikovsky, London Symphony Orchestra, Ivo Pogorelich, Claudio Abbado	Klavierkonzert No. 1	1987	Deutsche Grammophon [415 122-2]	CD 	
+10489196	Claude Debussy, Maurice Ravel, Emerson String Quartet	String Quartets = Streichquartette = Quatuors À Cordes	1990	Deutsche Grammophon [427 320-2]	CD Album,Stereo	
+1268724	John Cage, Joëlle Léandre	The Wonderful Widow Of Eighteen Springs	1996	Montaigne [MO 782076]	CD Album	
+3150489	Philip Glass, Alfred Schnittke, Gidon Kremer, Wiener Philharmoniker, Christoph von Dohnányi	Violin Concerto / Concerto Grosso No. 5	0	Deutsche Grammophon [D 135369]; Deutsche Grammophon [D135369]; Deutsche Grammophon [437 091-2]	CD Album,Club Edition	
+1237064	Pierre Boulez, Michel Portal, Ensemble Musique Vivante, Diego Masson	Domaines	1988	harmonia mundi [HMA 190930]; harmonia mundi [190930]; harmonia mundi France [HMA 190930]; harmonia mundi France [190930]	CD Album,Reissue	
+2535382	Arnold Schoenberg, Jean Sibelius, Gabriel Fauré, Israel Philharmonic Orchestra, Zubin Mehta	Pelleas Et Mélisande	1990	Sony Classical [SK 45870]	CD Album	
+8783331	Wolfgang Amadeus Mozart, Gidon Kremer, Nikolaus Harnoncourt, Wiener Philharmoniker	Violinkonzerte Nos. 1 - 2 - 5 = Violin Concertos = Concertos Pour Violon	1987	Deutsche Grammophon [431 281-2]	CD Album,Reissue,Stereo	
+8270611	Joseph Haydn, Franz Schubert, Yevgeny Kissin	Sonata In A Major, Hob. XVI: 30 / Sonata In E-Flat Major, Hob. XVI: 52 / Sonata In A Minor, D 784 / Military March (Tausig)	1995	Sony Classical [SK 64538]; Sony Classical [SK 64 538]	CD Album	
+1037987	Joseph Haydn, Kodály Quartet	String Quartets Op. 64 - Nos. 4, 5 "The Lark" And 6	2002	Naxos [8.550674]	CD Reissue	
+11639444	Joseph Haydn, Carmina Quartet	Haydn: String Quartets Op. 76 Nos. 4-6	1995	Denon [CO-78963]	CD Album	
+1129639	Gustav Mahler, Chicago Symphony Orchestra, Claudio Abbado	Symphonie No. 1	0	Deutsche Grammophon [400 033-2]	CD Album,Reissue,Repress /Polygram • 2nd pressing	
+1979685	Gustav Mahler, Concertgebouworkest, Leonard Bernstein, Helmut Wittek	Symphonie No. 4	1988	Deutsche Grammophon [423 607-2]	CD 	
+7449010	Frank Zappa	Hot Rats	1995	Rykodisc [RCD 10508]	CD Album,Reissue,Remastered	
+3758037	La Máquina De Hacer Pájaros	La Máquina De Hacer Pájaros	1997	Microfon [2-484670]; Sony Music [2-484670]	CD Album,Reissue,Remastered	
+9108986	Portishead	Dummy	1994	Go! Beat [828 522-2]	CD Album	
+2529607	Frank Zappa	Shut Up 'n Play Yer Guitar	0	Rykodisc [RCD 10533/34/35]	CD Album,Reissue,Remastered + Box Set 	
+5310142	Pierre Boulez, Frank Zappa	The Perfect Stranger	1995	Rykodisc [RCD 10542]	CD Album,Reissue,Remastered /Americ Disc Pressing	
+4486554	Frank Zappa	Lumpy Gravy	1995	Rykodisc [RCD 10504]	CD Album,Reissue,Remastered	
+6052342	Frank Zappa	Waka / Jawaka	1995	Rykodisc [RCD 10516]	CD Album,Reissue,Remastered	
+7093109	Frank Zappa	Chunga's Revenge	1995	Rykodisc [RCD 10511]	CD Album,Reissue,Remastered /Disctronics S Pressing	
+495114	Frank Zappa, The Mothers	Burnt Weeny Sandwich	1995	Rykodisc [RCD 10509]	CD Album,Reissue,Remastered	
+7145470	Frank Zappa	Mystery Disc	0	Rykodisc [RCD 10580]	CD Album,Compilation,Reissue	
+4991224	Portishead	Portishead	1997	Go! Beat [P2-39189]; London Records [P2-39189]	CD Album,Club Edition	
+3206261	La Máquina De Hacer Pájaros	Películas	1991	Microfon [C-90]; Microfon [C 90]	CD Album,Reissue	
+3908703	Serú Girán	Peperina	1994	Interdisc (5) [522527-2]; Interdisc (5) [522 527-2]	CD Album,Reissue	
+8772041	Sui Generis (4)	Adios Sui Géneris, Volumen II	1996	Sony Music [2-478856]; Microfon [2-478856]	CD Reissue,Remastered,Album	
+8371485	Sui Generis (4)	Pequeñas Anecdotas Sobre Las Instituciones	1996	Microfon [2-478860]	CD Album,Misprint,Reissue,Remastered	
+10720411	Björk	Debut	0	Mother Records [521 323-2]	CD Album /Arvato Pressing	
+34813	Björk	Selmasongs	2000	Polydor [549 204-2]	CD Album /PMDC UK Pressing	
+828336	Björk	Vespertine	2001	Polydor [589001-2]	CD Album	
+3128498	Blur	Think Tank	2003	Parlophone [07243 5 83434 2 7]; EMI [07243 5 83434 2 7]	CD Album,Copy Protected	
+530792	Radiohead	Kid A	2000	Parlophone [7243 5 27753 2 3]; Parlophone [527 7532]	CD Album	
+4331747	My Bloody Valentine	m b v	2013	MBV Records [mbv lp 01]	Vinyl LP,Album /Gatefold, 180 Gram + CD Album + All Media Limited Edition	
+12817648	Wolfgang Amadeus Mozart, Takács Quartet	6 String Quartets	1991	Hungaroton [HCD 12983-85]	CD 	
+8791644	Ludwig van Beethoven, Anne-Sophie Mutter, Bruno Giuranna, Mstislav Rostropovich	Die Streichtrios = The String Trios = Les Trios Pour Cordes	0	Deutsche Grammophon [D 225023]	CD Album,Club Edition,Stereo	
+9917453	The Books	The Lemon Of Pink	2017	Temporary Residence Limited [TRR181 LP]	Vinyl LP,Album,Reissue,Remastered	
+6676134	Tobias Jesso Jr.	Goon	2015	True Panther Sounds [TRUE-099-1]	Vinyl LP,Album	
+3703910	Cat Power	The Greatest	2012	Matador [OLE-743-0]	Vinyl LP,Album,Reissue /120 gram	
+4785387	Waxahatchee	Cerulean Salt	2013	Don Giovanni Records [DG-62]	Vinyl LP,Album	
+1004363	Andrew Bird	Armchair Apocrypha	0	Fat Possum Records [FP1058-1]	Vinyl LP,Album,Reissue /180g, Gatefold	
+6963377	Dinosaur Jr.	Beyond	2015	Fat Possum Records [FP1081-1]	Vinyl LP,Album,Reissue	
+5612436	Cannonball Adderley	Somethin' Else	2014	Blue Note [B0020156-01]; UMe [B0020156-01]; Blue Note [1595]; Blue Note [BLP 1595]	Vinyl LP,Album,Reissue,Remastered,Mono /CB/BG Cut	
+11180649	Brian Eno	Here Come The Warm Jets	2017	Virgin EMI Records [ENOLP1]; UMC [00602557703870]	Vinyl LP,Album,Reissue,Remastered /180g	
+1307898	Nina Simone	It Is Finished	2002	RCA [APL1-0241]	Vinyl LP,Album,Reissue	
+1497118	Charles Mingus	Mingus Ah Um	2008	Columbia [88697 33568 1]; Legacy [88697 33568 1]	Vinyl LP,Album,Reissue,Stereo /180 Gram	
+2226368	Duke Ellington	This Is Duke Ellington	1971	RCA Victor [VPM-6042]	Vinyl LP,Compilation,Mono /Orange Labels	
+11516685	Frank Sinatra	The Main Event (Live)	1974	Reprise Records [WEA-10537]	Vinyl LP,Album	
+3192977	Frank Sinatra	This Is Sinatra!	1957	Capitol Records [T768]; Capitol Records [T-768]	Vinyl LP,Album,Compilation,Repress,Mono /Turquoise Labels, Scranton Pressing	
+1692931	Vinicius De Moraes	Testamento...	1980	RGE [303.0070]	Vinyl LP,Compilation,Stereo	
+9764939	Sérgio Mendes & Brasil '77	País Tropical	1971	A&M Records [ECI-68]	Vinyl LP,Album	
+2623620	Lo Borges	Nuvem Cigana	1982	EMI [31C 064 422898]	Vinyl LP,Album	
+4375822	Raul Seixas	Abre-te Sésamo	1984	Harmony (4) [141010]; Harmony (4) [141.010]	Vinyl LP,Album,Reissue	
+2714248	Beto Guedes	Lumiar	1983	EMI [31C 064 422931]	Vinyl LP,Compilation	
+1439182	Milton Nascimento	Sentinela	1980	Ariola [201 610]	Vinyl LP,Album	
+2382232	Milton Nascimento	Encontros E Despedidas	1985	Barclay [827.638-1]; Barclay [827 638-1]	Vinyl LP,Album	
+2425772	Tim Maia	O Descobridor Dos Sete Mares	1983	Lança [812.714-1/0]	Vinyl LP,Album	
+12192681	Bob Marley & The Wailers	Uprising	1980	Island Records [202 462]; Island Records [202 462-320]; Tuff Gong [202 462]	Vinyl LP,Album	
+2321977	Bob Marley & The Wailers	Talkin' Blues	1991	Tuff Gong [TGLLP 12-848243-1]; Island Records [TGLLP 12-848243-1]	Vinyl LP,Album	
+1189641	The Staple Singers	Turning Point	1984	Epic [EPC 26212]; Private I Records [EPC 26212]	Vinyl LP,Album,Stereo	
+10032699	Gloria Gaynor	Experience Gloria Gaynor	1976	MGM Records [2315344]	Vinyl LP,Album	
+2381320	Diana Ross	Ross	1983	RCA [AFL1-4677]	Vinyl LP,Album	
+8236082	Diana Ross	Diana	1980	Motown [M8-936M1]	Vinyl LP,Album /Gatefold	
+9898299	Diana Ross, Marvin Gaye	Diana & Marvin	1973	Tamla Motown [MWS-4103]	Vinyl LP,Album	
+658584	Bonnie Pointer	Bonnie Pointer	1979	Motown [M7-911R1]	Vinyl LP,Album,Repress	
+547818	Kathy Sledge	Take Me Back To Love Again	1992	Epic [49 74212]	Vinyl 12",33 ⅓ RPM,Stereo	
+103546	Sylvester	Sell My Soul	1980	Fantasy Honey Records [F-9601]	Vinyl LP,Album,Stereo /Santa Maria Pressing	
+11429200	Skyy	Skyy Line	1982	FM (5) [LP 2117]	Vinyl LP,Album	
+216384	Chic	Good Times	1979	Atlantic [DK 4801]	Vinyl 12",33 ⅓ RPM,Stereo /SP - Specialty Pressing	
+777530	Tomorrow's Edition	U Turn Me On	1981	Atlantic [DM 4825]; RFC Records [DM 4825]	Vinyl 12",33 ⅓ RPM	
+80266	Gwen Guthrie	Ain't Nothin' Goin' On But The Rent	1986	Polydor [885-106-1]	Vinyl 12",33 ⅓ RPM,Single,Stereo /53	
+6797383	Slave	The Hardness Of The World	1977	Cotillion [SD 5201]	Vinyl LP,Album /PRCW	
+9650614	Teena Marie	Irons In The Fire	1980	Gordy [G8-997M1]	Vinyl LP,Album	
+931819	Kleeer	Get Ready	1982	Atlantic [80038-1]	Vinyl LP,Album /AR - Allied Pressing	
+346110	Cerrone	Cerrone V - Angelina	1979	Atlantic [SD 19250]	Vinyl LP,Album /Presswell Pressing	
+5517371	Cameo	Knights Of The Sound Table	1981	Chocolate City [CCLP 2019]	Vinyl LP,Album /18 - Presswell Pressing	
+12313940	Heatwave	Central Heating	1978	Epic [19141]	Vinyl LP,Album,Stereo	
+6636773	Donna Summer	She Works Hard For The Money	1983	Mercury [812 265-1]; Mercury [412-812 265 M-1]; Mercury [422-812-265-1 M-1]	Vinyl LP,Album,Stereo /Hauppauge Pressing	
+7864732	James Brown	Hell Vol. 1	1975	Polydor [2391 171]	Vinyl LP,Album	
+576852	Gregg Diamond, Bionic Boogie	Hot Butterfly	1978	Polydor [PD-1-6162]; Polydor [2391 373]	Vinyl LP,Album /Misprint	
+622491	Various	Disco Boogie	1977	Salsoul Records [2SS 0101]; Salsoul Records [2SS-0101]	Vinyl LP,Mixed,Stereo	
+223419	Stevie Wonder	Innervisions	1973	Tamla [T 326L]	Vinyl LP,Album,Stereo /Superior Pressing, Gatefold	
+7200551	KC & The Sunshine Band	Part 3	1976	T.K. Records [605]; T.K. Records [T.K. 605]	Vinyl LP,Album /Gatefold	
+1650760	Kool & The Gang	Everybody's Dancin'	1978	De-Lite Records [DSR-9509]	Vinyl LP,Album /SP Pressing	
+11848123	Kool & The Gang	As One	1982	Top Hits [TH 1195]; De-Lite Records [6399 377]	Vinyl LP,Album	
+8723785	Kool & The Gang	Celebrate!	1980	Top Hits [TH 1053]	Vinyl LP,Album	
+525398	Barry White, Love Unlimited, Love Unlimited Orchestra	Together Brothers (Original Motion Picture Soundtrack)	1974	20th Century Records [ST-101]	Vinyl LP,Album /Pitman Pressing	
+11041410	Barry White	Just Another Way To Say I Love You	1975	Philips [6370222]	Vinyl LP,Album,Stereo	
+7981056	Aretha Franklin	Get It Right	1983	Arista [AL 8-8019]	Vinyl LP,Album	
+3193630	Chic	Risqué	1979	Atlantic [23(7031)00162]	Vinyl LP,Album	
+1316818	Sly & The Family Stone	There's A Riot Goin' On	0	Sundazed Music [LP 5147]; Epic [P712477]	Vinyl LP,Album,Reissue /Gatefold	
+105143	Rufus & Chaka Khan	Masterjam	1979	MCA Records [MCA-5103]	Vinyl LP,Album,Stereo /Pinckneyville Pressing	
+4191138	Tata Vega	Try My Love	1978	Tamla [T7-360R1]	Vinyl LP,Album	
+8672253	Giorgio Moroder	E=MC²	1979	Casablanca [NBLP 7169]	Vinyl LP,Album /73 (Terre Haute Pressing)	
+8397743	Gwen McCrae	On My Way	1982	Atlantic [80019-1]	Vinyl LP,Album,Stereo /AR - Allied Pressing	
+1157578	Heaven 17	The Luxury Gap	1983	Arista [AL 8-8020]; Virgin [AL 8-8020]; Arista [AL8 8020]; Virgin [AL8 8020]	Vinyl LP,Album /Indianapolis Pressing	
+2275343	Various	Banded Together	1979	Epic [JE 36177]; Epic [PE 36177]; Epic [36177]	Vinyl LP,Compilation,Stereo	
+11860475	The Mekons	Where Were You / I'll Have To Dance Then (On My Own)	2018	Superior Viaduct [SV149]	Vinyl 7",45 RPM,Single,Limited Edition,Reissue /Yellow Translucent	
+8689731	Suicide	Suicide	2016	Superior Viaduct [SV109]	Vinyl LP,Album,Reissue	
+8949164	Howlin' Wolf	His Greatest Sides, Volume One	2016	Jackpot Records (3) [JPR032]	Vinyl LP,Compilation,Limited Edition,Reissue /Orange	
+12059841	Wipers	Youth Of America	2015	Jackpot Records (3) [JPR 82802]; Jackpot Records (3) [J.P.R. 82802]	Vinyl LP,Album,Limited Edition,Reissue,Remastered,Stereo	
+11958449	Spacemen 3	Playing With Fire	2018	Superior Viaduct [SV151]	Vinyl LP,Album,Reissue	
+8919955	Etta James	At Last!	2016	Jackpot Records (3) [JPR-037]; Universal Music Special Markets [B0024344-01]	Vinyl LP,Album,Limited Edition,Reissue /Purple Marble	
+11958450	Spacemen 3	Recurring	2018	Superior Viaduct [SV152]	Vinyl LP,Album,Reissue	
+6675112	Charles Mingus	The Black Saint And The Sinner Lady	2015	Superior Viaduct [SV065]; Universal Music Special Markets [B0021507-01]	Vinyl LP,Album,Reissue,Remastered /Gatefold	
+11732251	Kurt Vile	Smoke Ring For My Halo	2017	Matador [OLE-938-1]	Vinyl LP,Album,Reissue	
+244521	Arthur Russell	Calling Out Of Context	2004	Audika [AU-1001-1]	Vinyl LP,Compilation,Limited Edition	
+5746111	Sonic Youth	Daydream Nation	2014	Goofin' Records [goo-017]	Vinyl LP,Album,Reissue,Remastered,Repress,Stereo	
+7063799	Soda Stereo	Nada Personal	2015	Sony Music [8883790871]; Discos CBS [8883790871]	Vinyl LP,Album,Reissue /180 gram	
+7325939	Patti Smith	Horses	2015	Arista [88875111731]; Legacy [88875111731]; Sony Music [88875111731]	Vinyl LP,Album,Reissue,Stereo /180 gram	
+6479714	Guided By Voices	Bee Thousand	2015	Scat Records (2) [SCAT35]	Vinyl LP,Album,Reissue	
+9740105	Miles Davis	Birth Of The Cool	2017	Jazz Images [37043]	Vinyl LP,Album,Compilation,Deluxe Edition,Limited Edition,Reissue /180g, Gatefold	
+8796680	Prefab Sprout	Steve McQueen	2016	Kitchenware Records [88875194581]; Sony Music [88875194581]; Legacy [88875194581]	Vinyl LP,Album,Reissue,Stereo	
+418061	The Beatles	1967-1970	0	Apple Records [0777 7 97039 2 0]; Apple Records [CDPCSP 718]; Apple Records [CDS 7 97039 2]	CD Compilation,Reissue,Remastered	
+11663459	Mano Negra	King Of Bongo	2018	Because Music [BEC5543321]	Vinyl LP,Album /Gatefold + CD Album + All Media Album,Reissue	
+11825968	Wye Oak	The Louder I Call, The Faster It Runs	2018	Merge Records [MRG615]	Vinyl LP,Album	
+7365304	Pavement	Brighten The Corners	2015	Matador [OLE-197-0]; Matador [ole 197-1]	Vinyl LP,Album,Reissue,Remastered	
+11028998	Grandaddy	Under The Western Freeway 20th Anniversary Edition	2017	Friendship Fever [FVRLP012]	Vinyl LP,Album,Reissue /Yellow + Vinyl LP /Blue	
+3019264	Archers Of Loaf	Icky Mettle	2011	Merge Records [MRG415]	Vinyl LP,Reissue,Album,Limited Edition,Remastered /Blue	
+9438479	Massive Attack	Protection	2016	Circa [5700962]; Circa [00602557009620]; Wild Bunch Records [5700962]; Wild Bunch Records [00602557009620]	Vinyl LP,Album,Reissue,Stereo /180g	
+2050551	The Hidden Cameras	In The NA	2009	Arts & Crafts International [ACX035]	Vinyl 12",Limited Edition	
+9024486	The Dave Brubeck Quartet, Gerry Mulligan, Alan Dawson, Jack Six	The Last Set At Newport	1975	Atlantic [SD 1607]	Vinyl LP,Album,Repress,Stereo /Presswell 	
+4191826	Gerry Mulligan Quartet	What Is There To Say?	1959	Columbia [CL 1307]	Vinyl LP,Album,Mono	
+1955752	Timber Timbre	Timber Timbre	2009	Arts & Crafts [A&C045]; Out Of This Spark [A&C045]	Vinyl LP,Album /180 Gram	
+2844420	Joni Mitchell	Court And Spark	0	Asylum Records [7ES 1001]	Vinyl LP,Album,Reissue /Gatefold	
+3547551	CFCF	Exercises	2012	Paper Bag Records [PAPER063LP]; Paper Bag Records [PAPER063]	Vinyl 12" + CD  + All Media Limited Edition,EP	
+1808934	Mighty Sparrow	25th Anniversary (1956-1980)	1979	Jet-Age Furniture Ltd. [JAF 001]	Vinyl LP,Compilation	
+6091541	The New Pornographers	Challengers	2014	Matador [OLE 770 1]; Matador [OLE 770-1]; Matador [OLE-770-1]	Vinyl LP,Album,Reissue /150g	
+3215115	Johnny Cash	Blood, Sweat And Tears	1963	Columbia [CL 1930]	Vinyl LP,Album,Mono	
+1393988	Tom Verlaine	Cover	1984	Warner Bros. Records [1-25144]; Warner Bros. Records [9 25144-1]	Vinyl LP,Album /Allied Pressing	
+10568968	Stars	Set Yourself On Fire	2017	Arts & Crafts International [A&C009]	Vinyl LP,Album,Reissue	
+12044974	Tracyanne & Danny	Tracyanne & Danny	2018	Merge Records [MRG627]	Vinyl LP,Album	
+9149885	BadBadNotGood	IV	2016	Arts & Crafts [A&C122]	Vinyl LP,Album	
+1245300	Broken Social Scene, Kevin Drew	Backed Out On The...	2007	Arts & Crafts International [DPRO-027]	Vinyl 7",Single,45 RPM	
+1245302	Broken Social Scene, Kevin Drew	Tbtf	2007	Arts & Crafts [DPRO-026]	Vinyl Single,7",45 RPM /White	
+9955268	Jacques Greene	Feel Infinite	2017	LuckyMe [LM041LP]	Vinyl LP,Album	
+8888058	Guru	Jazzmatazz (Volume 1)	2016	Virgin [B0024953-01]	Vinyl LP,Album,Reissue,Stereo	
+11357398	Tom Waits	Swordfishtrombones	0	Island Records [0042284246910]	Vinyl LP,Album,Reissue	
+4939655	Antonio Vivaldi, The Academy Of Ancient Music, Christopher Hogwood, Alison Bury, Catherine Mackintosh, Christopher Hirons, John Holloway	Le Quattro Stagioni = The Four Seasons = Die Vier Jahreszeiten = Les Quatre Saisons	1984	L'Oiseau-Lyre [410 126-2]; L'Oiseau-Lyre [410 126-2 OH]	CD Album,Stereo	
+9742806	BadBadNotGood	III	2014	Arts & Crafts [A&C101]	Vinyl LP,Album	
+2083808	King Crimson	In The Court Of The Crimson King	1989	EG [EGCD 1]	CD Album,Reissue,Remastered	
+6655456	Sigur Rós	Von	2015	XL Recordings [XLLP609]	Vinyl LP,Album,Reissue /180g + CD Album,Reissue	
+3629544	Sigur Rós	Valtari	2012	Krúnk [XL LP 570]; XL Recordings [XL LP 570]	Vinyl LP,Album,Special Cut	
+5759979	Sex Pistols	Never Mind The Bollocks, Here's The Sex Pistols	2014	Universal Music Group International [SexPisLP77]; Universal Music Group International [00602537795635]	Vinyl LP,Album,Reissue,Remastered,Stereo /180g	
+433983	The Beatles	Magical Mystery Tour	1976	Parlophone [PCTC 255]; Parlophone [0C 066 - 06 243]	Vinyl LP,Compilation,Reissue,Stereo	
+1192549	Brian Eno	Discreet Music	1982	Editions EG [25MM 0158]; Polydor [25MM 0158]	Vinyl LP,Album,Reissue	
+1158130	Mott The Hoople	All The Young Dudes	1972	Columbia [KC 31750]	Vinyl LP,Album,Stereo /Pitman Pressing	
+1868238	Mott The Hoople	The Hoople	1974	Columbia [PC 32871]	Vinyl LP,Album,Stereo /TX P Pitman Pressing	
+5529111	Los Abuelos De La Nada	Mil Horas	1988	Codiscos [26600617]; Internacional [26600617]	Vinyl LP,Compilation	
+3082698	Los Prisioneros	Los Prisioneros	1988	EMI [111160]	Vinyl LP,Compilation	
+4220481	Enanitos Verdes	Habitaciones Extrañas	1987	CBS [142128]	Vinyl LP,Album	
+205812	Howard Jones	One To One	1986	Elektra [9 60499-1]	Vinyl LP,Album	
+2529888	Sufjan Stevens	The Age Of Adz	2010	Asthmatic Kitty Records [AKR077]	Vinyl LP,Album /180 Gram	
+6688595	Spiritualized	Songs In A&E	2014	BMG [BMG 14044V]	Vinyl LP,Album,Limited Edition,Reissue /White	
+5833085	A Sunny Day In Glasgow	Sea When Absent	2014	Lefse Records [LEFSE 065-1]	Vinyl LP,Album	
+10808661	The Afghan Whigs	Congregation	2017	Sub Pop [SP 130]	Vinyl 12",45 RPM,Album,Limited Edition,Reissue /Red Transparent with White Swirl, 180 Gram	
+2276033	Broken Social Scene	Forgiveness Rock Record	2010	Arts & Crafts [A&C054]	Vinyl LP,Album /180 Gram	
+7349714	Camera Obscura	Desire Lines	2013	4AD [CAD3314]	Vinyl LP,Album	
+10916285	Peaches	The Teaches Of Peaches	2011	XL Recordings [XLLP 163]	Vinyl LP,Album,Reissue	
+3909105	Aphex Twin	...I Care Because You Do	2012	1972 [if12]	Vinyl LP,Album,Reissue,Stereo	
+8550328	Various	Cumbias, Cumbias, Cumbias	0	Discos Fuentes [300349]; Discos Fuentes [LP 200349]	Vinyl LP,Compilation,Stereo	
+3445112	Cnnr, No Regular Play	Cnnr / No Regular Play	2012	Cut Mistake Music [CMM0001]	Vinyl 12",33 ⅓ RPM,EP	
+5115682	Goitia Deitz	Dream Meridian	2013	Cut Mistake Music [cmm0011]	Vinyl 12",33 ⅓ RPM,EP	
+1414462	Beck	Modern Guilt	2008	DGC [B0011630-01]; DGC [B0011630-01NS01]	Vinyl LP,Album	
+9872751	Fugazi	Repeater	0	Dischord Records [DISCHORD 44]; Dischord Records [DIS44]	Vinyl LP,Album,Reissue,Remastered,Repress	
+6855605	Hector Lavoe	Strikes Back	1988	FM (5) [FMLP(11)2371]	Vinyl LP,Album	
+6024447	M83	Dead Cities, Red Seas & Lost Ghosts	2014	Mute [9545-1 M83-2LP]	Vinyl LP,Album,Reissue	
+4828949	Brian Eno, David Byrne	My Life In The Bush Of Ghosts	1981	Sire [SRK 6093]	Vinyl LP,Album /Winchester Pressing	
+3156767	The Jacksons	Live	1981	Epic [EG 37545]	Vinyl LP,Album,Reissue,Stereo /gatefold	
+6127438	Grace Jones	Nightclubbing	0	Island Records [ISM 9624]	Vinyl LP,Album,Reissue	
+7790148	Michael Jackson	Thriller	1984	Epic [COL 19352]	Vinyl LP,Album,Reissue,Stereo	
+11127922	The Clash	Combat Rock	0	Epic [FE 37689]; Epic [FMLN 2]	Vinyl LP,Album,Reissue,Repress,Stereo /Terre Haute Press, Epic Labels, No Commercial	
+395609	Go-Go's	Beauty And The Beat	1981	I.R.S. Records [SP 70021]	Vinyl LP,Album,Stereo /Electrosound Pressing	
+2283295	Michael Jackson	Bad	1987	Epic [19428]	Vinyl LP,Album	
+2282571	Michael Jackson	Dangerous	1991	Epic [EP2S465802]	Vinyl LP,Album	
+5030152	Michael Jackson	Off The Wall	1979	Epic [19212]	Vinyl LP,Album	
+1363127	UB40	Dance With The Devil / Red Red Wine	1988	A&M Records [SP-12289]	Vinyl 12",45 RPM,Promo,Stereo	
+4834100	Larabell	Stop (When You Do What You Do)	1987	Sonografica [600.014-M]	Vinyl 12",45 RPM	
+5890786	The Clean	Anthology	2014	Merge Records [MRG220]	Vinyl LP,Compilation + Box Set 	
+10086422	The National	High Violet	0	4AD [CAD 3X03]	Vinyl LP,Album,Repress /180g, GZ Digital Media Pressing	
+12894350	Markus Klinko	French Impressions	1990	Audiofon (3) [CD 72036]	CD Album	
+4133559	FaltyDL	Straight & Arrow	2012	Ninja Tune [ZEN7337]	Vinyl 7",33 ⅓ RPM,45 RPM	
+5188918	The Velvet Underground	Foggy Notion	2011	Sundazed Music [S 227]	Vinyl 7",45 RPM,Record Store Day,Single,Limited Edition,Mono /Clear Yellow [Gold]	
+1678734	The Thermals	Now We Can See	2009	Kill Rock Stars [KRS 505]	Vinyl 7",45 RPM,Single /White	
+5669529	The Pains Of Being Pure At Heart	Simple And Sure	2014	Slumberland Records [SLR 205]	Vinyl 7",45 RPM,Single /Green Opaque	
+13966541	Arctic Monkeys	Fluorescent Adolescent	2019	Domino [RUG261]	Vinyl 7",45 RPM,Single,Reissue	
+3044583	Arctic Monkeys	The Hellcat Spangled Shalalala	2011	Domino [RUG422]; Domino [DNO309]	Vinyl 7",45 RPM,Single	
+3989865	Hospitality	The Drift / Monkey	2012	Merge Records [MRG461]	Vinyl 7",45 RPM,Single	
+7819746	Mudhoney	Touch Me I'm Sick b/w Sweet Young Thing Ain't Sweet No More	2006	Sub Pop [SP18]	Vinyl 7",45 RPM,Single,Reissue /Third Edition	
+12479918	Fucked Up	Raise Your Voice Joyce	2018	Merge Records [MRG662]	Vinyl 7",45 RPM,Single	
+775111	Red Red Meat	There's A Star Above The Manger Tonight	1997	Sub Pop [SP 376]	Vinyl 7",45 RPM	
+7498214	Built To Spill	There's Nothing Wrong With Love	2015	Up Records (5) [UP 006]	Vinyl LP,Album,Reissue	
+6148737	Caribou	Our Love	2014	Merge Records [MRG488]	Vinyl LP,Album /180g	
+14853317	Caribou	Suddenly	2020	Merge Records [MRG708]	Vinyl LP,Album	
+1834681	Dirty Projectors	Bitte Orca	2009	Domino [DNO217LP]	Vinyl LP,Album /180g	
+484026	The Shins	Chutes Too Narrow	2005	Sub Pop [SP 625]	Vinyl LP,Album,Repress /Gatefold	
+8312002	Burial	Untrue	2016	Hyperdub [HDBLP002]	Vinyl 12",33 ⅓ RPM,Album,Reissue /180 gr	
+9436179	Beck	Odelay	2016	DGC [B0025124-01]; UMe [B0025124-01]	Vinyl LP,Album,Reissue	
+6682107	Nick Cave & The Bad Seeds	Tender Prey	2015	Mute [LPSEEDS5]; BMG [BMG14008V]	Vinyl LP,Album,Reissue,Remastered /180 g	
+9444150	Beck	Guero	2016	Interscope Records [B0025356-01]	Vinyl LP,Album,Reissue /Gatefold	
+9018119	The Cure	Faith	2016	Fiction Records [R1 60783]; Rhino Vinyl [R1 60783]	Vinyl LP,Album,Reissue,Remastered /180 g	
+2217791	Various	Next Stop... Soweto (Township Sounds From The Golden Age Of Mbaqanga)	2016	Strut [STRUT054LP]	Vinyl LP,Compilation,Reissue	
+400097	The Shins	Oh, Inverted World	2005	Sub Pop [SP 550]	Vinyl LP,Album,Repress	
+13494298	Weyes Blood	Titanic Rising	2019	Sub Pop [SP 1232]	Vinyl LP,Album	
+13574484	Stereolab	Mars Audiac Quintet	2019	Duophonic Ultra High Frequency Disks [D-UHF-D05RC]; Warp Records [D-UHF-D05RC]	Vinyl LP,Album,Reissue,Remastered + Vinyl LP + All Media Limited Edition,Numbered /Clear, Expanded Edition	
+14469026	Stereolab	Sound-Dust	2019	Warp Records [D-UHF-D27R]; Duophonic Ultra High Frequency Disks [D-UHF-D27R]	Vinyl LP,Album,Reissue,Remastered + Vinyl LP,Single Sided,Etched + All Media Limited Edition /Expanded Edition	
+6536984	John Coltrane	Giant Steps	2014	Atlantic [1311]; Atlantic [SD-1311]; Atlantic [SD 1311]; Atlantic [8122787061]	Vinyl LP,Album,Reissue,Stereo	
+15044955	Television Personalities	...And Don't The Kids Just Love It	2016	Fire Records [FIRELP289]	Vinyl LP,Album,Reissue /Red	
+10727416	Jon Hopkins	Immunity	2016	Domino [WIGLP298]	Vinyl LP,Album,Reissue /180g	
+11102318	Orchestra Les Mangelepa	Last Band Standing	2017	Strut [STRUT 159LP]	Vinyl LP,Album	
+4970787	DARKSIDE (22)	Psychic	2013	Matador [OLE-1035-1]; Other People [OP003]	Vinyl 12",45 RPM,Album	
+4392123	Lower Dens	Twin Hand Movement	2012	Ribbon Music [RBN017LP]	Vinyl LP,Album,Reissue	
+3729969	Delicate Steve	Positive Force	2012	Luaka Bop [6 80899 0081-1-2]	Vinyl LP	
+14269956	Floating Points	Crush	2019	Ninja Tune [ZEN259Y]; Ninja Tune [ZEN259]	Vinyl LP,Album /Indie Exclusive	
+12999265	Jorge Ben Trio	Amor De Carnaval	2018	Vinyl Lovers (3) [6785501]	Vinyl LP,Limited Edition,Stereo /180 Gram	
+15669264	Fiona Apple	Fetch The Bolt Cutters	2020	Epic [19439774031]; Clean Slate [19439774031]; Sony Music [19439774031]	Vinyl LP,Album /180 Gram	
+7868073	The Miles Davis Quintet	Steamin' With The Miles Davis Quintet	2015	Original Jazz Classics [OJC-391]; Prestige [P-7200]	Vinyl LP,Album,Reissue,Remastered,Repress,Mono /140g	
+9810328	David Bowie	Station To Station	2017	Parlophone [0190295990282]; Parlophone [DB 74766]	Vinyl LP,Album,Reissue,Remastered,Stereo /180g	
+4759933	The Rolling Stones	Goats Head Soup	1973	Rolling Stones Records [COC 59101]	Vinyl LP,Album /CTH - Terre Haute Pressing, Gatefold	
+13702739	Kendrick Lamar	Good Kid, M.A.A.D City	2019	Top Dawg Entertainment [B0017695-01]; Aftermath Entertainment [B0017695-01]; Interscope Records [B0017695-01]	Vinyl LP,Album,Deluxe Edition,Limited Edition,Reissue /Clear, Gatefold	
+4424816	Gerry Mulligan	Butterfly With Hiccups	1964	Limelight [LM 82004]	Vinyl LP,Album,Mono /Gatefold	
+11161888	Brian Eno	Before And After Science	2017	Astralwerks [2557951660]	Vinyl LP,Album,Reissue,Remastered	
+13234691	Neil Young, Crazy Horse	Rust Never Sleeps	1979	Reprise Records [HS 2295]	Vinyl LP,Album,Stereo /Winchester Press	
+1818606	Dirty Looks	Dirty Looks	1980	Stiff-Epic [JE 36434]	Vinyl LP,Album	
+10673613	Paul Simon	There Goes Rhymin' Simon	1973	Columbia [KC 32280]	Vinyl LP,Album,Stereo /Santa Maria Pressing, Gatefold	
+9524831	David Bowie	Let's Dance	1983	EMI America [SO-517093]	Vinyl LP,Album,Club Edition,Stereo /Carrollton Pressing	
+15895363	PJ Harvey	To Bring You My Love	2020	Island Records [0896473]; Island Records [00602508964732]	Vinyl LP,Album,Reissue /180g	
+16079604	Invisible (9)	El Jardín De Los Presentes	2017	Sony Music [88883794711]	Vinyl LP,Album,Reissue,Stereo	
+7624785	Invisible (9)	Invisible	1997	Microfon [2-484728]; Sony Music [2-484728]	CD Album,Reissue,Remastered	
+3755773	Pescado Rabioso	Artaud	1996	Microfon [2-478896]; Sony Music [2-478896]	CD Album,Reissue,Remastered	
+3638327	Pescado Rabioso	Desatormentándonos	1996	Microfon [2-478891]; Sony Music [2-478891]	CD Album,Remastered,Reissue	
+979030	King Crimson	Discipline	1981	EG [2302 112]; Polydor [2302 112]	Vinyl LP,Album,Stereo	
+10307778	King Crimson	In The Wake Of Poseidon	0	EG [EGCD 2]	CD Album,Remastered,Repress	
+2008385	King Crimson	Larks' Tongues In Aspic	1989	EG [EGCD 7]	CD Album,Reissue,Remastered	
+2083820	King Crimson	Lizard	0	EG [EGCD 4]	CD Album,Reissue,Remastered,Repress	
+10424559	King Crimson	Red	0	EG [EGCD 15]	CD Album,Reissue,Remastered,Stereo	
+4335389	King Crimson	THRAK	1995	Discipline Global Mobile [KCCDY 1]; Discipline Global Mobile [7243 8 40313 2 9]; Virgin [KCCDY 1]; Virgin [7243 8 40313 2 9]	CD Album	
+2659522	ProjeKct Two	Space Groove	1998	Discipline Global Mobile [DGM9801]	CD Enhanced + CD  + All Media Album	
+1200145	King Crimson	The ConstruKction Of Light	2000	Discipline Global Mobile [KCCDX2]; Virgin [7243 8 49261 20]	CD Album,Stereo	
+11159355	Brian Eno	Taking Tiger Mountain (By Strategy)	2017	Astralwerks [2557951691]	Vinyl LP,Album,Reissue,Remastered,Special Cut /Gatefold	
+14889106	Charly Garcia	Clics Modernos	2020	Universal Music Group [7798790]	Vinyl LP,Album,Reissue,Remastered,Stereo	
+10520722	Babasonicos	Jessico	2017	Discos PopArt [8898 540553 1]; Sony Music [8898 540553 1]	Vinyl LP,Album,Reissue	
+12009384	Parquet Courts	Wide Awake!	2018	Rough Trade [RT0001LP]	Vinyl LP,Album	
+6491166	Neil Young, Crazy Horse	Everybody Knows This Is Nowhere	1978	Reprise Records [MSK 2282]	Vinyl LP,Album,Reissue /Winchester Pressing	
+4269819	Neil Young	After The Gold Rush	1970	Reprise Records [RS 6383]	Vinyl LP,Album /Pitman Pressing, Gatefold, Re2	
+6779814	Gong, Daevid Allen	Continental Circus	1972	Philips [6332 033]	Vinyl LP,Album	
+980950	Gong	Expresso	1977	Virgin [PZ 34428]; Virgin [34428]	Vinyl LP,Album /Pitman Pressing	
+797883	Gong	You	1974	Virgin [V 2019]	Vinyl LP,Album	
+1040850	Elvis Costello & The Attractions	Get Happy!!	1980	Columbia [JC 36347]	Vinyl LP,Album,Stereo	
+16191633	Rap Bang Club	Represen'	2020	Niño Lobo [NL VL002]	Vinyl 12",33 ⅓ RPM,Album,Special Edition,Stereo	
+14322358	Mtume	Juicy Fruit	1983	Epic [FE 38588]	Vinyl LP,Album,Stereo /Carrollton Pressing	
+16219062	Misfits	Misfits	2020	Plan 9 [PL9-09]; Caroline Records [PL9-09]	Vinyl LP,Compilation,Reissue,Repress /GZ Media Pressing	
+2389557	The Kinks	Second Time Around	1980	RCA Victor [AYL1-4719]	Vinyl LP,Compilation,Reissue,Stereo	
+5724568	Led Zeppelin	Physical Graffiti	1975	Swan Song [SS 2-200]	Vinyl LP,Album,Club Edition /CP	
+16868718	Madlib	Sound Ancestors	2021	Madlib Invazion [MMS 044]	Vinyl LP,Album	
+2395827	LCD Soundsystem	This Is Happening	2010	DFA [DFA 2250-2]; Virgin Music [DFA 2250-2]	Vinyl LP,Album	
+7906700	Willie Colón	Solo	1979	Fania Records [LPS-99.108]	Vinyl LP,Album,Stereo	
+3901432	Willie Colón	El Baquiné De Angelitos Negros	1977	Fania Records [LPS 88809]	Vinyl LP,Album	
+16286334	Dirty Projectors	5 EPS	2020	Domino [WIGLP472]	Vinyl LP,Compilation /Tri-Fold	
+10256726	Art Pepper	Art Pepper Meets The Rhythm Section	0	Original Jazz Classics [OJC-338]; Contemporary Records [S-7532]; Contemporary Records [C-7532]	Vinyl LP,Album,Reissue,Remastered,Stereo	
+1361206	Flying Lotus	Los Angeles	2008	Warp Records [WARPLP165]	Vinyl LP,Album	
+326216	TV On The Radio	Young Liars 	2003	Touch And Go [TG252]	Vinyl 12",33 ⅓ RPM,EP	
+15625185	Art Blakey & The Jazz Messengers	Just Coolin'	2020	Blue Note [B003164201JK02]; Blue Note [B003164201]; Blue Note [64201]; Blue Note [ST-64201]	Vinyl LP,Album,Stereo	
+14381853	Willie Colón	The Hustler	2019	Craft Recordings [CR00232]; Fania Records [CR00232]	Vinyl LP,Album,Reissue,Remastered,Stereo	
+15792475	PJ Harvey	Rid Of Me	2020	Island Records [0851112]; Island Records [00602508511127]	Vinyl LP,Album,Reissue,Stereo /180 Gram	
+1253194	Neil Young, Crazy Horse	Zuma	2002	Reprise Records [7599-27226-1]	Vinyl LP,Album,Reissue,Stereo	
+17654794	Jane Weaver	Flock	2021	Fire Records [FIRELP544]	Vinyl LP,Album,Limited Edition /Pink [Rose]	
+15184264	Cakes And Ale	Five Shillings Three Bushels Of Corn And A Milch Goat	2011	Not On Label [96323]	Vinyl LP,Album	
+16447011	The Jimi Hendrix Experience	Are You Experienced	2014	Legacy [88843059851]; Experience Hendrix [88843059851]	Vinyl LP,Album,Reissue,Repress,Stereo	
+12193551	Wire	Chairs Missing	2018	Pinkflag [PF12LP]	Vinyl LP,Album,Reissue	
+11633445	Mouse On Mars	Idiology	2018	Thrill Jockey [thrill 098]	Vinyl LP,Album,Limited Edition /white	
+16467366	The Avalanches	We Will Always Love You	2020	EMI [060250849963]; Modular Recordings [060250849963]; Astralwerks [060250849963]	Vinyl LP,Album	
+15770973	Roger Eno, Brian Eno	Luminous	2020	Deutsche Grammophon [483 9257]	Vinyl 12",45 RPM,EP /180g	
+6159943	The Antlers	Undersea	2012	Anti- [87210-1]	Vinyl 12",45 RPM,EP + CD EP	
+9857016	Roxy Music	Avalon	2017	Virgin [ROXYLP 8]; Universal Music Catalogue [0602537848812]	Vinyl LP,Album,Reissue,Remastered /Half Speed Remastered	
+13446571	The Slits	Cut	2019	Island Records [7734143]; Island Records [00602577341434]	Vinyl LP,Album,Reissue,Repress,Stereo /180g	
+11751320	Mouse On Mars	Radical Connector	2018	Thrill Jockey [THRILL 134]	Vinyl LP,Album,Limited Edition,Reissue /mixed splatter color	
+12173889	Wire	154	2018	Pinkflag [PF13LP]	Vinyl LP,Album,Reissue	
+1160749	Woelv	Tout Seul Dans La Forêt En Plein Jour, Avez-Vous Peur?	2007	K [klp 172]	Vinyl LP,Album	
+1160749	Woelv	Tout Seul Dans La Forêt En Plein Jour, Avez-Vous Peur?	2007	K [klp 172]	Vinyl LP,Album	
+2672139	The Soft Boys	Underwater Moonlight	2011	Yep Roc Records [YEP 2628]; Yep Roc Records [YEP-2628]	Vinyl LP,Album,Reissue,Mono	
+3157548	The Raincoats	The Raincoats	2009	We Three [WE 1]	Vinyl LP,Album,Limited Edition,Reissue /Clear	
+18918181	Meat Puppets	Meat Puppets II	2020	MVD Audio [MVD5326LP]	Vinyl 12",45 RPM,Album,Reissue,Remastered	
+18978370	Hailu Mergia, Wallias Band	Tezeta	2021	Awesome Tapes From Africa [ATFA041]	Vinyl LP,Album,Reissue	
+4748918	The Mountain Goats	All Hail West Texas	2013	Merge Records [MRG481]	Vinyl LP,Album,Reissue,Remastered	
+6363251	M. Ward	Transistor Radio	2014	Merge Records [MRG260]	Vinyl LP,Album,Reissue /180 gram + CD EP	
+2135964	Toro Y Moi	Causers Of This	2010	Carpark Records [CAK52]	Vinyl LP,Album	
+12106180	Aterciopelados	El Dorado	2017	Culebra [743212620412]; Sony Music [743212620412]	Vinyl LP,Album,Reissue	
+6234892	N'conduit, Jack Fuller (2)	Borsalino	2014	Cut Mistake Music [cmm0100]	Vinyl 12",33 ⅓ RPM,EP,Stereo	
+6496781	Goitia Deitz	MODE	2015	Cut Mistake Music [cmm0101]	Vinyl 12",33 ⅓ RPM,EP	
+8306904	CB-R	DRSL	2016	Cut Mistake Music [cmm0110]	Vinyl 12",33 ⅓ RPM,EP,Stereo	
+14991681	Little Dragon	New Me, Same Us	2020	Ninja Tune [ZEN263]	Vinyl LP,Album,Limited Edition /Orange Translucent	
+10075036	Tei Shi	Crawl Space	2017	Downtown [B0026222-01]; Interscope Records [B0026222-01]	Vinyl LP,Album	
+4193877	Koudlam	Nowhere	2006	Not On Label (Koudlam Self-released) [none]	CD Album	
+11003603	Gordos Project	Parias	2017	Música Corriente [CMC-010]	Vinyl LP,Album	
+18256942	Hudson Mohawke	Hudson's Heeters Vol. 1	2021	Warp Records [WARPLP322]	Vinyl LP	
+4113583	Dam-Funk	Toeachizown: Latrik	2012	Stones Throw Records [STH2225]	Vinyl LP,Album,Reissue	
+16185348	Robert Wyatt	Comicopera	0	Domino [WIGLP202]	Vinyl LP + Vinyl LP,Single Sided,Etched + All Media Album,Reissue /180gm	
+9710103	Ty Segall	Ty Segall	2017	Drag City [DC658]	Vinyl LP,Album	
+5231400	Joe Cuba Sextet	Wanted Dead Or Alive (Bang! Bang! Push, Push, Push)	0	Tico Records [LP 1146]; Tico Records [TRLP-1146]	Vinyl LP,Album,Reissue,Stereo	
+22837118	Can	Monster Movie	2022	Spoon Records [XLSPOON4]; Spoon Records [XSPOON4]; Mute [XSPOON4]	Vinyl LP,Album,Limited Edition,Reissue,Remastered,Stereo /Blue (Monster Sky)	
+22502423	The Cure	The Head On The Door	2022	Fiction Records [0042282723116]	Vinyl LP,Album,Reissue,Remastered,Stereo /Takt Direct Pressing	
+19598602	The Cure	Seventeen Seconds	0	Fiction Records [R1 60784]; Rhino Vinyl [R1 60784]	Vinyl LP,Album,Reissue,Remastered,Stereo /Czech Pressing	
+21019018	Autechre	Chiastic Slide	2021	Warp Records [WARP LP49R]	Vinyl LP,Album,Reissue	
+18523399	Frente Cumbiero	Cera Perdida	2021	オクラ印 [OKRALP01]	Vinyl LP	
+9950029	Ondatrópica	Baile Bucanero	2017	Soundway [SNDWLP092]	Vinyl LP,Album	
+21029362	Art Blakey & The Jazz Messengers	The Big Beat	2021	Blue Note [3817611]; UMe [3817611]; Blue Note [00602438176113]; UMe [00602438176113]; Blue Note [84029]; Blue Note [ST-84029]; Blue Note [BST 84029]	Vinyl LP,Album,Reissue,Stereo /180 Gram	
+14928436	Solange (2)	A Seat At The Table	0	Columbia [88985387471]; Saint Records (6) [88985387471]	Vinyl LP,Album,Reissue	
+18212101	The B-52's	The B-52's	2021	Warner Records [R1 3355]; Warner Records [0603497852710]	Vinyl LP,Album,Reissue,Repress	
+18010753	Black Light Smoke	The Early Years	2021	Cut Mistake Music [cmm0111]	Vinyl LP,Album,Limited Edition	
+23188178	Killer Mike	R.A.P. Music	2021	WaterTower Music [WTM40692]; Alternative Distribution Alliance [none]; Grind Time Official [none]; Grand Hustle [none]; [adult swim] [none]	Vinyl LP,Album,Reissue	
+11809583	Nick Cave & The Bad Seeds	The Boatman's Call	2016	Mute [Lpseeds10]	Vinyl LP,Album,Reissue,Stereo /180g	
+23230250	Stargard	What You Waitin' For	1978	MCA Records [MCA-3064]	Vinyl LP,Album	
+11771035	Keith Jarrett	The Mourning Of A Star	0	Atlantic [SD 1596]	Vinyl LP,Album,Repress,Stereo /MO-Monarch Pressing	
+511655	The Jimmy Castor Bunch	Maximum Stimulation	1977	Atlantic [SD 19111]	Vinyl LP,Album,Stereo /RI - PRC, Richmond Pressing	
+23826329	Talk Talk	The Party's Over	2022	Parlophone [0190296419638]	Vinyl LP,Album,Reissue,Repress,Stereo /White, 40th Anniversary Edition	
+4538697	Hector Lavoe	Revento	1985	Fania Records [LPS-99.867]	Vinyl LP,Album	
+4207417	Hector Lavoe	Revento	1985	Fania Records [DSI-88031]; Sonotec Discos Y Casetes [DSI-88031]	Vinyl LP,Album	
+24747581	Joni Mitchell	Blue	2022	Reprise Records [R1 2038]; Reprise Records [603497844173]	Vinyl LP,Album,Reissue,Remastered,Stereo /180g, Gatefold	
+22402216	Al Green	Greatest Hits	2022	Hi Records [FPH1135-8]; Fat Possum Records [FPH1135-8]; Fat Possum Records [FHP1135-1]	Vinyl LP,Compilation,Reissue,Stereo /GZ Media	
+6069420	Television	Adventure	2014	Elektra [8122795952]	Vinyl LP,Album,Reissue,Remastered,Stereo	
+8162088	David Bowie	Hunky Dory	2016	Parlophone [0825646289448]; Parlophone [DB69733]; Parlophone [DB 69733]; Parlophone [DBXL1]	Vinyl LP,Album,Reissue,Remastered,Stereo /180 Gram	
+23120582	Arcade Fire	We	2022	Columbia [19439971241]; Columbia [19439971221]	Vinyl LP,Album	
+606611	Funkadelic	Free Your Mind And Your Ass Will Follow	1990	Westbound Records [SEWA 012]	Vinyl LP,Album,Reissue /Gatefold	
+15794351	Brian Eno, John Cale	Wrong Way Up	2020	All Saints Records (2) [WAST009LP]	Vinyl LP,Album,Reissue,Stereo /30th Anniversary	
+23638577	Wu-Tang Clan	Enter The Wu-Tang (36 Chambers)	2022	RCA [07863 66336-1]; Loud Records [07863 66336-1]; Wu-Tang Records [07863 66336-1]	Vinyl LP,Album,Reissue	
+11538003	Ramones	Ramones	2018	Sire [RR1 6020]; Sire [081227932756]	Vinyl LP,Album,Reissue,Remastered,Stereo /180 Gram	
+13581643	Stereolab	Transient Random-Noise Bursts With Announcements	2019	Duophonic Ultra High Frequency Disks [D-UHF-D02R]; Warp Records [D-UHF-D02R]	Vinyl LP,Album,Reissue,Remastered,Special Cut + Vinyl LP + All Media  /Expanded Edition	
+24415436	Weezer	Weezer	2022	Geffen Records [00602547945396]	Vinyl LP,Album,Reissue,Remastered /Takt Pressing	
+6011977	Gang Of Four	Entertainment!	2014	Parlophone [EMC 3313]; Parlophone [2564629702]	Vinyl LP,Album,Reissue	
+24149831	Kanye West	The College Dropout	2022	Roc-A-Fella Records [B0002030-01]; Hustle. [B0002030-01]; Handprint Entertainment [B0002030-01]	Vinyl LP,Album,Reissue	
+1584186	MGMT	Oracular Spectacular	2008	Columbia [88697 19512 1]	Vinyl LP,Album	
+19164949	'Til Tuesday	Welcome Home	1986	Epic [FE 40314]; Epic [E 40314]	Vinyl LP,Album,Stereo /EDP	
+10343499	AC/DC	Back In Black	0	Columbia [E 80207]; Albert Productions [E 80207]	Vinyl LP,Album,Reissue,Remastered,Stereo /United Pressing, 180 Gram	
+23400779	Amy Winehouse	Live At Glastonbury 2007	2022	UMC [4555684]; Island Records [4555684]; UMC [00602445556847]; Island Records [00602445556847]	Vinyl LP,Album /180 Gram	
+1355727	The Strokes	Room On Fire	2003	RCA [82876 55497-1]; BMG [82876 55497-1]	Vinyl LP,Album /Matte Sleeve 	
+11977353	Arctic Monkeys	Tranquility Base Hotel + Casino	2018	Domino [WIGLP339]	Vinyl LP,Album /180 Gram	
+16260115	Arctic Monkeys	AM	2020	Domino [WIGLP317]	Vinyl LP,Album,Repress /Gatefold	
+22908056	Arctic Monkeys	Whatever People Say I Am, That's What I'm Not	2021	Domino [DNO 086]	Vinyl LP,Album,Reissue	
+23206178	Rosalía (3)	Motomami	2022	Columbia [19439994951]	Vinyl LP,Album /Red Translucent 	
+17966146	Pino Palladino, Blake Mills	Notes With Attachments	2021	Impulse! [00602435536026]; New Deal Records (4) [00602435536026]	Vinyl LP,Album	
+1706707	Antony And The Johnsons	Epilepsy Is Dancing	2009	Rough Trade [RTRADS496]; Secretly Canadian [SC199]	Vinyl 7",45 RPM,Single /Yellow	
+11753658	A Certain Ratio	I'd Like To See You Again	2018	Mute [Stumm409]; Mute [STUMM409]	Vinyl LP,Album,Reissue /Yellow Transparent	
+1315093	The Mountain Goats	Tallahassee	2008	4AD [CAD 2215]	Vinyl LP,Album,Reissue	
+1123013	Caribou	Andorra	2007	Merge Records [MRG308]	Vinyl LP,Album /180g	
+15695030	Caribou	Never Come Back / Sister (Floating Points Remixes)	2020	Merge Records [MRG749]	Vinyl 12",45 RPM,Single,Stereo	
+17649580	Jaylib	Champion Sound	2020	Stones Throw Records [STH 2062]	Vinyl LP,Album,Reissue,Stereo	
+2245872	Destroyer (4)	Streethawk: A Seduction	2010	Merge Records [MRG373]	Vinyl LP,Album,Reissue,Remastered	
+2233855	Caribou	Swim	2010	Merge Records [MRG348]	Vinyl 12",45 RPM,Album	
+6696199	Elmo Hope Quintet	Elmo Hope Quintet Volume 2	2015	Blue Note [BLP 5044]; Blue Note [B0022333-01]	Vinyl LP,10",Reissue,Mono	
+15819316	Photay	Waking Hours	2020	Mexican Summer [MEX263]	Vinyl LP	
+6535275	Bobby McFerrin	Spontaneous Inventions	2014	Blue Note [BT-85110]; Blue Note [B0021307-01]	Vinyl LP,Album,Reissue	
+18513835	Tony Allen	There Is No End	2021	Blue Note [0734547]; Universal Music France [0734547]	Vinyl 12",45 RPM,Album	
+16298560	Kero Kero Bonito	Flamingo	2020	Kero Kero Bonito [KKB002]	Vinyl 7",Limited Edition /Rose	
+23942510	Judeline	De La Luz 	2022	Sonido Muchacho [SM110]	Vinyl 7",33 ⅓ RPM,EP,Limited Edition,Stereo	
+26205434	David Bowie	A Divine Symmetry (An Alternative Journey Through Hunky Dory)	2023	Parlophone [DBADS 1971]; Parlophone [5054197183362]	Vinyl LP,Album,Stereo	
+2317656	Sabu Martinez	Afro Temple	2001	Grammofonverket (2) [EFG-7341]	Vinyl LP,Album,Reissue	
+19583212	Dexter Gordon	Go!	2021	Blue Note [3579907]; UMe [3579907]; Blue Note [ST-84112]; Blue Note [BST 84112]; UMe [00602435799070]	Vinyl LP,Album,Reissue,Stereo /180g	
+26270399	Nina Simone	Pastel Blues	2016	Verve Records [PHS 600-187]	Vinyl LP,Album,Reissue,Stereo /180g	
+16083937	Roland Haynes	2nd Wave	2020	Black Jazz Records [RGM-1108]; Real Gone Music [RGM-1108]	Vinyl LP,Album,Reissue,Stereo	
+25112611	DOMi & JD BECK	Not Tight	2022	Blue Note [B003590801]; Apeshit, Inc. [B003590801]	Vinyl LP,Album /180g	
+10527579	Sam & Dave	Soul Men	2017	Stax [081227940577]; Stax [725]	Vinyl LP,Album,Reissue,Mono /180g	
+26113579	Jackie McLean	Bluesnik	2023	Blue Note [4859549]; UMe [4859549]; Blue Note [00602448595492]; UMe [00602448595492]; Blue Note [ST-84067]; Blue Note [84067]; Blue Note [BST 84067]	Vinyl LP,Album,Reissue,Stereo /180 g	
+14465182	The Comet Is Coming	The Afterlife	2019	Impulse! [B0030982-01]	Vinyl 12",33 ⅓ RPM,Mini-Album,EP,Record Store Day,Limited Edition,Stereo	
+25823092	Japandroids	Celebration Rock	2022	Polyvinyl Record Company [PRC-238]	Vinyl LP,Album,Repress /Black & White Mixed Vinyl	
+14565100	Música Inmobiliaria	Betas	2019	Música Inmobiliaria [001]	Vinyl LP,Album	
+19813771	Caribou	Up In Flames	2021	Leaf [BAY 26VC]	Vinyl LP,Album,Limited Edition,Repress	
+4572010	The Smiths	The Smiths	2012	Warner Music UK Ltd. [2564665880]	Vinyl LP,Album,Reissue	
+27569184	Joanna Sternberg	I've Got Me	2023	Fat Possum Records [FP1799-1]; Fat Possum Records [FP1799-4]	Vinyl LP,Album /Gold [Custard]	
+16304104	Burial, Four Tet, Thom Yorke	Her Revolution / His Rope	2020	XL Recordings [XL1106T]	Vinyl 12",45 RPM,White Label	
+20496721	BadBadNotGood	Talk Memory	2021	XL Recordings [XL1176LP]; Innovative Leisure [none]	Vinyl LP,45 RPM,Album,Special Cut	
+12571941	Pixies	Come On Pilgrim... It's Surfer Rosa	2018	4AD [4AD0084LP]	Vinyl LP,Mini-Album,Reissue /Gold + Vinyl LP,Album,Reissue /Gold + Vinyl LP /Gold + All Media Compilation /30th Anniversary	
+12873354	Ruthven	Hypothalamus	2018	Paul Institute [PAULINST0007S]	Vinyl 7",45 RPM,Single,Limited Edition,Stereo	
+12873353	REINEN	Masquerade	2018	Paul Institute [PAULINST0006S]	Vinyl 7",45 RPM,Single,Limited Edition,Stereo	
+13075078	Stephen Malkmus	Face The Truth	2019	Matador [OLE 650-1]	Vinyl LP,Album,Reissue	
+10191948	David Bowie	Let's Dance	1983	EMI America [B-8158]	Vinyl 7",45 RPM,Single /Jacksonville	
+10652491	Caifanes	Disco Afiche No. 9	1989	Postobon [05991500008]	Vinyl 7",33 ⅓ RPM,Single	
+1992909	Michael Jackson	I Just Can't Stop Loving You	1987	Epic [34-07253]	Vinyl 7",45 RPM,Single,Promo /Carrollton Pressing	
+2911088	Seasick Steve	Write Me A Few Lines	2011	Third Man Records [TMR-098]	Vinyl 7",45 RPM,Single	
+10881348	Muddy Waters	Manish Boy	2017	Chess [B0026555-21]; Third Man Records [TMR-470]	Vinyl 7",45 RPM,Single,Reissue	
+9975953	Miguel Mateos - Zas	Disco Afiche No. 5	1989	Postobon [05991500004]	Vinyl 7",33 ⅓ RPM,Single	
+11929683	Raul Porchetto	Sube A Mi Cuerpo / Dame Algo Nuevo	1989	Postobon [05991500005]	Vinyl 7",33 ⅓ RPM	
+10652532	Los Toreros Muertos	Disco Afiche No. 2	1989	Postobon [05991500002]	Vinyl 7",33 ⅓ RPM,Single	
+23935433	Belle & Sebastian	Dear Catastrophe Waitress	2022	Matador [OLE-1065-8]	Vinyl LP,Album,Reissue	
+27039174	Overmono	Good Lies	2023	XL Recordings [XL1300LP]	Vinyl LP,Album	
+8490551	The Clientele	Strange Geometry	2016	Merge Records [MRG267]; Pointy [POINT017LP]	Vinyl LP,Album,Reissue	
+17698507	Mouse On Mars	AAI	2021	Thrill Jockey [THRILL 537]	Vinyl LP,Album	
+23529293	The Smile (5)	A Light For Attracting Attention	2022	XL Recordings [XL1196LPE]	Vinyl LP,Album,Limited Edition /Yellow	
+10591531	Everything Is Recorded	Close But Not Quite EP	2017	XL Recordings [XLT869]	Vinyl 12",EP	
+25135528	Roy Brooks	Beat	2022	Workshop Jazz [B0036050-01]; Verve Records [B0036050-01]; UMe [B0036050-01]; Workshop Jazz [220]; Workshop Jazz [220 S]; Workshop Jazz [WS 220]	Vinyl LP,Album,Reissue,Stereo /180 Gram	
+25653955	A Tribe Called Quest	Hits, Rarities & Remixes	2022	Jive [01241-41839-1]	Vinyl LP,Compilation,Reissue,Stereo	
+15949527	Yo La Tengo	I Am Not Afraid Of You And I Will Beat Your Ass	2015	Matador [OLE 692-0]	Vinyl LP,Album,Reissue,Repress	
+14272676	Big Thief	Two Hands	2019	4AD [4AD0180LP]	Vinyl LP,Album	
+21283801	Jeff Parker	Forfolks	2021	International Anthem Recording Company [IARC0052]; Nonesuch [IARC0052]	Vinyl LP,Album	
+3668613	Bobby Womack	The Bravest Man In The Universe	2012	XL Recordings [XLLP561]	Vinyl LP,Album	
+6308440	Nick Cave & The Bad Seeds	Dig, Lazarus, Dig!!!	2014	Mute [LPSEEDS14]; BMG [LPSEEDS14]	Vinyl LP + Vinyl 12",33 ⅓ RPM,Single Sided + All Media Album,Reissue	
+22814654	Bob Dylan	Blonde On Blonde	2022	Columbia [19439890381S1]; Columbia [C2S 841]; Columbia [19439890381]	Vinyl LP,Album,Reissue,Stereo	
+7699636	Prince	1999	1982	Warner Bros. Records [9 23720-1 F]; Warner Bros. Records [9 23720-1]; Warner Bros. Records [1-23720]	Vinyl LP,Album /Winchester pressing	
+8568768	Big Thief	Masterpiece	2016	Saddle Creek [LBJ-233]	Vinyl LP,Album	
+11567012	Radiohead	The Bends	2016	XL Recordings [XLLP780]	Vinyl LP,Album,Reissue,Repress /180 Gram	
+12364342	The Amps	Pacer	2018	4AD [CAD 5016]	Vinyl LP,Album,Reissue	
+23608289	The Zombies	Odessey And Oracle	2022	Varèse Sarabande [30206725438]; Varèse Vintage [30206725438]; Craft Recordings [30206725438]	Vinyl LP,Album,Reissue,Stereo	
+19856248	Joy Orbison	Still Slipping Vol. 1	2021	XL Recordings [XL1188LP]	Vinyl LP,Mixtape	
+23952560	Laurie Anderson	Bright Red	2022	Music On Vinyl [MOVLP2539]; Warner Records [9362-45534-2]	Vinyl LP,Album,Limited Edition,Numbered,Reissue,Stereo /Red	
+12881913	Yeah Yeah Yeahs	Sacrilege	2013	Interscope Records [INTR 12749-1]; Dress Up [INTR 12749-1]	Vinyl 7",Single,Limited Edition /Red	
+1839000	The Who	Athena	1982	Warner Bros. Records [7-29905]	Vinyl 7",45 RPM,Single /Winchester Pressing	
+7842403	The Psychedelic Furs	Pretty In Pink	1986	A&M Records [AM-2826]	Vinyl 7",45 RPM,Single,Promo,Stereo	
+1530102	Orchestral Manoeuvres In The Dark	If You Leave	1986	A&M Records [AM-2811]; Virgin [AM-2811]	Vinyl 7",45 RPM,Single,Stereo /R - Indianapolis Pressing	
+4732425	Peter Gabriel	Shock The Monkey 	1982	Geffen Records [7-29883]	Vinyl 7",45 RPM,Single,Promo,Stereo,Mono /SRC Pressing	
+3219341	Simple Minds	Sanctify Yourself	1986	A&M Records [AM-2810]	Vinyl 7",Single,Stereo /W Pressing	
+4564993	El Mató a un Policía Motorizado	La Dinastía Scorpio	2013	Limbo Starr [LS 045 2]	Vinyl LP + CD Stereo /in pocket sleeve	
+23619509	Bobby Valentin	Se La Comió	0	Fania Records [SLP 366]	Vinyl LP,Album,Reissue,Stereo	
+18507526	King Krule	King Krule	2011	True Panther Sounds [TRUE-060 1]	Vinyl 12",EP,45 RPM	
+26794067	Everything But The Girl	Fuse	2023	Buzzin' Fly Records [EBTG015V]; Virgin Music Label & Artist Services [EBTG015V]; Verve Records [EBTG015V]	Vinyl LP,Album /180 gram	
+8477759	Chris Cohen	As If Apart	2016	Captured Tracks [CT-247]	Vinyl LP,Album	
+17386471	Clap Your Hands Say Yeah	New Fragility	2021	Not On Label (Clap Your Hands Say Yeah Self-released) [CYHSY08]; Not On Label (Clap Your Hands Say Yeah Self-released) [CYHSY08LP]	Vinyl LP,Album,Stereo	
+24048953	Florist (2)	Florist	2022	Double Double Whammy [DDW087]	Vinyl LP,Album /Deep Purple	
+10159428	Mulatu Astatke	Mulatu Of Ethiopia	2017	Strut [STRUT129LP]; Worthy Records (2) [W-1020]	Vinyl LP,Album,Reissue,Remastered,Stereo	
+22555913	Bud Powell	Time Waits (The Amazing Bud Powell)	2022	Blue Note [4508216]; UMe [4508216]; Blue Note [1598]; Blue Note [ST-81598]; Blue Note [BST 81598]; UMe [00602445082162]; Blue Note [00602445082162]	Vinyl LP,Album,Reissue,Stereo /180g	
+5828699	The Thermals	The Body The Blood The Machine	2013	Sub Pop [SP 703]	Vinyl LP,Reissue	
+15311509	Perfume Genius	Set My Heart On Fire Immediately	2020	Matador [OLE1549LP]	Vinyl LP,Album	
+27839364	Chet Baker	Chet Baker Sings	2023	Blue Note [B0031300-01]; World Pacific Records [PJ-1222]; Pacific Jazz [PJ-1222]	Vinyl LP,Album,Reissue,Repress,Mono /180g, Gatefold	
+15828364	Joe Henderson	The State Of The Tenor (Live At The Village Vanguard Volume 1)	2020	Blue Note [B0031578-01]; Blue Note [BT-85123]; Blue Note [BT85123]	Vinyl LP,Album,Reissue,Stereo /180g	
+24522110	John Coltrane	Blue Train: The Complete Masters	2022	Blue Note [B0035204-01]; Blue Note [1577]; Blue Note [BST 1577]	Vinyl LP,Album,Reissue,Stereo /180g + Vinyl LP,Stereo /180g + All Media Special Edition /Gatefold	
+3161110	Sandro Perri	Impossible Spaces	2011	Constellation [CST085-1]	Vinyl LP,Album,Limited Edition	
+7722776	Charly Garcia	Parte De La Religion	2015	Sony Music [888750971913]	Vinyl LP,Album,Reissue,Remastered /180 Gram	
+25957906	The Sea Urchins	Stardust	2023	1972 [197210]	Vinyl LP,Compilation,Reissue	
+28801111	Neil Young	Time Fades Away 50	2023	Reprise Records [093624859314]	Vinyl LP,Album,Limited Edition,Reissue,Stereo /Clear	
+14889129	Charly Garcia	Piano Bar	2020	Universal Music Group [7799129]	Vinyl LP,Album,Reissue,Remastered,Stereo /Gatefold	
+11736321	Tom Rogerson, Brian Eno	Finding Shore	2017	Dead Oceans [DOC146]	Vinyl LP,Album	
+10884550	Moses Sumney	Aromanticism	2017	Jagjaguwar [JAG308]	Vinyl LP,Album	
+14092843	Kindness (2)	Something Like A War 	2019	Female Energy [FEMNRGLP3-C1]	Vinyl LP,45 RPM,Album,Limited Edition /Pink, Opaque	
+26367080	Fever Ray	Radical Romantics	2023	Rabid Records [RABID091LPR]; Rabid Records [RABID091LP]	Vinyl LP,Album,Limited Edition,Numbered /Red	
+15813729	The Miles Davis Quintet	Cookin' With The Miles Davis Quintet	0	Original Jazz Classics [OJC-128]; Prestige [P-7094]	Vinyl LP,Album,Reissue,Mono	
+22070665	Joe Pass	For Django	2022	Pacific Jazz [B0033158-01]; Pacific Jazz [ST-85]; Blue Note [B0033158-01]; Blue Note [ST-85]	Vinyl LP,Album,Reissue,Stereo /180g	
+27266778	McCoy Tyner	Time For Tyner	2023	Blue Note [B0034363-01]; Blue Note [BST 84307]	Vinyl LP,Album,Reissue,Stereo /Gatefold, 180g	
+28195162	Yussef Dayes	Black Classical Music	2023	Brownswood Recordings [BWOOD0310LP]; Warner Music Group [5054197580444]; Nonesuch [5054197580444]; Cashmere Thoughts Recordings [BWOOD0310LP]	Vinyl LP,Album /Embossed Cover	
+18097726	Hank Mobley	Soul Station	2021	Blue Note [0746554]; UMe [0746554]; Blue Note [84031]; Blue Note [ST-84031]; Blue Note [BST 84031]; UMe [00602507465544]	Vinyl LP,Album,Reissue,Stereo /180 Gram	
+19269490	Sonny Clark	Cool Struttin'	2021	Blue Note [3579178]; UMe [3579178]; Blue Note [ST-81588]; Blue Note [BST 81588]; UMe [00602435791784]	Vinyl LP,Album,Reissue,Stereo /180g	
+21070021	Jóhann Jóhannsson	The Miners' Hymns	2021	Deutsche Grammophon [486 1326]	Vinyl LP,45 RPM,Album,Reissue,Stereo /180g	
+13749625	Miles Davis	Kind Of Blue	2019	Columbia [88697680571]; Legacy [88697680571]	Vinyl LP,Album,Reissue,Remastered,Stereo /180 Gram	
+15688886	Talking Heads	Fear Of Music	0	Sire [081227965549]; Rhino Records (2) [R1 6076]	Vinyl LP,Album,Reissue,Repress /Embossed Sleeve	
+23111927	Miles Davis	The Musings Of Miles	2014	Original Jazz Classics [OJC-004]; Prestige [P-7007]	Vinyl LP,Album,Reissue,Mono	
+27581442	Eli Escobar	The Beach Album	2023	Off Track (2) [OFF007]	Vinyl LP,Album	
+13141814	Robert Johnson	King Of The Delta Blues Singers	2019	WaxTime [772254]	Vinyl LP,Compilation,Limited Edition,Reissue,Mono /180g	
+22814468	Bob Dylan	Highway 61 Revisited	2022	Columbia [CS 9189]; Columbia [19439890371]	Vinyl LP,Album,Reissue,Stereo	
+17712277	Various	La Época De La Minifalda	1988	Juvenil (2) [206123]	Vinyl LP,Compilation,Stereo	
+3731408	Oscar Golden	Vivo Cantando	0	CBS [DCA 862]	Vinyl LP,Album	
+2276946	Maná	Donde Jugarán Los Niños?	1993	WEA [(7110) 090818]; WEA [(7110)090818]; MTM (3) [(7110) 090818]; MTM (3) [(7110)090818]	Vinyl LP,Album	
+13637523	Los Del Club Del Clan	El Club Del Clan	0	Sonolux [12-537]	Vinyl LP,Stereo	
+6297263	Vicky	Mi Ofrenda 	1979	Orbe [OBS E 25207]	Vinyl LP,Album	
+9826821	Los Teen Agers	A 100 Por Hora	1967	Zeida [E-LDZ 20190]	Vinyl LP,Album,Stereo	
+2483430	Keith Jarrett, Charles Lloyd, Dollar Brand, Michael White (2)	Europa Jazz	1981	Europa Jazz [EJ-1016]	Vinyl LP,Compilation	
+11190111	Clap Your Hands Say Yeah	Some Loud Thunder	2017	Not On Label [CYH-00007-1]	Vinyl LP,Remastered /10th Anniversary Edition	
+23904962	Ella Fitzgerald, Louis Armstrong	Ella And Louis	2022	Verve Records [B0033748-01]; UMe [B0033748-01]; Verve Records [MG V-4003]; Verve Records [MGV-4003]; Verve Records [MGV 4003]	Vinyl LP,Album,Reissue,Remastered,Mono /180g, Gatefold	
+20281231	Lee Konitz, Gerry Mulligan Quartet	Lee Konitz Plays With The Gerry Mulligan Quartet	2021	Blue Note [B0033005-01]; Blue Note [PJM-406]; World Pacific Records [PJM-406]	Vinyl LP,Album,Reissue,Mono /180g	
+27852837	Panda Bear	Tomboy	2023	Domino [AC013LP]	Vinyl LP,Album,Reissue	
+15865957	Bill Callahan	Gold Record	2020	Drag City [DC760]	Vinyl LP,Album	
+17918356	Sofia Kourtesis	Fresia Magdalena	2021	Technicolour [TCLR037]	Vinyl 12",33 ⅓ RPM,EP	
+26596640	TV On The Radio	Desperate Youth, Blood Thirsty Babes	2023	Touch And Go [tg254]	Vinyl LP + Vinyl LP,Single Sided,Etched + All Media Album,Reissue	
+17269369	Peel Dream Magazine	Moral Panics	2021	Slumberland Records [SLR 256]	Vinyl 12",EP,Limited Edition /Yellow	
+27130914	André Previn & His Pals	West Side Story	2023	Contemporary [CR00390]; Craft Recordings [CR00390]	Vinyl LP,Album,Reissue,Stereo /180g	
+26293016	De La Soul	3 Feet High And Rising	2023	AOI Records [RMM-045-1]; Chrysalis [RMM-045-1]	Vinyl LP,Album,Reissue /Yellow Opaque, 180g	
+12306875	ESG	Come Away With ESG	2018	Fire Records [FIRELP140]	Vinyl LP,Album,Reissue,Stereo	
+5097158	Various	Las Estrellas De Fania Vol. 1	1988	FM (5) [LP (11)2374]	Vinyl LP,Compilation	
+26602298	MF Doom	Operation: Doomsday	2023	Rhymesayers Entertainment [RSE0352-1]; Metal Face Records [none]	Vinyl LP,Album,Reissue	
+23302610	Sam Gendel, Antonia Cytrynowicz	Live A Little	2022	Psychic Hotline [PSY021]	Vinyl LP,Album	
+27003495	Syd Barrett	An Introduction To Syd Barrett	2023	Syd Barrett Music Ltd. [SBM001LP]; Sony Music [19439859631]	Vinyl LP,Compilation,Repress	
+8720448	Aphex Twin	Cheetah EP	2016	Warp Records [WAP391]	Vinyl 12",33 ⅓ RPM,EP,Stereo	
+29149474	The Charlie Parker Quartet	Now's The Time	2023	Verve Records [B0038338-01]; Verve Records [MGV-8005]; UMe [B0038338-01]; UMe [MGV-8005]	Vinyl LP,Album,Reissue,Mono /180 Gram	
+23302610	Sam Gendel, Antonia Cytrynowicz	Live A Little	2022	Psychic Hotline [PSY021]	Vinyl LP,Album	
+26226989	The Strokes	Is This It	2023	RCA [07863 68045-1]	Vinyl LP,Album,Reissue,Remastered /180g, Gatefold	
+4214323	Phil Collins	No Jacket Required	1985	Atlantic [81240-1]; Atlantic [7 81240-1]; Atlantic [81240-1-E]	Vinyl LP,Album,Stereo /SP - Specialty Pressing,  Warner Bros. Music Credit	
+27749733	Blur	The Ballad Of Darren	2023	Parlophone [5054197660177]	Vinyl LP,Album /Coral Neon	
+18480250	PJ Harvey	Uh Huh Her	2021	Island Records [0725318]; Island Records Group [0725318]	Vinyl LP,Album,Reissue /180g	
+9466485	Leonard Cohen	You Want It Darker	2016	Columbia [88985365071]; Columbia [C-176553]	Vinyl LP,Album,Stereo	
+1536183	Neil Young	Silver & Gold	2000	Reprise Records [9362-47305-1]	Vinyl LP,Album	
+10823615	Animal Collective	Sung Tongs	2017	My Animal Home [600040]	Vinyl LP,Album,Reissue /Gatefold	
+1270720	Sonny Rollins Quartet	Tenor Madness	1984	Original Jazz Classics [OJC-124]; Prestige [P-7047]; Prestige [LP 7047]	Vinyl LP,Album,Reissue	
+27283	Orchestral Manoeuvres In The Dark	Architecture & Morality	1981	Epic [ARE 37721]	Vinyl LP,Album /Pitman Pressing	
+18594490	Various	Bad Lucky Goat (Original Soundtrack From The Motion Picture)	2017	Llorona Records [none]	Vinyl 12",33 ⅓ RPM,Compilation,Limited Edition,Stereo	
+27176259	Mestizo (13)	Mestizo	2023	Mais Um Discos [MAIS055LP]; Mambo Negro Records [none]	Vinyl LP	
+29144827	Fiona Apple	When The Pawn	2023	Clean Slate [19658830251]; Epic [19658830251]; Sony Music [19658830251]	Vinyl LP,Reissue,Stereo	
+30771153	Fleetwood Mac	Rumours 	2024	Warner Records [RCV1 726427]; Warner Records [603497825066]	Vinyl LP,Album,Reissue,Stereo /Grape Translucent	
+31431896	Romperayo	Insurgentes Carismáticos	2024	discos elgozo [DEG-LP01]; Girando Records [GR-001]	Vinyl LP,Album,Limited Edition	
+31314258	Talking Heads	Stop Making Sense (Music From A Film By Jonathan Demme And Talking Heads)	2024	Sire [R5 724897]; Sire [603497824007]	Vinyl LP,Album,Reissue,Remastered,Stereo	
+30037789	Dry Cleaning	Boundary Road Snacks And Drinks & Sweet Princess	2024	It's OK (2) [4AD0571LP]	Vinyl LP,Compilation,Reissue,Remastered	
+21304975	Herbie Nichols	The Prophetic Herbie Nichols Vol. 1 & 2	2021	Blue Note [3829365]; UMe [3829365]; Blue Note [5068]; Blue Note [5069]; Blue Note [BLP 5068]; Blue Note [BLP 5069]; UMe [00602438293650]; Blue Note [5068 / 5069]	Vinyl LP,Album,Compilation,Mono /180g, Gatefold	
+11603231	David Bowie	Scary Monsters	2018	Parlophone [DB 77828]; Parlophone [0190295842611]	Vinyl LP,Album,Reissue,Remastered,Stereo /180 gram	
+29746930	Miles Davis	Ascenseur Pour L'Échafaud (Lift To The Scaffold) (Musique Originale Du Film De L. Malle)	2024	Fontana [45830942]	Vinyl LP,Album,Reissue /Gatefold	
+519991	Suzanne Vega	Solitude Standing	1987	A&M Records [SP-5136]; A&M Records [SP 5136]	Vinyl LP,Album,Stereo /Electrosound Group Midwest Pressing	
+5467456	Alban Berg Quartett, Antonín Dvořák	Streichquartett - String Quartet - Quatuor A Cordes Nr. 8 G-dur Op. 106	1975	Telefunken [6.41933 AW]	Vinyl LP,Stereo /Gatefold sleeve	
+11605689	John Lennon	Imagine	1972	Odeon [111147]	Vinyl LP,Album,Stereo /Especial Edition	
+8114472	John Coltrane	A Love Supreme: The Complete Masters	2016	Impulse! [B0023911-01]; Verve Records [B0023911-01]; UMe [B0023911-01]	Vinyl LP,Album,Reissue,Stereo + Vinyl LP,Mono + Vinyl LP,Stereo + All Media Remastered	
+16954785	Franz Schubert, Berliner Philharmoniker, Karl Böhm	Symphonie Nr. 6 - Musik Zu "Rosamunde"	0	Deutsche Grammophon [2530 422]	Vinyl LP,Reissue,Stereo	
+20553301	The Miles Davis Quintet	Miles	2023	Original Jazz Classics [OJC-006]; Prestige [P-7014]	Vinyl LP,Album,Reissue	
+13527335	Harry Belafonte	Belafonte At Carnegie Hall: The Complete Concert	0	RCA Victor [LSO-6006]; RCA Victor [LSO 6006 (2)]	Vinyl LP,Album,Reissue,Stereo /Hollywood Pressing	
+21878641	John Coltrane	Coltrane	0	Original Jazz Classics [OJC-020]; Prestige [P-7105]	Vinyl LP,Album,Reissue,Repress,Mono	
+2583162	Eros Ramazzotti	Todo Historias	1993	Ariola [01186102101]; DDD [none]	Vinyl LP,Album	
+26734640	David Bowie	Aladdin Sane	2023	Parlophone [DBAS 50]; Parlophone [5054197183140]	Vinyl LP,Album,Reissue /50th Anniversary, Half Speed Master	
+11988444	Tom Waits	The Heart Of Saturday Night	2018	Anti- [87566-1]	Vinyl LP,Album,Reissue,Remastered,Stereo	
+27607602	The Rolling Stones	England's Newest Hit Makers	2023	London Records [2147-1]; ABKCO [2147-1]	Vinyl LP,Album,Reissue,Remastered,Mono /Ice Blue, 180g	
+30695365	Beth Gibbons	Lives Outgrown	2024	Domino [WIGLP287]	Vinyl LP,Album,Stereo	
+29549440	Bud Powell	The Amazing Bud Powell (Volume 1)	2024	Blue Note [00602458319804]; UMe [00602458319804]; Blue Note [5831980]; UMe [5831980]; Blue Note [1503]; Blue Note [BLP 1503]	Vinyl LP,Album,Reissue,Remastered,Mono /180g	
+24961471	Fred again..	Actual Life 3 (January 1 - September 9 2022)	2022	Atlantic [0190296227882]	Vinyl LP,Album,Limited Edition /Clear	
+10776167	LCD Soundsystem	American Dream	2017	DFA [88985456111]; Columbia [88985456111]	Vinyl LP,Album,Special Cut	
+8923431	Louis Armstrong, Duke Ellington	Recording Together For The First Time	2016	Roulette [SR52074]; Roulette [SR-52074]; Roulette [0190295961381]	Vinyl LP,Album,Reissue,Stereo /180g, Gatefold	
+25361905	Thundercat	It Is What It Is	2022	Brainfeeder [BF100]	Vinyl LP,Album,Stereo /Red	
+5033685	Talking Heads	More Songs About Buildings And Food	2013	Sire [8122796358]; Rhino Records (2) [R1-6058]; Rhino Records (2) [8122796358]	Vinyl LP,Album,Reissue /180 Gram	
+30551773	The Flaming Lips	Yoshimi Battles The Pink Robots	2023	Warner Records [093624952176]; Lovely Sorts Of Death Music [093624952176]	Vinyl LP,Album,Remastered,Reissue	
+7132498	Joy Division	Unknown Pleasures	2015	Factory [FACT 10R]; Factory [FACT 10]	Vinyl LP,Album,Reissue,Remastered,Stereo /180g, Textured Sleeve, Optimal Media GmbH 	
+13022055	Fania All Stars	Tribute To Tito Rodriguez	1976	Fania Records [LPS 88.690 (SLP-00493)]	Vinyl LP,Album,Stereo	
+8589442	Eddie Palmieri	Palo Pá Rumba	0	Icaro [HN 009]	Vinyl LP,Album	
+34693020	Romperayo	Romperayo	2025	Rec Label [REL 007]	Vinyl LP,Album	
+32326491	Ben Lukas Boysen	Alta Ripa	2024	Erased Tapes Records [ERATP169LP]	Vinyl LP,Album,Limited Edition,Stereo /Transparent vinyl	
+29609599	Robert Wyatt	Rock Bottom	2023	Domino [REWIGLP40]	Vinyl LP,Album,Reissue,Repress	
+34221052	Frente Cumbiero	Inconcreto & Asociados	2025	La Roma Records [FC_003]	Vinyl LP,Album,Record Store Day,Limited Edition,Stereo	
+31957274	Django Reinhardt	The Last Be-Bop Sessions	2024	Decca [6533952]; Blue Star [6533952]	Vinyl LP,Album,Compilation	
+26599205	Public Image Limited	Hawaii	2023	PiL Official [PiL 008]	Vinyl 7",45 RPM,Single,Limited Edition /Blue	
+32699061	Bill Evans	Further Conversations With Myself	2024	Verve Records [700240]; Elemental Music [700240]	Vinyl LP,Album,Stereo /Gatefold, 180g	
+25560502	Neil Young	Harvest	2022	Reprise Records [093624976349]	Vinyl LP,Album,Reissue,Remastered /Gatefold	
+34132930	Foxwarren	2	2025	Anti- [88126-1]	Vinyl LP,Album	
+1191111	Wire	It's Beginning To And Back Again	1989	Enigma (4) [7 73516-1]; Mute [STUMM 66]	Vinyl LP,Album /SRC Pressing	
+31618102	Seefeel	Everything Squared	2024	Warp Records [WARPLP385]	Vinyl LP,Mini-Album	
+30906030	Goat Girl	Below The Waste	2024	Rough Trade [RT0475LP]	Vinyl LP	
+1225064	Mouse On Mars	Diskdusk	1999	Sonig [195.3621.0]; Our Choice [195.3621.0]	Vinyl 12",45 RPM	
+7323539	Prefuse 73	Every Color Of Darkness	2015	Temporary Residence Limited [TRR 255 LP]	Vinyl 12",33 ⅓ RPM,EP,Limited Edition	
+14253863	Harmonia 76	Tracks And Traces Reissue	2016	Grönland Records [LPGRON102]	Vinyl LP,Album,Reissue,Remastered,Repress	
+10239683	Various	Rock En Español	1988	Ariola [18(5031)00335]	Vinyl LP,Compilation	
+32364846	Scissor Sisters	Scissor Sisters	2024	Polydor [6590041]; Universal Music Recordings [6590041]	Vinyl LP,Album,Limited Edition,Reissue,Repress /Green Transparent	
+26438537	Lonnie Holley	Oh Me Oh My	2023	Jagjaguwar [JAG437]	Vinyl LP,Album	
+33419828	Juana Molina	Exhalo	2024	Little Butterfly Records [LBF134]	Vinyl 10",45 RPM,EP,Stereo	
+715657	Elis Regina	Falso Brilhante	1976	Philips [6349.159]; Philips [6349 159]	Vinyl LP,Album,Stereo /Gatefold	
+1178973	Donald Fagen	The Nightfly	1982	Warner Bros. Records [9 23696-1]; Warner Bros. Records [1-23696]	Vinyl LP,Album,Stereo /SRC Pressing, Allied Plating	
+31202122	John Lennon	Mind Games	2024	Lenono Music [0602458993288]; Universal Music Group International [0602458993288]; Apple Records [0602458993288]	Vinyl LP,Album,Reissue + Vinyl LP	
+12053049	Zoé (3)	Reptilectric	2017	Capitol Latin [B0026934-01]; Universal Music Latin Entertainment [B0026934-01]; Panoram [B0026934-01]; Ocesa Seitrack [B0026934-01]	Vinyl LP,Album,Reissue	
+32876553	Ela Minus	Día	2025	Domino [WIGLP504]	Vinyl LP,Album	
+5761789	Miles Davis	Milestones	2013	Columbia [CL 1193]; Columbia [88765486031]	Vinyl LP,Album,Reissue,Remastered,Mono /180g	
+32835537	Eddie Chacon	Lay Low	2025	Stones Throw Records [STH2498]	Vinyl LP,Album,Stereo	
+6189660	Kool & The Gang	Wild And Peaceful	1973	De-Lite Records [DEP-2013]	Vinyl LP,Album,Repress,Stereo /Monarch Press	
+1421052	Frankie Smith	Double Dutch Bus	1981	Maxi (2) [MX-0036]	Vinyl 12",33 ⅓ RPM	
+26168657	Various	"Funky Music"	1976	CBS [SE8394]	Vinyl LP,Compilation	
+14276579	Altın Gün	On	2019	ATO Records [ATO0510]	Vinyl LP,Album,Limited Edition,Reissue /Turquoise + White Swirl	
+27423360	LCD Soundsystem	Sound Of Silver	2023	DFA [dfa2164]	Vinyl LP,Album,Reissue,Stereo /Gatefold	
+35669173	Shakira	Pies Descalzos	2025	Epic [19802967851]; Legacy [19802967851]; Sony Music [19802967851]	Vinyl LP,Album,Reissue,Special Edition,Stereo /Yellow W/ Red Swirl Marble, 30th Anniversary	
+35596477	Juana Molina	Doga	2025	Sonamos [SLP007]	Vinyl LP,45 RPM,Album,Stereo	
+27433488	Fela Kuti, Africa 70	Gentleman	2023	Knitting Factory Records [KFR2009-8]	Vinyl LP,Album,Limited Edition,Reissue /Igbo Smoke	
+22949531	Fela Kuti, Africa 70	Expensive Shit	2022	Knitting Factory Records [KFR2015-1]; Partisan Records [KFR2015-1]; Kalakuta Sunrise [KFR2015-1]	Vinyl LP,Album,Reissue	
+36874012	Charly Garcia	La Hija De La Lágrima	2026	Music On Vinyl [MOVLP4023]; Sony Music Entertainment (Argentina) S.A. [MOVLP4023]	Vinyl LP,Album,Stereo /silver coloured	
+7359530	Natalia Lafourcade	Hasta la Raíz	2015	Sony Music [888750741813]; RCA [888750741813]	Vinyl LP,Album	
+292721	Roy Ayers	Hot	1985	Columbia [38-05752]	Vinyl 7",45 RPM,Styrene,Stereo /Carrollton Pressing	
+14251981	Os Novos Baianos	Acabou Chorare	2018	Mr Bongo [MRBLP128]	Vinyl LP,Album,Reissue	
+35728147	Floating Points	Lazarus (Original Series Soundtrack)	2025	Milan [19802933341]; [Adult Swim] [19802933341]	Vinyl LP,Album	
+34312918	Talking Heads	Remain In Light	2013	Sire [8122708021]	Vinyl LP,Album,Reissue,Repress /180g	
+29677396	The Bill Evans Trio	Moon Beams	2024	Original Jazz Classics [OJC-434]; Riverside Records [RLP-9428]	Vinyl LP,Album,Reissue,Remastered,Repress,Stereo	
+6365219	Bill Evans	The Complete Village Vanguard Recordings, 1961	2014	Riverside Records [RIV-36005-01]	Vinyl LP,Compilation /180 gram + Box Set Reissue	
+30663250	Pernett	Cumbia Galáctica	2024	Polen Records [none]	Vinyl LP,Album	
+28975588	Niecy Blues	Exit Simulation	2023	Kranky [KRANK240]	Vinyl LP,Album	
+25351249	DJ Rum	Portrait With Firewood	2022	R & S Records [RS1810]	Vinyl LP,Album,Repress	
+16489581	Tortoise	TNT	2020	Thrill Jockey [THRILL 050]; Thrill Jockey [Thrill-050-y]	Vinyl LP,Album,Limited Edition,Reissue /Clear w/ White Hi-Melt	
+27394311	Various	Support Your Local Record Label (Ed Banger Records Best Of 2003-2023)	2023	Ed Banger Records [ED2023]; Because Music [BEC5611761]	Vinyl LP,Compilation	
+16250147	Mr. Oizo	Flat Beat	2013	F Communications [F 104]	Vinyl 12",45 RPM,Repress,Stereo	
+38025927	Michael Jackson	Off The Wall	2026	Epic [88875189421]; MJJ Productions [88875189421]; Legacy [88875189421]	Vinyl LP,Album,Reissue,Repress /Gatefold	
+21951430	Four Tet	Everything Ecstatic	2017	Domino [WIGLP154]	Vinyl LP + Vinyl LP,Single Sided,Etched + All Media Album,Reissue	
+13178423	Sadao Watanabe	Maisha	1985	Elektra [LWI-6415]	Vinyl LP,Album /Translucent	
+5210081	Ray Bryant	Montreux '77	1977	Pablo Live [2308 201]	Vinyl LP,Album	
+3473111	The Count Basie Trio	For The First Time	1974	Pablo Records [2310 712]	Vinyl LP,Album,Stereo	
+9984197	The Oscar Peterson Big 6	The Oscar Peterson Big 6 At The Montreux Jazz Festival 1975	1975	Pablo Records [2310-747]	Vinyl LP,Album	
+21040264	Bobbi Humphrey	Fancy Dancer	2021	Blue Note [3596803]; UMe [3596803]; Blue Note [BN-LA550-G]; Blue Note [00602435968032]; UMe [00602435968032]	Vinyl LP,Album,Reissue,Stereo /180g	
+12860399	Henry Fiol	La Ley De La Jungla	1983	Salsa [SIS 064]	Vinyl LP,Album	
+28004487	Donald Fagen	The Nightfly	2021	Warner Records [R1 23696]; Warner Records [603497844876]	Vinyl LP,Album,Reissue /180g	
+13973564	Frank Sinatra	No One Cares	1959	Capitol Records [C 80191]	Vinyl LP,Album,Mono	
+8704782	Frank Sinatra	In The Wee Small Hours	1957	Capitol Records [W 581]; Capitol Records [W-581]	Vinyl LP,Album,Repress,Mono /Scranton Pressing	
+25356742	Esperanza Spalding	Radio Music Society	2022	Craft Recordings [CR00579]; Heads Up International [HUI-33762]	Vinyl LP,Reissue /180 gram	
+7455345	Fleetwood Mac	Mirage	1982	Warner Bros. Records [9 23607-1]; Warner Bros. Records [1-23607]	Vinyl LP,Album /Specialty Pressing	
+23630855	The Beatles	Abbey Road	2021	Apple Records [B0030719-01]; Capitol Records [B0030719-01]; UMe [B0030719-01]	Vinyl LP,Album,Reissue,Repress,Stereo /GZ Media Pressing, Anniversary Edition	
+11025194	George Gershwin, Saint Louis Symphony Orchestra, Leonard Slatkin	An American In Paris / Catfish Row (Suite from “Porgy and Bess”) / Promenade	1975	Turnabout [QTV-S 34594]	Vinyl LP,Quadraphonic	
+37477674	Matias Aguayo	Anenoa	2026	Serendeepity [SER003]	Vinyl LP,Album	
+26124050	Kaytranada	99.9%	2023	XL Recordings [XLLP765]	Vinyl LP,Album,Repress	
+17165746	Paul Chambers Quartet	Bass On Top	2021	Blue Note [B0032259-01]; Blue Note [BST-81569]; Blue Note [BST 81569]; Blue Note [81569]	Vinyl LP,Album,Reissue,Stereo /180g, Gatefold	
+1552685	Feist	The Reminder	2007	Arts & Crafts [A&C023]	Vinyl LP,Album /180 g	
+911271	Huey Lewis & The News	Fore!	1986	Chrysalis [OV 41534]	Vinyl LP,Album,Stereo /Carrollton Pressing	
+30746301	Real Estate (2)	Days	2022	Domino [DNO 305]	Vinyl LP,Album,Repress	
+12872158	Beastie Boys	Paul's Boutique	2018	Capitol Records [00602577057847]	Vinyl LP,Album,Reissue,Remastered,Repress /180g	
+26441327	Herbie Hancock	Empyrean Isles	2023	Blue Note [4859562]; UMe [4859562]; Blue Note [ST-84175]; Blue Note [84175]; UMe [00602448595621]; Blue Note [00602448595621]; Blue Note [BST 84175]	Vinyl LP,Album,Reissue,Stereo /180 g	
+4309689	Hiroshi Fukumura, Sadao Watanabe	Hunt Up Wind	1980	Inner City Records [IC 6067]	Vinyl LP,Album	
+
 === CARPETA 9636592 (Audiofilos) ===
-   468054	The Rolling Stones	Tattoo You	1981
-   649042	Sufjan Stevens	Illinois	2006
-   1359927	Fleet Foxes	Fleet Foxes	2008
-   3408976	Grizzly Bear	Veckatimest	2009
-   1103234	Jens Lekman	Night Falls Over Kortedala	2007
-   1361007	Bon Iver	For Emma, Forever Ago	2008
-   1304278	Jim O'Rourke	Insignificance	2001
-   2093841	Arcade Fire	Funeral	2009
-   1187003	Radiohead	In Rainbows	2008
-   1751970	Wilco	Yankee Hotel Foxtrot	2011
-   2735856	PJ Harvey	Let England Shake	2011
-   3616436	Talk Talk	The Colour Of Spring	2012
-   1031388	Paul Simon	Graceland	1986
-   170719	Talking Heads	Speaking In Tongues	1983
-   5067972	Tears For Fears	Sowing The Seeds Of Love	1989
-   517915	Peter Gabriel	So	1986
-   6058375	Kate Bush	Hounds Of Love	2014
-   2237319	The Jimi Hendrix Experience	Axis: Bold As Love	2010
-   617486	Supertramp	Breakfast In America	1979
-   59734	David Bowie	Low	1977
-   3500641	Rush	Fly By Night	1985
-   4753808	Crosby, Stills, Nash & Young	Déjà Vu	1977
-   881623	Pink Floyd	The Final Cut	1983
-   7637835	Fleetwood Mac	Tusk	1979
-   1159835	Jim O'Rourke	Eureka	1999
-   7591908	Bob Dylan	Blood On The Tracks	1975
-   4184455	Leonard Cohen	Songs Of Love And Hate	0
-   521508	Harry Belafonte	Calypso	1956
-   882554	Prince And The Revolution	Parade	1986
-   194021	Prince And The Revolution	Purple Rain	1984
-   9127152	Radiohead	A Moon Shaped Pool	2016
-   8193018	Al Green	Let's Stay Together	2015
-   223419	Stevie Wonder	Innervisions	1973
-   2844420	Joni Mitchell	Court And Spark	0
-   11161888	Brian Eno	Before And After Science	2017
-   10673613	Paul Simon	There Goes Rhymin' Simon	1973
-   979030	King Crimson	Discipline	1981
-   11159355	Brian Eno	Taking Tiger Mountain (By Strategy)	2017
-   10520722	Babasonicos	Jessico	2017
-   2395827	LCD Soundsystem	This Is Happening	2010
-   14381853	Willie Colón	The Hustler	2019
-   15792475	PJ Harvey	Rid Of Me	2020
-   1253194	Neil Young, Crazy Horse	Zuma	2002
-   16447011	The Jimi Hendrix Experience	Are You Experienced	2014
-   9857016	Roxy Music	Avalon	2017
-   24747581	Joni Mitchell	Blue	2022
-   23120582	Arcade Fire	We	2022
-   22814654	Bob Dylan	Blonde On Blonde	2022
-   7699636	Prince	1999	1982
-   9466485	Leonard Cohen	You Want It Darker	2016
-   30771153	Fleetwood Mac	Rumours 	2024
-   519991	Suzanne Vega	Solitude Standing	1987
-   13527335	Harry Belafonte	Belafonte At Carnegie Hall: The Complete Concert	0
-   26734640	David Bowie	Aladdin Sane	2023
-   10776167	LCD Soundsystem	American Dream	2017
-   25560502	Neil Young	Harvest	2022
-   34132930	Foxwarren	2	2025
-   1178973	Donald Fagen	The Nightfly	1982
-   31202122	John Lennon	Mind Games	2024
-   27423360	LCD Soundsystem	Sound Of Silver	2023
-   34312918	Talking Heads	Remain In Light	2013
-   16489581	Tortoise	TNT	2020
-   7455345	Fleetwood Mac	Mirage	1982
-   23630855	The Beatles	Abbey Road	2021
-   1552685	Feist	The Reminder	2007
-   911271	Huey Lewis & The News	Fore!	1986
+468054	The Rolling Stones	Tattoo You	1981	Rolling Stones Records [COC 16052]	Vinyl LP,Album,Stereo /SP - Specialty Pressing	
+649042	Sufjan Stevens	Illinois	2006	Asthmatic Kitty Records [AKR 014]; Sounds Familyre [none]	Vinyl LP,Album,Reissue	
+1359927	Fleet Foxes	Fleet Foxes	2008	Sub Pop [SP 777]; Sub Pop [SP 781]	Vinyl LP,Album + Vinyl 12",33 ⅓ RPM,EP + All Media Stereo /Gatefold	
+3408976	Grizzly Bear	Veckatimest	2009	Warp Records [WARPLP182]	Vinyl LP,Album	
+1103234	Jens Lekman	Night Falls Over Kortedala	2007	Secretly Canadian [SC 160]	Vinyl LP,Album	
+1361007	Bon Iver	For Emma, Forever Ago	2008	Jagjaguwar [JAG115]	Vinyl LP,Album	
+1304278	Jim O'Rourke	Insignificance	2001	Drag City [DC202]	Vinyl LP,Album	
+2093841	Arcade Fire	Funeral	2009	Merge Records [MRG255]	Vinyl LP,Album,Repress /180 Gram	
+1187003	Radiohead	In Rainbows	2008	TBD Records [TBD0001]; RED Distribution [88088-21623-1]	Vinyl LP,Album	
+1751970	Wilco	Yankee Hotel Foxtrot	2011	Nonesuch [79669-1]	Vinyl LP,Album,Reissue,Repress,Stereo /180 Gram + CD Album,Enhanced,Reissue,Stereo	
+2735856	PJ Harvey	Let England Shake	2011	Vagrant Records [VR652]	Vinyl LP,Album	
+3616436	Talk Talk	The Colour Of Spring	2012	EMI [EMCX 3506]	Vinyl LP,Album,Reissue,Stereo /180g + DVD DVD-Video,NTSC,Album,Reissue,Stereo	
+1031388	Paul Simon	Graceland	1986	Warner Bros. Records [9 25447-1]; Warner Bros. Records [1-25447]	Vinyl LP,Album,Stereo /Specialty Pressing, Embossed Sleeve, White Barcode	
+170719	Talking Heads	Speaking In Tongues	1983	Sire [1-23883]; Sire [9 23883-1]	Vinyl LP,Album /Winchester	
+5067972	Tears For Fears	Sowing The Seeds Of Love	1989	Fontana [874 711-1]	Vinyl 12",33 ⅓ RPM,Single	
+517915	Peter Gabriel	So	1986	Geffen Records [GHS 24088]	Vinyl LP,Album /Specialty Pressing	
+6058375	Kate Bush	Hounds Of Love	2014	Audio Fidelity (3) [AFZLP 087]	Vinyl LP,Album,Limited Edition,Reissue,Remastered /Purple Marbled, 180g	
+2237319	The Jimi Hendrix Experience	Axis: Bold As Love	2010	Experience Hendrix [88697 62396 1]; Legacy [88697 62396 1]	Vinyl LP,Album,Reissue,Remastered,Stereo /180 Gram	
+617486	Supertramp	Breakfast In America	1979	A&M Records [SP-3708]	Vinyl LP,Album /Terre Haute Pressing	
+59734	David Bowie	Low	1977	RCA Victor [CPL1-2030]; RCA [CPL1-2030]	Vinyl LP,Album,Stereo /Indianapolis Pressing	
+3500641	Rush	Fly By Night	1985	Mercury [822 542-1 M-1]	Vinyl LP,Album,Reissue	
+4753808	Crosby, Stills, Nash & Young	Déjà Vu	1977	Atlantic [SD 19118]	Vinyl LP,Album,Reissue,Stereo /SP - Faux Leather Textured Gatefold	
+881623	Pink Floyd	The Final Cut	1983	Columbia [QC 38243]	Vinyl LP,Album,Stereo /Pitman Pressing, Gatefold, No Customatrix "0"	
+7637835	Fleetwood Mac	Tusk	1979	Warner Bros. Records [2HS 3350]	Vinyl LP,Album,Stereo /Los Angeles Pressing	f1=Very Good Plus (VG+) | f2=Near Mint (NM or M-)
+1159835	Jim O'Rourke	Eureka	1999	Drag City [dc162]	Vinyl LP,Album	
+7591908	Bob Dylan	Blood On The Tracks	1975	Columbia [PC 33235]	Vinyl LP,Album,Reissue,Repress /Mural, Santa Maria Pressing	
+4184455	Leonard Cohen	Songs Of Love And Hate	0	CBS [69004]; CBS [S 69004]	Vinyl LP,Album,Reissue	
+521508	Harry Belafonte	Calypso	1956	RCA Victor [LPM-1248]	Vinyl LP,Album,Mono /Hollywood Pressing	
+882554	Prince And The Revolution	Parade	1986	Paisley Park [9 25395-1]; Paisley Park [1-25395]	Vinyl LP,Album /Allied Record Company Pressing, Gatefold	
+194021	Prince And The Revolution	Purple Rain	1984	Warner Bros. Records [25110-1]; Warner Bros. Records [1-25110]; Warner Bros. Records [9 25110-1]	Vinyl LP,Album,Stereo /Allied Pressing	
+9127152	Radiohead	A Moon Shaped Pool	2016	XL Recordings [LLLPLLPLP01]	Vinyl LP,Album /180g + CD Album + All Media Special Edition	
+8193018	Al Green	Let's Stay Together	2015	Fat Possum Records [FPH1137-1]; Hi Records [FPH1137-1]	Vinyl LP,Album,Reissue	
+223419	Stevie Wonder	Innervisions	1973	Tamla [T 326L]	Vinyl LP,Album,Stereo /Superior Pressing, Gatefold	
+2844420	Joni Mitchell	Court And Spark	0	Asylum Records [7ES 1001]	Vinyl LP,Album,Reissue /Gatefold	
+11161888	Brian Eno	Before And After Science	2017	Astralwerks [2557951660]	Vinyl LP,Album,Reissue,Remastered	
+10673613	Paul Simon	There Goes Rhymin' Simon	1973	Columbia [KC 32280]	Vinyl LP,Album,Stereo /Santa Maria Pressing, Gatefold	
+979030	King Crimson	Discipline	1981	EG [2302 112]; Polydor [2302 112]	Vinyl LP,Album,Stereo	
+11159355	Brian Eno	Taking Tiger Mountain (By Strategy)	2017	Astralwerks [2557951691]	Vinyl LP,Album,Reissue,Remastered,Special Cut /Gatefold	
+10520722	Babasonicos	Jessico	2017	Discos PopArt [8898 540553 1]; Sony Music [8898 540553 1]	Vinyl LP,Album,Reissue	
+2395827	LCD Soundsystem	This Is Happening	2010	DFA [DFA 2250-2]; Virgin Music [DFA 2250-2]	Vinyl LP,Album	
+14381853	Willie Colón	The Hustler	2019	Craft Recordings [CR00232]; Fania Records [CR00232]	Vinyl LP,Album,Reissue,Remastered,Stereo	
+15792475	PJ Harvey	Rid Of Me	2020	Island Records [0851112]; Island Records [00602508511127]	Vinyl LP,Album,Reissue,Stereo /180 Gram	
+1253194	Neil Young, Crazy Horse	Zuma	2002	Reprise Records [7599-27226-1]	Vinyl LP,Album,Reissue,Stereo	
+16447011	The Jimi Hendrix Experience	Are You Experienced	2014	Legacy [88843059851]; Experience Hendrix [88843059851]	Vinyl LP,Album,Reissue,Repress,Stereo	
+9857016	Roxy Music	Avalon	2017	Virgin [ROXYLP 8]; Universal Music Catalogue [0602537848812]	Vinyl LP,Album,Reissue,Remastered /Half Speed Remastered	
+24747581	Joni Mitchell	Blue	2022	Reprise Records [R1 2038]; Reprise Records [603497844173]	Vinyl LP,Album,Reissue,Remastered,Stereo /180g, Gatefold	
+23120582	Arcade Fire	We	2022	Columbia [19439971241]; Columbia [19439971221]	Vinyl LP,Album	
+22814654	Bob Dylan	Blonde On Blonde	2022	Columbia [19439890381S1]; Columbia [C2S 841]; Columbia [19439890381]	Vinyl LP,Album,Reissue,Stereo	
+7699636	Prince	1999	1982	Warner Bros. Records [9 23720-1 F]; Warner Bros. Records [9 23720-1]; Warner Bros. Records [1-23720]	Vinyl LP,Album /Winchester pressing	
+9466485	Leonard Cohen	You Want It Darker	2016	Columbia [88985365071]; Columbia [C-176553]	Vinyl LP,Album,Stereo	
+30771153	Fleetwood Mac	Rumours 	2024	Warner Records [RCV1 726427]; Warner Records [603497825066]	Vinyl LP,Album,Reissue,Stereo /Grape Translucent	
+519991	Suzanne Vega	Solitude Standing	1987	A&M Records [SP-5136]; A&M Records [SP 5136]	Vinyl LP,Album,Stereo /Electrosound Group Midwest Pressing	
+13527335	Harry Belafonte	Belafonte At Carnegie Hall: The Complete Concert	0	RCA Victor [LSO-6006]; RCA Victor [LSO 6006 (2)]	Vinyl LP,Album,Reissue,Stereo /Hollywood Pressing	
+26734640	David Bowie	Aladdin Sane	2023	Parlophone [DBAS 50]; Parlophone [5054197183140]	Vinyl LP,Album,Reissue /50th Anniversary, Half Speed Master	
+10776167	LCD Soundsystem	American Dream	2017	DFA [88985456111]; Columbia [88985456111]	Vinyl LP,Album,Special Cut	
+25560502	Neil Young	Harvest	2022	Reprise Records [093624976349]	Vinyl LP,Album,Reissue,Remastered /Gatefold	
+34132930	Foxwarren	2	2025	Anti- [88126-1]	Vinyl LP,Album	
+1178973	Donald Fagen	The Nightfly	1982	Warner Bros. Records [9 23696-1]; Warner Bros. Records [1-23696]	Vinyl LP,Album,Stereo /SRC Pressing, Allied Plating	
+31202122	John Lennon	Mind Games	2024	Lenono Music [0602458993288]; Universal Music Group International [0602458993288]; Apple Records [0602458993288]	Vinyl LP,Album,Reissue + Vinyl LP	
+27423360	LCD Soundsystem	Sound Of Silver	2023	DFA [dfa2164]	Vinyl LP,Album,Reissue,Stereo /Gatefold	
+34312918	Talking Heads	Remain In Light	2013	Sire [8122708021]	Vinyl LP,Album,Reissue,Repress /180g	
+16489581	Tortoise	TNT	2020	Thrill Jockey [THRILL 050]; Thrill Jockey [Thrill-050-y]	Vinyl LP,Album,Limited Edition,Reissue /Clear w/ White Hi-Melt	
+7455345	Fleetwood Mac	Mirage	1982	Warner Bros. Records [9 23607-1]; Warner Bros. Records [1-23607]	Vinyl LP,Album /Specialty Pressing	
+23630855	The Beatles	Abbey Road	2021	Apple Records [B0030719-01]; Capitol Records [B0030719-01]; UMe [B0030719-01]	Vinyl LP,Album,Reissue,Repress,Stereo /GZ Media Pressing, Anniversary Edition	
+1552685	Feist	The Reminder	2007	Arts & Crafts [A&C023]	Vinyl LP,Album /180 g	
+911271	Huey Lewis & The News	Fore!	1986	Chrysalis [OV 41534]	Vinyl LP,Album,Stereo /Carrollton Pressing	
 
 === CARPETA 9638958 (Audiofilos Jazz) ===
-   5612436	Cannonball Adderley	Somethin' Else	2014
-   2226368	Duke Ellington	This Is Duke Ellington	1971
-   4191826	Gerry Mulligan Quartet	What Is There To Say?	1959
-   10256726	Art Pepper	Art Pepper Meets The Rhythm Section	0
-   17966146	Pino Palladino, Blake Mills	Notes With Attachments	2021
-   19583212	Dexter Gordon	Go!	2021
-   25112611	DOMi & JD BECK	Not Tight	2022
-   26113579	Jackie McLean	Bluesnik	2023
-   20496721	BadBadNotGood	Talk Memory	2021
-   21283801	Jeff Parker	Forfolks	2021
-   22555913	Bud Powell	Time Waits (The Amazing Bud Powell)	2022
-   27839364	Chet Baker	Chet Baker Sings	2023
-   15828364	Joe Henderson	The State Of The Tenor (Live At The Village Vanguard Volume 1)	2020
-   24522110	John Coltrane	Blue Train: The Complete Masters	2022
-   15813729	The Miles Davis Quintet	Cookin' With The Miles Davis Quintet	0
-   22070665	Joe Pass	For Django	2022
-   27266778	McCoy Tyner	Time For Tyner	2023
-   28195162	Yussef Dayes	Black Classical Music	2023
-   18097726	Hank Mobley	Soul Station	2021
-   19269490	Sonny Clark	Cool Struttin'	2021
-   23904962	Ella Fitzgerald, Louis Armstrong	Ella And Louis	2022
-   20281231	Lee Konitz, Gerry Mulligan Quartet	Lee Konitz Plays With The Gerry Mulligan Quartet	2021
-   27130914	André Previn & His Pals	West Side Story	2023
-   1270720	Sonny Rollins Quartet	Tenor Madness	1984
-   5761789	Miles Davis	Milestones	2013
-   6365219	Bill Evans	The Complete Village Vanguard Recordings, 1961	2014
-   8704782	Frank Sinatra	In The Wee Small Hours	1957
-   25356742	Esperanza Spalding	Radio Music Society	2022
-   17165746	Paul Chambers Quartet	Bass On Top	2021
-   26441327	Herbie Hancock	Empyrean Isles	2023
+5612436	Cannonball Adderley	Somethin' Else	2014	Blue Note [B0020156-01]; UMe [B0020156-01]; Blue Note [1595]; Blue Note [BLP 1595]	Vinyl LP,Album,Reissue,Remastered,Mono /CB/BG Cut	
+2226368	Duke Ellington	This Is Duke Ellington	1971	RCA Victor [VPM-6042]	Vinyl LP,Compilation,Mono /Orange Labels	
+4191826	Gerry Mulligan Quartet	What Is There To Say?	1959	Columbia [CL 1307]	Vinyl LP,Album,Mono	
+10256726	Art Pepper	Art Pepper Meets The Rhythm Section	0	Original Jazz Classics [OJC-338]; Contemporary Records [S-7532]; Contemporary Records [C-7532]	Vinyl LP,Album,Reissue,Remastered,Stereo	
+17966146	Pino Palladino, Blake Mills	Notes With Attachments	2021	Impulse! [00602435536026]; New Deal Records (4) [00602435536026]	Vinyl LP,Album	
+19583212	Dexter Gordon	Go!	2021	Blue Note [3579907]; UMe [3579907]; Blue Note [ST-84112]; Blue Note [BST 84112]; UMe [00602435799070]	Vinyl LP,Album,Reissue,Stereo /180g	
+25112611	DOMi & JD BECK	Not Tight	2022	Blue Note [B003590801]; Apeshit, Inc. [B003590801]	Vinyl LP,Album /180g	
+26113579	Jackie McLean	Bluesnik	2023	Blue Note [4859549]; UMe [4859549]; Blue Note [00602448595492]; UMe [00602448595492]; Blue Note [ST-84067]; Blue Note [84067]; Blue Note [BST 84067]	Vinyl LP,Album,Reissue,Stereo /180 g	
+20496721	BadBadNotGood	Talk Memory	2021	XL Recordings [XL1176LP]; Innovative Leisure [none]	Vinyl LP,45 RPM,Album,Special Cut	
+21283801	Jeff Parker	Forfolks	2021	International Anthem Recording Company [IARC0052]; Nonesuch [IARC0052]	Vinyl LP,Album	
+22555913	Bud Powell	Time Waits (The Amazing Bud Powell)	2022	Blue Note [4508216]; UMe [4508216]; Blue Note [1598]; Blue Note [ST-81598]; Blue Note [BST 81598]; UMe [00602445082162]; Blue Note [00602445082162]	Vinyl LP,Album,Reissue,Stereo /180g	
+27839364	Chet Baker	Chet Baker Sings	2023	Blue Note [B0031300-01]; World Pacific Records [PJ-1222]; Pacific Jazz [PJ-1222]	Vinyl LP,Album,Reissue,Repress,Mono /180g, Gatefold	
+15828364	Joe Henderson	The State Of The Tenor (Live At The Village Vanguard Volume 1)	2020	Blue Note [B0031578-01]; Blue Note [BT-85123]; Blue Note [BT85123]	Vinyl LP,Album,Reissue,Stereo /180g	
+24522110	John Coltrane	Blue Train: The Complete Masters	2022	Blue Note [B0035204-01]; Blue Note [1577]; Blue Note [BST 1577]	Vinyl LP,Album,Reissue,Stereo /180g + Vinyl LP,Stereo /180g + All Media Special Edition /Gatefold	
+15813729	The Miles Davis Quintet	Cookin' With The Miles Davis Quintet	0	Original Jazz Classics [OJC-128]; Prestige [P-7094]	Vinyl LP,Album,Reissue,Mono	
+22070665	Joe Pass	For Django	2022	Pacific Jazz [B0033158-01]; Pacific Jazz [ST-85]; Blue Note [B0033158-01]; Blue Note [ST-85]	Vinyl LP,Album,Reissue,Stereo /180g	
+27266778	McCoy Tyner	Time For Tyner	2023	Blue Note [B0034363-01]; Blue Note [BST 84307]	Vinyl LP,Album,Reissue,Stereo /Gatefold, 180g	
+28195162	Yussef Dayes	Black Classical Music	2023	Brownswood Recordings [BWOOD0310LP]; Warner Music Group [5054197580444]; Nonesuch [5054197580444]; Cashmere Thoughts Recordings [BWOOD0310LP]	Vinyl LP,Album /Embossed Cover	
+18097726	Hank Mobley	Soul Station	2021	Blue Note [0746554]; UMe [0746554]; Blue Note [84031]; Blue Note [ST-84031]; Blue Note [BST 84031]; UMe [00602507465544]	Vinyl LP,Album,Reissue,Stereo /180 Gram	
+19269490	Sonny Clark	Cool Struttin'	2021	Blue Note [3579178]; UMe [3579178]; Blue Note [ST-81588]; Blue Note [BST 81588]; UMe [00602435791784]	Vinyl LP,Album,Reissue,Stereo /180g	
+23904962	Ella Fitzgerald, Louis Armstrong	Ella And Louis	2022	Verve Records [B0033748-01]; UMe [B0033748-01]; Verve Records [MG V-4003]; Verve Records [MGV-4003]; Verve Records [MGV 4003]	Vinyl LP,Album,Reissue,Remastered,Mono /180g, Gatefold	
+20281231	Lee Konitz, Gerry Mulligan Quartet	Lee Konitz Plays With The Gerry Mulligan Quartet	2021	Blue Note [B0033005-01]; Blue Note [PJM-406]; World Pacific Records [PJM-406]	Vinyl LP,Album,Reissue,Mono /180g	
+27130914	André Previn & His Pals	West Side Story	2023	Contemporary [CR00390]; Craft Recordings [CR00390]	Vinyl LP,Album,Reissue,Stereo /180g	
+1270720	Sonny Rollins Quartet	Tenor Madness	1984	Original Jazz Classics [OJC-124]; Prestige [P-7047]; Prestige [LP 7047]	Vinyl LP,Album,Reissue	
+5761789	Miles Davis	Milestones	2013	Columbia [CL 1193]; Columbia [88765486031]	Vinyl LP,Album,Reissue,Remastered,Mono /180g	
+6365219	Bill Evans	The Complete Village Vanguard Recordings, 1961	2014	Riverside Records [RIV-36005-01]	Vinyl LP,Compilation /180 gram + Box Set Reissue	
+8704782	Frank Sinatra	In The Wee Small Hours	1957	Capitol Records [W 581]; Capitol Records [W-581]	Vinyl LP,Album,Repress,Mono /Scranton Pressing	
+25356742	Esperanza Spalding	Radio Music Society	2022	Craft Recordings [CR00579]; Heads Up International [HUI-33762]	Vinyl LP,Reissue /180 gram	
+17165746	Paul Chambers Quartet	Bass On Top	2021	Blue Note [B0032259-01]; Blue Note [BST-81569]; Blue Note [BST 81569]; Blue Note [81569]	Vinyl LP,Album,Reissue,Stereo /180g, Gatefold	
+26441327	Herbie Hancock	Empyrean Isles	2023	Blue Note [4859562]; UMe [4859562]; Blue Note [ST-84175]; Blue Note [84175]; UMe [00602448595621]; Blue Note [00602448595621]; Blue Note [BST 84175]	Vinyl LP,Album,Reissue,Stereo /180 g	
+4309689	Hiroshi Fukumura, Sadao Watanabe	Hunt Up Wind	1980	Inner City Records [IC 6067]	Vinyl LP,Album	
 
 === CARPETA 9641811 (Audiofilos Electronica) ===
-   2253877	Flying Lotus	Cosmogramma	2010
-   6095128	Aphex Twin	Syro	2014
-   1289302	Depeche Mode	Violator	2007
-   5006908	Boards Of Canada	Music Has The Right To Children	2013
-   8312002	Burial	Untrue	2016
-   10727416	Jon Hopkins	Immunity	2016
-   14269956	Floating Points	Crush	2019
-   11633445	Mouse On Mars	Idiology	2018
-   2233855	Caribou	Swim	2010
-   16304104	Burial, Four Tet, Thom Yorke	Her Revolution / His Rope	2020
-   21070021	Jóhann Jóhannsson	The Miners' Hymns	2021
-   31618102	Seefeel	Everything Squared	2024
-   1225064	Mouse On Mars	Diskdusk	1999
-   25351249	DJ Rum	Portrait With Firewood	2022
-   21951430	Four Tet	Everything Ecstatic	2017
-   26124050	Kaytranada	99.9%	2023
+2253877	Flying Lotus	Cosmogramma	2010	Warp Records [WARPLP195]	Vinyl LP,Album /Gatefold	
+6095128	Aphex Twin	Syro	2014	Warp Records [WARPLP247]	Vinyl 12",33 ⅓ RPM,Album	
+1289302	Depeche Mode	Violator	2007	Mute [DMLP7]; Mute [STUMM64]; Mute [0094635843316]	Vinyl LP,Album,Limited Edition,Reissue,Remastered /Gatefold	
+5006908	Boards Of Canada	Music Has The Right To Children	2013	Warp Records [warplp55r]; Skam [skalp 1]	Vinyl LP,Album,Reissue,Repress	
+8312002	Burial	Untrue	2016	Hyperdub [HDBLP002]	Vinyl 12",33 ⅓ RPM,Album,Reissue /180 gr	
+10727416	Jon Hopkins	Immunity	2016	Domino [WIGLP298]	Vinyl LP,Album,Reissue /180g	
+14269956	Floating Points	Crush	2019	Ninja Tune [ZEN259Y]; Ninja Tune [ZEN259]	Vinyl LP,Album /Indie Exclusive	
+11633445	Mouse On Mars	Idiology	2018	Thrill Jockey [thrill 098]	Vinyl LP,Album,Limited Edition /white	
+2233855	Caribou	Swim	2010	Merge Records [MRG348]	Vinyl 12",45 RPM,Album	
+16304104	Burial, Four Tet, Thom Yorke	Her Revolution / His Rope	2020	XL Recordings [XL1106T]	Vinyl 12",45 RPM,White Label	
+21070021	Jóhann Jóhannsson	The Miners' Hymns	2021	Deutsche Grammophon [486 1326]	Vinyl LP,45 RPM,Album,Reissue,Stereo /180g	
+31618102	Seefeel	Everything Squared	2024	Warp Records [WARPLP385]	Vinyl LP,Mini-Album	
+1225064	Mouse On Mars	Diskdusk	1999	Sonig [195.3621.0]; Our Choice [195.3621.0]	Vinyl 12",45 RPM	
+25351249	DJ Rum	Portrait With Firewood	2022	R & S Records [RS1810]	Vinyl LP,Album,Repress	
+21951430	Four Tet	Everything Ecstatic	2017	Domino [WIGLP154]	Vinyl LP + Vinyl LP,Single Sided,Etched + All Media Album,Reissue	
+26124050	Kaytranada	99.9%	2023	XL Recordings [XLLP765]	Vinyl LP,Album,Repress	
 
