@@ -1,6 +1,42 @@
-Lookup 2026-12-24T00:28:10Z
+Lookup 2026-12-24T00:29:20Z
 
-########## QUERY: barcode:196588867613 ##########
-=== RELEASES CON BARCODE 196588867613 ===
-  (total: 1)
-  35666779 | Miles Davis - Kind Of Blue | 2025 | US | Vinyl,LP,Album,Limited Edition,Reissue,Stereo | APJ 8163
+########## QUERY: id:35666779 ##########
+
+--- release 35666779 ---
+  Kind Of Blue [2025] US  | formats: 2x Vinyl LP Album Limited Edition Reissue Stereo /Corrected Speed, Gatefold, 180g
+  label: Analogue Productions APJ 8163
+  label: Columbia CS 8163
+  empresa: Copyright (c): Columbia Records
+  empresa: Phonographic Copyright (p): Columbia Records
+  empresa: Record Company: Sony Music Entertainment
+  empresa: Recorded At: Columbia 30th Street Studio
+  empresa: Manufactured By: Sony Music Entertainment
+  empresa: Manufactured For: Analogue Productions
+  empresa: Printed By: Stoughton Printing Co.
+  empresa: Lacquer Cut At: Bernie Grundman Mastering
+  empresa: Mastered At: Bernie Grundman Mastering
+  empresa: Pressed By: Quality Record Pressings
+  id: [Barcode] (Text) 1 96588 86761 3
+  id: [Barcode] (Scanned, UPC_A) 196588867613
+  id: [Matrix / Runout] (Side A label) 19658886761A
+  id: [Matrix / Runout] (Side B label) 19658886761B
+  id: [Matrix / Runout] (Side C label) 19658886761C
+  id: [Matrix / Runout] (Side D label) 19658886761D
+  id: [Matrix / Runout] (Side A runout, etched) CS 8163-C BG T
+  id: [Matrix / Runout] (Side B runout, etched) UHQR-0004 B CS 8163-B T BG 08
+  id: [Matrix / Runout] (Side C runout, etched) CS 8163-A T BG
+  id: [Matrix / Runout] (Side D runout, etched) CS 8163-D-45 BERNIE GRUNDMAN T
+  credito: Mastered By, Lacquer Cut By: Bernie Grundman
+    [] Corrected Speed
+    [A1] So What (9:22)
+    [A2] Freddie Freeloader (9:46)
+    [A3] Blue In Green (5:27)
+    [] -
+    [B1] All Blues (11:33)
+    [B2] Flamenco Sketches (9:26)
+    [] Original Speed
+    [C1] So What (9:22)
+    [C2] Freddie Freeloader (9:46)
+    [C3] Blue In Green (5:27)
+    [] -
+    [D1] Flamenco Sketches (Alternate Version) (9:32)
