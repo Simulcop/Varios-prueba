@@ -37,20 +37,47 @@ jobs:
             rid=$(echo "$clean" | awk '{print $1}' | tr -cd '0-9')
             iid=$(echo "$clean" | awk '{print $2}' | tr -cd '0-9')
             [ -z "$rid" ] && continue
-            if [ -z "$iid" ]; then echo "SALTO: falta instance_id para release $rid"; err=$((err+1)); continue; fi
             found_folder=""
-            for fid in $FOLDERS; do
-              page=1; pages=1
-              while [ "$page" -le "$pages" ]; do
-                curl -sS -A "$UA" -H "$AUTH" "https://api.discogs.com/users/$USER/collection/folders/$fid/releases?per_page=100&page=$page" -o pg.json
-                pages=$(jq -r '.pagination.pages // 1' pg.json)
-                hit=$(jq -r --argjson iid "$iid" '[.releases[]? | select(.instance_id==$iid)] | length' pg.json)
-                if [ "$hit" = "1" ]; then found_folder="$fid"; break; fi
-                page=$((page+1))
-                sleep 0.6
+            if [ -n "$iid" ]; then
+              # Caso con instance_id explicito: buscar esa instancia exacta
+              for fid in $FOLDERS; do
+                page=1; pages=1
+                while [ "$page" -le "$pages" ]; do
+                  curl -sS -A "$UA" -H "$AUTH" "https://api.discogs.com/users/$USER/collection/folders/$fid/releases?per_page=100&page=$page" -o pg.json
+                  pages=$(jq -r '.pagination.pages // 1' pg.json)
+                  hit=$(jq -r --argjson iid "$iid" '[.releases[]? | select(.instance_id==$iid)] | length' pg.json)
+                  if [ "$hit" = "1" ]; then found_folder="$fid"; break; fi
+                  page=$((page+1))
+                  sleep 0.6
+                done
+                [ -n "$found_folder" ] && break
               done
-              [ -n "$found_folder" ] && break
-            done
+            else
+              # Sin instance_id: buscar por release_id; usar la instancia si es UNICA
+              matches=""
+              for fid in $FOLDERS; do
+                page=1; pages=1
+                while [ "$page" -le "$pages" ]; do
+                  curl -sS -A "$UA" -H "$AUTH" "https://api.discogs.com/users/$USER/collection/folders/$fid/releases?per_page=100&page=$page" -o pg.json
+                  pages=$(jq -r '.pagination.pages // 1' pg.json)
+                  these=$(jq -r --argjson rid "$rid" '.releases[]? | select(.id==$rid) | "\(.folder_id):\(.instance_id)"' pg.json)
+                  [ -n "$these" ] && matches="$matches $these"
+                  page=$((page+1))
+                  sleep 0.6
+                done
+              done
+              # dedup (la carpeta 0 'All' no esta en FOLDERS, asi que no hay duplicados por eso)
+              matches=$(echo $matches | tr ' ' '\n' | sort -u | grep -v '^$' || true)
+              nmatch=$(echo "$matches" | grep -c . || true)
+              if [ "$nmatch" = "0" ]; then
+                echo "NO ENCONTRADO: release $rid (no esta en coleccion)"; err=$((err+1)); continue
+              elif [ "$nmatch" != "1" ]; then
+                echo "AMBIGUO: release $rid tiene $nmatch instancias -> especifica instance_id. ($matches)"; err=$((err+1)); continue
+              fi
+              found_folder=$(echo "$matches" | cut -d: -f1)
+              iid=$(echo "$matches" | cut -d: -f2)
+              echo "Auto-instancia release $rid -> carpeta $found_folder instancia $iid"
+            fi
             if [ -z "$found_folder" ]; then
               echo "NO ENCONTRADO: release $rid instance $iid (quiza ya no esta)"; err=$((err+1)); continue
             fi

@@ -1,3 +1,2 @@
-# Quitar de coleccion (release_id instance_id)
-# Duplicado: Invisible - El Jardin (16079604) ya lo tenia el usuario desde 2021 (inst 717609496). Quito la instancia que agregue hoy.
-16079604 2204587437
+# Baja de coleccion: entregada a Santo & Seña
+13749625   # Miles Davis - Kind of Blue (2019 Columbia/Legacy 180g estandar) - reemplazada por Analogue Productions
