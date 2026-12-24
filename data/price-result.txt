@@ -1,43 +1,29 @@
-Resultado precio por condicion - 2026-12-19T21:53:38Z
+Resultado precio por condicion - 2026-12-24T00:29:20Z
 ===================================================
-RELEASE 25208113
-  Nirvana - In Utero (2022, US)  [0720642453612,0720642453612,0720642453612]
+RELEASE 13749625
+  Miles Davis - Kind Of Blue (2019, USA & Europe)  [88697680571,88697680571]
   --- Precio sugerido por condicion (USD) ---
-  Mint (M): 37.25 USD
-  Near Mint (NM or M-): 33.33 USD
-  Very Good Plus (VG+): 25.49 USD
-  Very Good (VG): 17.65 USD
-  Good Plus (G+): 9.8 USD
-  Good (G): 5.88 USD
-  Fair (F): 3.92 USD
-  Poor (P): 1.96 USD
+  Mint (M): 30.59 USD
+  Near Mint (NM or M-): 27.37 USD
+  Very Good Plus (VG+): 20.93 USD
+  Very Good (VG): 14.49 USD
+  Good Plus (G+): 8.05 USD
+  Good (G): 4.83 USD
+  Fair (F): 3.22 USD
+  Poor (P): 1.61 USD
   --- Mercado ahora ---
-  a la venta: 17  | mas barato (cualquier condicion): 19.23 USD
+  a la venta: 10  | mas barato (cualquier condicion): 22.0 USD
 ===================================================
-RELEASE 31333132
-  Nick Drake - Pink Moon (2023, US)  [1745697,1745697]
+RELEASE 35666779
+  Miles Davis - Kind Of Blue (2025, US)  [APJ 8163,CS 8163]
   --- Precio sugerido por condicion (USD) ---
-  Mint (M): 37.9 USD
-  Near Mint (NM or M-): 33.91 USD
-  Very Good Plus (VG+): 25.93 USD
-  Very Good (VG): 17.95 USD
-  Good Plus (G+): 9.97 USD
-  Good (G): 5.98 USD
-  Fair (F): 3.99 USD
-  Poor (P): 1.99 USD
+  Mint (M): 99.85 USD
+  Near Mint (NM or M-): 89.34 USD
+  Very Good Plus (VG+): 68.32 USD
+  Very Good (VG): 47.3 USD
+  Good Plus (G+): 26.28 USD
+  Good (G): 15.77 USD
+  Fair (F): 10.51 USD
+  Poor (P): 5.26 USD
   --- Mercado ahora ---
-  a la venta: 27  | mas barato (cualquier condicion): 24.31 USD
-===================================================
-RELEASE 9442778
-  Massive Attack - Blue Lines (2016, Europe)  [5700960,5700960,5700960]
-  --- Precio sugerido por condicion (USD) ---
-  Mint (M): 40.68 USD
-  Near Mint (NM or M-): 36.4 USD
-  Very Good Plus (VG+): 27.83 USD
-  Very Good (VG): 19.27 USD
-  Good Plus (G+): 10.7 USD
-  Good (G): 6.42 USD
-  Fair (F): 4.28 USD
-  Poor (P): 2.14 USD
-  --- Mercado ahora ---
-  a la venta: 318  | mas barato (cualquier condicion): 22.93 USD
+  a la venta: 23  | mas barato (cualquier condicion): 64.95 USD
