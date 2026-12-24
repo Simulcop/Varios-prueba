@@ -1,6 +1,6 @@
-Lookup 2026-12-19T20:38:40Z
+Lookup 2026-12-24T00:28:10Z
 
-########## QUERY: barcode:673799290718 ##########
-=== RELEASES CON BARCODE 673799290718 ===
+########## QUERY: barcode:196588867613 ##########
+=== RELEASES CON BARCODE 196588867613 ===
   (total: 1)
-  4397265 | DJ Koze - Amygdala | 2013 | Germany | Vinyl,12",33 ⅓ RPM,Stereo,Vinyl,7",45 RPM,All Media,Album,Limited Edition | PAMPA LP007
+  35666779 | Miles Davis - Kind Of Blue | 2025 | US | Vinyl,LP,Album,Limited Edition,Reissue,Stereo | APJ 8163
