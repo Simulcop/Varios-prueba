@@ -1,4 +1,3 @@
-# Comparar valor USADA (OOP) vs NUEVA (en catalogo): In Utero, Pink Moon, Blue Lines
-25208113   # In Utero NUEVA uDiscover 2022
-31333132   # Pink Moon NUEVA uDiscover 2023
-9442778    # Blue Lines NUEVA uDiscover 2016 (Grundman/Optimal)
+# Kind of Blue: mi 2019 Columbia (a entregar) + Analogue Productions (referencia)
+13749625   # KoB 2019 Columbia/Legacy 180g estandar (la que YA tenia)
+35666779   # KoB 2025 Analogue Productions APJ 8163 (la nueva, audiofila)

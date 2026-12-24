@@ -1,2 +1,2 @@
-# Identificar por barcode disco que llego (Sony/Legacy reissue)
-barcode:196588867613
+# Detalle Kind of Blue Analogue Productions APJ 8163 (planta/master/formato)
+id:35666779
