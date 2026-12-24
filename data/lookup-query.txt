@@ -1,2 +1,2 @@
-# Cuantas entradas Discogs llevan este barcode exacto (DJ Koze Amygdala)
-barcode:673799290718
+# Identificar por barcode disco que llego (Sony/Legacy reissue)
+barcode:196588867613
