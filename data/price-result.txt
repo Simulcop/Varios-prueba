@@ -1,29 +1,15 @@
-Resultado precio por condicion - 2026-12-24T00:29:20Z
+Resultado precio por condicion - 2026-12-31T18:48:40Z
 ===================================================
-RELEASE 13749625
-  Miles Davis - Kind Of Blue (2019, USA & Europe)  [88697680571,88697680571]
+RELEASE 25705846
+  Scolohofo - Oh! (2023, Worldwide)  [B0033844-01]
   --- Precio sugerido por condicion (USD) ---
-  Mint (M): 30.59 USD
-  Near Mint (NM or M-): 27.37 USD
-  Very Good Plus (VG+): 20.93 USD
-  Very Good (VG): 14.49 USD
-  Good Plus (G+): 8.05 USD
-  Good (G): 4.83 USD
-  Fair (F): 3.22 USD
-  Poor (P): 1.61 USD
+  Mint (M): 63.36 USD
+  Near Mint (NM or M-): 56.69 USD
+  Very Good Plus (VG+): 43.36 USD
+  Very Good (VG): 30.01 USD
+  Good Plus (G+): 16.67 USD
+  Good (G): 10 USD
+  Fair (F): 6.67 USD
+  Poor (P): 3.33 USD
   --- Mercado ahora ---
-  a la venta: 10  | mas barato (cualquier condicion): 22.0 USD
-===================================================
-RELEASE 35666779
-  Miles Davis - Kind Of Blue (2025, US)  [APJ 8163,CS 8163]
-  --- Precio sugerido por condicion (USD) ---
-  Mint (M): 99.85 USD
-  Near Mint (NM or M-): 89.34 USD
-  Very Good Plus (VG+): 68.32 USD
-  Very Good (VG): 47.3 USD
-  Good Plus (G+): 26.28 USD
-  Good (G): 15.77 USD
-  Fair (F): 10.51 USD
-  Poor (P): 5.26 USD
-  --- Mercado ahora ---
-  a la venta: 23  | mas barato (cualquier condicion): 64.95 USD
+  a la venta: 85  | mas barato (cualquier condicion): 20.95 USD
