@@ -1,42 +1,120 @@
-Lookup 2026-12-24T00:29:20Z
+Lookup 2026-12-31T18:47:34Z
 
-########## QUERY: id:35666779 ##########
+########## QUERY: Scolohofo Oh ##########
+=== RESULTADOS ===
+  25705846 | Scolohofo - Oh! | 2023 | Worldwide | Vinyl,LP,Album,Reissue,Stereo | B0033844-01
+  412945 | Scolohofo - Oh! | 2003 | US | CD,Album | 7243 5 42081 2 6
+  10352418 | Scolohofo - Oh! | 2003 | Europe | CD,Album | 7243 5 42081 2 6
+  15672011 | Scolohofo - Oh! | 2002 | Japan | CD,Album | TOCJ-66204
+  24174836 | Scolohofo - Oh! | 2002 | Japan | CD,Album,Promo | TOCJ-66204
+  33916122 | Scolohofo - Oh! | 2002 | Europe | CD,Album,Promo | CD 7243 5 42081 2 6V
+  885994 | Various - Février 2003 | 2003 | France | CD,Compilation | CD LI 03 65
+  26102638 | Various - Emi Greatest Hits - Classical /Jazz Crossover Music - Summer 2003 | 2003 | Taiwan | CD,Compilation,Promo,Sampler | none
+=== DETALLE (primeros 4 candidatos) ===
 
---- release 35666779 ---
-  Kind Of Blue [2025] US  | formats: 2x Vinyl LP Album Limited Edition Reissue Stereo /Corrected Speed, Gatefold, 180g
-  label: Analogue Productions APJ 8163
-  label: Columbia CS 8163
-  empresa: Copyright (c): Columbia Records
-  empresa: Phonographic Copyright (p): Columbia Records
-  empresa: Record Company: Sony Music Entertainment
-  empresa: Recorded At: Columbia 30th Street Studio
-  empresa: Manufactured By: Sony Music Entertainment
-  empresa: Manufactured For: Analogue Productions
+--- release 25705846 ---
+  Oh! [2023] Worldwide  | formats: 2x Vinyl LP Album Reissue Stereo /180 Gram
+  label: Blue Note B0033844-01
+  empresa: Record Company: Blue Note Records
+  empresa: Record Company: Blue Note Records Inc.
+  empresa: Trademark Owner: Capitol Records, LLC
+  empresa: Phonographic Copyright (p): UMG Recordings, Inc.
+  empresa: Copyright (c): UMG Recordings, Inc.
+  empresa: Recorded At: Sear Sound
+  empresa: Mastered At: Cohearent Audio
+  empresa: Lacquer Cut At: Cohearent Audio
+  empresa: Plated At: Record Technology Incorporated
+  empresa: Manufactured By: Record Technology Incorporated
+  empresa: Pressed By: Record Technology Incorporated
   empresa: Printed By: Stoughton Printing Co.
-  empresa: Lacquer Cut At: Bernie Grundman Mastering
-  empresa: Mastered At: Bernie Grundman Mastering
-  empresa: Pressed By: Quality Record Pressings
-  id: [Barcode] (Text) 1 96588 86761 3
-  id: [Barcode] (Scanned, UPC_A) 196588867613
-  id: [Matrix / Runout] (Side A label) 19658886761A
-  id: [Matrix / Runout] (Side B label) 19658886761B
-  id: [Matrix / Runout] (Side C label) 19658886761C
-  id: [Matrix / Runout] (Side D label) 19658886761D
-  id: [Matrix / Runout] (Side A runout, etched) CS 8163-C BG T
-  id: [Matrix / Runout] (Side B runout, etched) UHQR-0004 B CS 8163-B T BG 08
-  id: [Matrix / Runout] (Side C runout, etched) CS 8163-A T BG
-  id: [Matrix / Runout] (Side D runout, etched) CS 8163-D-45 BERNIE GRUNDMAN T
-  credito: Mastered By, Lacquer Cut By: Bernie Grundman
-    [] Corrected Speed
-    [A1] So What (9:22)
-    [A2] Freddie Freeloader (9:46)
-    [A3] Blue In Green (5:27)
-    [] -
-    [B1] All Blues (11:33)
-    [B2] Flamenco Sketches (9:26)
-    [] Original Speed
-    [C1] So What (9:22)
-    [C2] Freddie Freeloader (9:46)
-    [C3] Blue In Green (5:27)
-    [] -
-    [D1] Flamenco Sketches (Alternate Version) (9:32)
+  id: [Barcode] (Text) 6 02438 14592 8
+  id: [Barcode] (Scanned, UPC-A) 602438145928
+  id: [Other] (On hype sticker) STDLTNPCUT
+  id: [Matrix / Runout] (A-side label) B0033844-01A
+  id: [Matrix / Runout] (B-side label) B0033844-01B
+  id: [Matrix / Runout] (C-side label) B0033844-01C
+  id: [Matrix / Runout] (D-side label) B0033844-01D
+  id: [Matrix / Runout] (A-side runout, etched) B0033844-01-A KPG&JH@CA 37688.1(3)...
+  id: [Matrix / Runout] (B-side runout, etched) B0033844-01-B KPG&JH@CA 37688.2(3)...
+  id: [Matrix / Runout] (C-side runout, etched) B0033844-01-C KPG&JH@CA 37688.3(3)...
+  id: [Matrix / Runout] (D-side runout, etched) B0033844-01-D KPG&JH@CA 37688.4(3)...
+  credito: Lacquer Cut By: Joe Harley
+  credito: Lacquer Cut By: Kevin Gray
+  credito: Mastered By [LP Mastered By]: Kevin Gray
+
+--- release 412945 ---
+  Oh! [2003] US  | formats: 1x CD Album
+  label: Blue Note 7243 5 42081 2 6
+  empresa: Phonographic Copyright (p): Capitol Records, Inc.
+  empresa: Copyright (c): Capitol Records, Inc.
+  empresa: Manufactured By: Capitol Records, Inc.
+  empresa: Distributed By: Capitol Records, Inc.
+  empresa: Published By: Lovo Music
+  empresa: Published By: Scoway Music
+  empresa: Published By: Lojac Music
+  empresa: Published By: Brandyn Dane Music
+  empresa: Recorded At: Sear Sound
+  empresa: Mastered At: Sterling Sound
+  empresa: Glass Mastered At: EMI MFG.
+  id: [Barcode] (Printed) 7243 5 42081 2 6
+  id: [Barcode] (Scanned) 724354208126
+  id: [Rights Society] BMI
+  id: [Matrix / Runout] ('1-0-1' mirrored) MASTERED BY EMI MFG. 1-0-1 724354208126
+  id: [Mastering SID Code] IFPI L044
+  id: [Mould SID Code] ifpi 1687
+  credito: Mastered By: Greg Calbi
+
+--- release 10352418 ---
+  Oh! [2003] Europe  | formats: 1x CD Album
+  label: Blue Note 7243 5 42081 2 6
+  empresa: Trademark Owner: Capitol Records
+  empresa: Phonographic Copyright (p): Capitol Records, Inc.
+  empresa: Copyright (c): Capitol Records, Inc.
+  empresa: Recorded At: Sear Sound
+  empresa: Mastered At: Sterling Sound
+  empresa: Published By: Lovo Music
+  empresa: Published By: Scoway Music
+  empresa: Published By: Lojac Music
+  empresa: Published By: Brandyn Dane Music
+  empresa: Pressed By: EMI Uden
+  id: [Barcode] (Text) 7243 5 42081 2 6
+  id: [Barcode] (Scanned) 724354208126
+  id: [Rights Society] bel BIEM
+  id: [Rights Society] BMI
+  id: [Label Code] LC 0133
+  id: [Price Code] (F) PM 520
+  id: [Other] (UK) 5420812
+  id: [Matrix / Runout] (Variant 1) EMI UDEN 5420812 @ 1 1-1-8-NL 
+  id: [Mastering SID Code] (Variant 1) IFPI L047
+  id: [Mould SID Code] (Variant 1) ifpi 155D
+  id: [Matrix / Runout] (Variant 2) EMI UDEN 5420812 @ 1 1-1-11-NL 
+  id: [Mastering SID Code] (Variant 2) IFPI L047
+  id: [Mould SID Code] (Variant 2) ifpi 15BB
+  id: [Matrix / Runout] (Variant 3) EMI UDEN 5420812 @ 1 1-1-8-NL 
+  id: [Mastering SID Code] (Variant 3) IFPI L047
+  id: [Mould SID Code] (Variant 3) ifpi 15A9
+  id: [Matrix / Runout] (Variant 4) EMI UDEN 5420812 @ 1 1-1-3-NL 
+  id: [Mastering SID Code] (Variant 4) IFPI L047
+  id: [Mould SID Code] (Variant 4) ifpi 15A0
+  credito: Mastered By: Greg Calbi
+
+--- release 15672011 ---
+  Oh! [2002] Japan  | formats: 1x CD Album
+  label: Blue Note TOCJ-66204
+  empresa: Record Company: Toshiba EMI Ltd
+  empresa: Phonographic Copyright (p): Capitol Records, Inc.
+  empresa: Copyright (c): Capitol Records, Inc.
+  empresa: Manufactured By: Toshiba EMI Ltd
+  empresa: Published By: Lovo Music
+  empresa: Published By: Scoway Music
+  empresa: Published By: Lojac Music
+  empresa: Published By: Brandyn Dane Music
+  empresa: Recorded At: Sear Sound
+  empresa: Mastered At: Sterling Sound
+  id: [Barcode] 4 988006 807631
+  id: [Matrix / Runout] TOCJ-66204 1
+  id: [Mastering SID Code] IFPI L153
+  id: [Mould SID Code] IFPI 28A5
+  id: [Rights Society] (Publishing) BMI
+  id: [Rights Society] (Performance) JASRAC
+  credito: Mastered By: Greg Calbi
